@@ -10,7 +10,32 @@ import { verifyMath } from '../src/lib/verify/mathVerify';
 import { answerBalance, verifyPassage } from '../src/lib/verify/readingVerify';
 import { loadMath, loadPassages } from './loadBank';
 
+import { passageSchema } from '../src/data/schema';
+import type { Passage } from '../src/data/types';
+
 const fileArg = process.argv.indexOf('--file');
+const readingArg = process.argv.indexOf('--reading');
+if (readingArg > 0) {
+  // npm run verify -- --reading src/data/reading/p02.json src/data/reading/p03.json
+  let bad = 0;
+  const all: Passage[] = [];
+  for (const f of process.argv.slice(readingArg + 1)) {
+    const parsed = passageSchema.safeParse(JSON.parse(readFileSync(f, 'utf8')));
+    if (!parsed.success) {
+      bad++;
+      console.log(`FAIL ${f}: schema`, JSON.stringify(parsed.error.issues.slice(0, 5)));
+      continue;
+    }
+    all.push(parsed.data as Passage);
+    for (const i of verifyPassage(parsed.data as Passage)) {
+      bad++;
+      console.log(`FAIL ${i.id}: ${i.message}`);
+    }
+  }
+  const b = answerBalance(all.flatMap((p) => p.questions.map((q) => q.answer)));
+  console.log(`${all.length} passages, ${all.reduce((s, p) => s + p.questions.length, 0)} questions, ${bad} failures. Answer positions A–D: ${b.shares.map((x) => (x * 100).toFixed(0) + '%').join(' / ')}`);
+  process.exit(bad ? 1 : 0);
+}
 let failures = 0;
 
 let math: MathQuestion[];
