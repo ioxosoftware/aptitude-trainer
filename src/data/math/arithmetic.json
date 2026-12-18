@@ -1,0 +1,602 @@
+[
+  {
+    "id": "arith-002",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "$-7 + 12 - (-5) = $",
+    "choices": [
+      "$0$",
+      "$10$",
+      "$-10$",
+      "$24$"
+    ],
+    "answer": 1,
+    "solution": "$-7 + 12 = 5$. Subtracting a negative is adding: $5 + 5 = 10$.",
+    "speedTip": "Turn $-(-5)$ into $+5$ before you start.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "-7+12-(-5)"
+    }
+  },
+  {
+    "id": "arith-003",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "$\\frac{5}{6} - \\frac{1}{4} = $",
+    "choices": [
+      "$2$",
+      "$\\frac{1}{3}$",
+      "$\\frac{7}{12}$",
+      "$\\frac{13}{12}$"
+    ],
+    "answer": 2,
+    "solution": "Common denominator 12: $\\frac{10}{12} - \\frac{3}{12} = \\frac{7}{12}$.",
+    "speedTip": "Use the least common multiple of 6 and 4 (12), not their product, to keep numbers small.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "5/6-1/4"
+    }
+  },
+  {
+    "id": "arith-004",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "$0.6 \\times 0.4 = $",
+    "choices": [
+      "$2.4$",
+      "$0.24$",
+      "$24$",
+      "$1$"
+    ],
+    "answer": 1,
+    "solution": "$6 \\times 4 = 24$. There are two decimal places in total, so the answer is $0.24$.",
+    "speedTip": "Count decimal places in the factors (1 + 1 = 2) and put that many in the answer.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "0.6*0.4"
+    }
+  },
+  {
+    "id": "arith-005",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "What is 25% of 84?",
+    "choices": [
+      "$42$",
+      "$16.8$",
+      "$59$",
+      "$21$"
+    ],
+    "answer": 3,
+    "solution": "25% is $\\frac{1}{4}$. $84 \\div 4 = 21$.",
+    "speedTip": "Know the fraction forms: 25% = ¼, 50% = ½, 20% = ⅕, 10% = $\\frac{1}{10}$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "0.25*84"
+    }
+  },
+  {
+    "id": "arith-006",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "$\\sqrt{144} - \\sqrt{49} = $",
+    "choices": [
+      "$\\sqrt{95}$",
+      "$19$",
+      "$4$",
+      "$5$"
+    ],
+    "answer": 3,
+    "solution": "$\\sqrt{144} = 12$ and $\\sqrt{49} = 7$. $12 - 7 = 5$.",
+    "speedTip": "You can't subtract under the root: $\\sqrt{144} - \\sqrt{49} \\ne \\sqrt{95}$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "sqrt(144)-sqrt(49)"
+    }
+  },
+  {
+    "id": "arith-007",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "$(-4)(-3)(-2) = $",
+    "choices": [
+      "$-24$",
+      "$24$",
+      "$-9$",
+      "$9$"
+    ],
+    "answer": 0,
+    "solution": "$(-4)(-3) = 12$, then $12 \\cdot (-2) = -24$.",
+    "speedTip": "An odd number of negative factors gives a negative product.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(-4)*(-3)*(-2)"
+    }
+  },
+  {
+    "id": "arith-008",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "$2\\frac{1}{2} \\div \\frac{1}{4} = $",
+    "choices": [
+      "$\\frac{5}{8}$",
+      "$10$",
+      "$5$",
+      "$\\frac{1}{10}$"
+    ],
+    "answer": 1,
+    "solution": "Convert: $2\\frac{1}{2} = \\frac{5}{2}$. Multiply by the reciprocal: $\\frac{5}{2} \\times 4 = 10$.",
+    "speedTip": "Dividing by ¼ is the same as multiplying by 4, so the answer must be bigger than $2\\frac{1}{2}$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(5/2)/(1/4)"
+    }
+  },
+  {
+    "id": "arith-009",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 1,
+    "prompt": "Which fraction in lowest terms is equal to $0.35$?",
+    "choices": [
+      "$\\frac{7}{2}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{7}{200}$",
+      "$\\frac{7}{20}$"
+    ],
+    "answer": 3,
+    "solution": "$0.35 = \\frac{35}{100}$. Divide top and bottom by 5: $\\frac{7}{20}$.",
+    "speedTip": "Check by dividing: $7 \\div 20 = 0.35$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "35/100"
+    }
+  },
+  {
+    "id": "arith-010",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "$\\frac{2}{3} \\times \\frac{9}{10} = $",
+    "choices": [
+      "$\\frac{11}{13}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{20}{27}$",
+      "$\\frac{5}{3}$"
+    ],
+    "answer": 1,
+    "solution": "Cross-cancel: 3 into 9 gives 3; 2 into 10 gives 5. So $\\frac{1}{1} \\times \\frac{3}{5} = \\frac{3}{5}$.",
+    "speedTip": "Cancel before multiplying to keep the numbers small.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "2/3*9/10"
+    }
+  },
+  {
+    "id": "arith-011",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "$\\frac{3}{4} \\div \\frac{9}{8} = $",
+    "choices": [
+      "$\\frac{27}{32}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 1,
+    "solution": "Multiply by the reciprocal: $\\frac{3}{4} \\times \\frac{8}{9} = \\frac{24}{36} = \\frac{2}{3}$.",
+    "speedTip": "Keep, change, flip. $\\frac{27}{32}$ comes from multiplying without flipping.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(3/4)/(9/8)"
+    }
+  },
+  {
+    "id": "arith-012",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "$3.6 \\div 0.12 = $",
+    "choices": [
+      "$3$",
+      "$300$",
+      "$30$",
+      "$0.3$"
+    ],
+    "answer": 2,
+    "solution": "Move both decimal points two places right: $360 \\div 12 = 30$.",
+    "speedTip": "Estimate: $0.12$ is about $\\frac{1}{8}$, so the answer is roughly $3.6 \\times 8 \\approx 29$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "3.6/0.12"
+    }
+  },
+  {
+    "id": "arith-013",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "The price of a part rises from \\$40 to \\$50. What is the percent increase?",
+    "choices": [
+      "$20\\%$",
+      "$10\\%$",
+      "$25\\%$",
+      "$125\\%$"
+    ],
+    "answer": 2,
+    "solution": "Change $= 50 - 40 = 10$. Percent change $= \\frac{\\text{change}}{\\text{original}} = \\frac{10}{40} = 25\\%$.",
+    "speedTip": "Always divide by the ORIGINAL amount; $\\frac{10}{50} = 20\\%$ is the trap.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(50-40)/40*100"
+    }
+  },
+  {
+    "id": "arith-014",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "A 120-foot spool of wire has had $\\frac{3}{8}$ of its length used. How many feet are left on the spool?",
+    "choices": [
+      "$45$",
+      "$80$",
+      "$40$",
+      "$75$"
+    ],
+    "answer": 3,
+    "solution": "Fraction left $= 1 - \\frac{3}{8} = \\frac{5}{8}$. $120 \\div 8 = 15$, and $15 \\times 5 = 75$ feet.",
+    "speedTip": "$45$ is the amount USED — read what the question asks for.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "120*(1-3/8)"
+    }
+  },
+  {
+    "id": "arith-015",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "$-3^2 + 4(-2)^3 \\div 8 = $",
+    "choices": [
+      "$-13$",
+      "$5$",
+      "$-5$",
+      "$13$"
+    ],
+    "answer": 0,
+    "solution": "$-3^2 = -9$ (only 3 is squared). $(-2)^3 = -8$, so $4(-8) \\div 8 = -4$. Total: $-9 - 4 = -13$.",
+    "speedTip": "Watch the two different signs: $-3^2$ is negative, $(-2)^3$ is negative too.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "-3^2+4*(-2)^3/8"
+    }
+  },
+  {
+    "id": "arith-016",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "A worker earns \\$168 for 7 hours of work. At the same rate, how much does the worker earn per hour?",
+    "choices": [
+      "\\$21",
+      "\\$26",
+      "\\$28",
+      "\\$24"
+    ],
+    "answer": 3,
+    "solution": "$168 \\div 7$: $7 \\times 20 = 140$, and $168 - 140 = 28 = 7 \\times 4$. So the rate is $20 + 4 = 24$ dollars per hour.",
+    "speedTip": "Check: $7 \\times 24 = 168$. ✔",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "168/7"
+    }
+  },
+  {
+    "id": "arith-017",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "$\\sqrt{0.81} + \\sqrt{0.04} = $",
+    "choices": [
+      "$1.1$",
+      "$0.11$",
+      "$0.29$",
+      "$0.85$"
+    ],
+    "answer": 0,
+    "solution": "$\\sqrt{0.81} = 0.9$ because $0.9^2 = 0.81$, and $\\sqrt{0.04} = 0.2$ because $0.2^2 = 0.04$. Sum: $1.1$.",
+    "speedTip": "The square root of a decimal with 2 places has 1 place: $\\sqrt{0.81} = 0.9$, not $0.09$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "sqrt(0.81)+sqrt(0.04)"
+    }
+  },
+  {
+    "id": "arith-018",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "A \\$60 tool is on sale for 30% off. What is the sale price?",
+    "choices": [
+      "\\$18",
+      "\\$30",
+      "\\$42",
+      "\\$57"
+    ],
+    "answer": 2,
+    "solution": "Discount: 10% of 60 is 6, so 30% is 18. Sale price: $60 - 18 = 42$ dollars.",
+    "speedTip": "30% off means you pay 70%: $0.7 \\times 60 = 42$. \\$18 is the discount, not the price.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "60*(1-0.30)"
+    }
+  },
+  {
+    "id": "arith-019",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "Which of these fractions is the greatest?",
+    "choices": [
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{7}{12}$"
+    ],
+    "answer": 0,
+    "solution": "Compare as decimals: $\\frac{3}{5} = 0.6$, $\\frac{5}{8} = 0.625$, $\\frac{7}{12} \\approx 0.583$, $\\frac{2}{3} \\approx 0.667$. The greatest is $\\frac{2}{3}$.",
+    "speedTip": "Compare each to ½: how far above ½ is each one? $\\frac{2}{3}$ is ⅙ above; $\\frac{5}{8}$ only ⅛ above.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "max(2/3,3/5,5/8,7/12)"
+    }
+  },
+  {
+    "id": "arith-020",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "$\\frac{1}{2} + \\frac{1}{3} \\times \\frac{3}{4} = $",
+    "choices": [
+      "$\\frac{5}{8}$",
+      "$\\frac{7}{12}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 3,
+    "solution": "Multiply first: $\\frac{1}{3} \\times \\frac{3}{4} = \\frac{1}{4}$. Then $\\frac{1}{2} + \\frac{1}{4} = \\frac{3}{4}$.",
+    "speedTip": "Order of operations applies to fractions too. $\\frac{5}{8}$ comes from adding first.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "1/2+1/3*3/4"
+    }
+  },
+  {
+    "id": "arith-021",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "$-\\frac{2}{3} - \\left(-\\frac{5}{6}\\right) = $",
+    "choices": [
+      "$\\frac{1}{6}$",
+      "$-\\frac{3}{2}$",
+      "$-\\frac{1}{6}$",
+      "$\\frac{7}{6}$"
+    ],
+    "answer": 0,
+    "solution": "Subtracting a negative is adding: $-\\frac{4}{6} + \\frac{5}{6} = \\frac{1}{6}$.",
+    "speedTip": "$\\frac{5}{6}$ is bigger than $\\frac{2}{3}$, so the result is positive and small.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "-2/3-(-5/6)"
+    }
+  },
+  {
+    "id": "arith-022",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "$\\left(\\frac{2}{3}\\right)^3 = $",
+    "choices": [
+      "$\\frac{8}{27}$",
+      "$\\frac{2}{9}$",
+      "$\\frac{8}{9}$",
+      "$\\frac{2}{27}$"
+    ],
+    "answer": 0,
+    "solution": "Cube the top and the bottom: $\\frac{2^3}{3^3} = \\frac{8}{27}$.",
+    "speedTip": "The exponent applies to both numerator and denominator.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(2/3)^3"
+    }
+  },
+  {
+    "id": "arith-023",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "If 12 feet of conduit costs \\$9, how much do 20 feet cost at the same rate?",
+    "choices": [
+      "\\$17",
+      "\\$15",
+      "\\$12",
+      "\\$18"
+    ],
+    "answer": 1,
+    "solution": "Price per foot: $\\frac{9}{12} = \\frac{3}{4}$ dollar. For 20 feet: $20 \\times \\frac{3}{4} = 15$ dollars.",
+    "speedTip": "Scale through a friendly amount: 4 ft cost \\$3, and 20 ft is 5 × 4 ft, so $5 \\times 3 = 15$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "9/12*20"
+    }
+  },
+  {
+    "id": "arith-024",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 2,
+    "prompt": "What is 120% of 45?",
+    "choices": [
+      "$5.4$",
+      "$9$",
+      "$165$",
+      "$54$"
+    ],
+    "answer": 3,
+    "solution": "120% = 1.2. $45 \\times 1.2 = 45 + 9 = 54$.",
+    "speedTip": "Over 100% means the answer is bigger than the original: 100% of 45 plus 20% of 45 (which is 9).",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "1.2*45"
+    }
+  },
+  {
+    "id": "arith-025",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 3,
+    "prompt": "A \\$200 tool's price is increased by 10%, and then the new price is decreased by 10%. What is the final price?",
+    "choices": [
+      "\\$200",
+      "\\$180",
+      "\\$198",
+      "\\$202"
+    ],
+    "answer": 2,
+    "solution": "After the increase: $200 + 20 = 220$. 10% of 220 is 22, so $220 - 22 = 198$ dollars.",
+    "speedTip": "The second 10% is taken from a bigger number, so the price ends up below \\$200.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "200*1.1*0.9"
+    }
+  },
+  {
+    "id": "arith-026",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 3,
+    "prompt": "$\\dfrac{\\frac{3}{4} - \\frac{1}{2}}{\\frac{1}{3} + \\frac{1}{6}} = $",
+    "choices": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{8}$",
+      "$2$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "solution": "Top: $\\frac{3}{4} - \\frac{2}{4} = \\frac{1}{4}$. Bottom: $\\frac{2}{6} + \\frac{1}{6} = \\frac{1}{2}$. Then $\\frac{1}{4} \\div \\frac{1}{2} = \\frac{1}{4} \\times 2 = \\frac{1}{2}$.",
+    "speedTip": "Simplify the top and the bottom separately, then divide. $\\frac{1}{8}$ comes from multiplying instead of dividing.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(3/4-1/2)/(1/3+1/6)"
+    }
+  },
+  {
+    "id": "arith-027",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 3,
+    "prompt": "$\\sqrt{72} + \\sqrt{18} = $",
+    "choices": [
+      "$\\sqrt{90}$",
+      "$18$",
+      "$9\\sqrt{2}$",
+      "$6\\sqrt{3}$"
+    ],
+    "answer": 2,
+    "solution": "$\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$ and $\\sqrt{18} = \\sqrt{9 \\cdot 2} = 3\\sqrt{2}$. Add like radicals: $9\\sqrt{2}$.",
+    "speedTip": "Pull out the largest perfect square factor; you can't add under the root ($\\sqrt{90}$ is the trap).",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "sqrt(72)+sqrt(18)"
+    }
+  },
+  {
+    "id": "arith-028",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 3,
+    "prompt": "After a 20% raise, a worker's wage is \\$30 per hour. What was the wage before the raise, in dollars per hour?",
+    "choices": [
+      "\\$24",
+      "\\$36",
+      "\\$25",
+      "\\$28"
+    ],
+    "answer": 2,
+    "solution": "New wage = 120% of old wage: $1.2w = 30$, so $w = 30 \\div 1.2 = 25$.",
+    "speedTip": "Check: 20% of \\$25 is \\$5, and $25 + 5 = 30$. ✔ Taking 20% off \\$30 (\\$24) is the trap.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "30/1.2"
+    }
+  },
+  {
+    "id": "arith-029",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 3,
+    "prompt": "$\\frac{6 \\times 10^5}{3 \\times 10^{-2}} = $",
+    "choices": [
+      "$2 \\times 10^{3}$",
+      "$2 \\times 10^{7}$",
+      "$3 \\times 10^{7}$",
+      "$2 \\times 10^{-3}$"
+    ],
+    "answer": 1,
+    "solution": "Divide the numbers: $6 \\div 3 = 2$. Subtract the exponents: $10^{5-(-2)} = 10^7$. Result: $2 \\times 10^7$.",
+    "speedTip": "Dividing by a negative power of 10 makes the result bigger.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(6*10^5)/(3*10^(-2))"
+    }
+  },
+  {
+    "id": "arith-030",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 3,
+    "prompt": "$1\\frac{2}{3} \\times 2\\frac{1}{4} - \\frac{1}{2} = $",
+    "choices": [
+      "$\\frac{13}{4}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{15}{4}$",
+      "$\\frac{7}{4}$"
+    ],
+    "answer": 0,
+    "solution": "Convert: $\\frac{5}{3} \\times \\frac{9}{4} = \\frac{45}{12} = \\frac{15}{4}$. Then $\\frac{15}{4} - \\frac{2}{4} = \\frac{13}{4}$.",
+    "speedTip": "Change mixed numbers to improper fractions before multiplying — don't multiply whole parts and fraction parts separately.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(5/3)*(9/4)-1/2"
+    }
+  },
+  {
+    "id": "arith-031",
+    "section": "math",
+    "topic": "arithmetic",
+    "difficulty": 3,
+    "prompt": "$\\frac{2^3 - 3^2}{(-1)^4 - 2^2} = $",
+    "choices": [
+      "$-\\frac{1}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{5}$",
+      "$-\\frac{1}{5}$"
+    ],
+    "answer": 1,
+    "solution": "Top: $8 - 9 = -1$. Bottom: $1 - 4 = -3$. $\\frac{-1}{-3} = \\frac{1}{3}$.",
+    "speedTip": "$(-1)$ to an even power is $+1$; both top and bottom are negative, so the result is positive.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(2^3-3^2)/((-1)^4-2^2)"
+    }
+  }
+]

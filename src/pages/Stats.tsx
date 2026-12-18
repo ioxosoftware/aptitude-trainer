@@ -45,6 +45,7 @@ const MockHistory = lazy(() => import('../components/MockHistoryChart'));
 
 export default function Stats() {
   const attempts = useStore((s) => s.attempts);
+  const mockCount = useStore((s) => s.mocks.length);
   const topic = useMemo(() => Object.values(statsByTopic(attempts, getQuestion)), [attempts]);
   const skill = useMemo(() => Object.values(statsBySkill(attempts, getQuestion)), [attempts]);
   const tally = useMemo(() => errorTally(attempts), [attempts]);
@@ -70,7 +71,7 @@ export default function Stats() {
       </Card>
       <Card>
         <h2 className="mb-2 font-bold">Mock exam scores</h2>
-        <Suspense fallback={<p className="h-56 text-sm text-slate-500">Loading chart…</p>}><MockHistory /></Suspense>
+        {mockCount ? <Suspense fallback={<p className="h-56 text-sm text-slate-500">Loading chart…</p>}><MockHistory /></Suspense> : <p className="text-sm text-slate-600 dark:text-slate-400">Take a mock exam to start the chart.</p>}
       </Card>
       {tally.length > 0 && (
         <Card>

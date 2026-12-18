@@ -1,0 +1,631 @@
+[
+  {
+    "id": "expr-002",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 1,
+    "prompt": "Evaluate $2a + 3b$ when $a = 4$ and $b = -2$.",
+    "choices": [
+      "$14$",
+      "$-2$",
+      "$10$",
+      "$2$"
+    ],
+    "answer": 3,
+    "solution": "$2(4) + 3(-2) = 8 + (-6) = 2$.",
+    "speedTip": "Write the substitution with parentheses so the negative sign isn't lost.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "2a+3b",
+      "vars": {
+        "a": 4,
+        "b": -2
+      }
+    }
+  },
+  {
+    "id": "expr-003",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 1,
+    "prompt": "Simplify: $5x + 3 - 2x + 7$",
+    "choices": [
+      "$7x + 10$",
+      "$3x + 10$",
+      "$3x + 4$",
+      "$13x$"
+    ],
+    "answer": 1,
+    "solution": "Group like terms: $(5x - 2x) + (3 + 7) = 3x + 10$.",
+    "speedTip": "The sign in front of a term belongs to it: the $x$-terms are $+5x$ and $-2x$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "3x+10"
+    }
+  },
+  {
+    "id": "expr-004",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 1,
+    "prompt": "What is the value of $12 - 3 \\times 2 + 4$?",
+    "choices": [
+      "$22$",
+      "$10$",
+      "$-6$",
+      "$2$"
+    ],
+    "answer": 1,
+    "solution": "Multiply first: $3 \\times 2 = 6$. Then work left to right: $12 - 6 + 4 = 10$.",
+    "speedTip": "$22$ comes from subtracting before multiplying; multiplication always goes first.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "12-3*2+4"
+    }
+  },
+  {
+    "id": "expr-005",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 1,
+    "prompt": "Which expression is equivalent to $x^3 \\cdot x^4$?",
+    "choices": [
+      "$x^7$",
+      "$x^{12}$",
+      "$2x^7$",
+      "$2x^{12}$"
+    ],
+    "answer": 0,
+    "solution": "When multiplying powers with the same base, add the exponents: $x^{3+4} = x^7$.",
+    "speedTip": "Multiply bases → add exponents. Power of a power → multiply exponents.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "x^7"
+    }
+  },
+  {
+    "id": "expr-006",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 1,
+    "prompt": "What is the value of $(-3)^2 - 3^2$?",
+    "choices": [
+      "$18$",
+      "$-18$",
+      "$0$",
+      "$-12$"
+    ],
+    "answer": 2,
+    "solution": "$(-3)^2 = 9$ (the parentheses include the sign) and $3^2 = 9$. So $9 - 9 = 0$.",
+    "speedTip": "A negative number squared is positive.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(-3)^2-3^2"
+    }
+  },
+  {
+    "id": "expr-007",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "What is the value of $5^0 + 2^{-1}$?",
+    "choices": [
+      "$\\frac{1}{2}$",
+      "$\\frac{11}{2}$",
+      "$-1$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "solution": "Any nonzero number to the zero power is 1, so $5^0 = 1$. A negative exponent means reciprocal: $2^{-1} = \\frac{1}{2}$. Sum: $1 + \\frac{1}{2} = \\frac{3}{2}$.",
+    "speedTip": "$a^0 = 1$ (not 0 and not $a$); $a^{-n} = \\frac{1}{a^n}$ (not negative).",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "5^0+2^(-1)"
+    }
+  },
+  {
+    "id": "expr-008",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "Simplify: $4(x - 3) - 2x$",
+    "choices": [
+      "$2x - 12$",
+      "$2x - 3$",
+      "$2x + 12$",
+      "$6x - 12$"
+    ],
+    "answer": 0,
+    "solution": "Distribute: $4x - 12 - 2x$. Combine: $2x - 12$.",
+    "speedTip": "Multiply the 4 by BOTH terms in the parentheses; $2x - 3$ forgets the second one.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "4(x-3)-2x"
+    }
+  },
+  {
+    "id": "expr-009",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 1,
+    "prompt": "Evaluate $x^2 - 4x$ when $x = -3$.",
+    "choices": [
+      "$-3$",
+      "$-21$",
+      "$3$",
+      "$21$"
+    ],
+    "answer": 3,
+    "solution": "$(-3)^2 - 4(-3) = 9 + 12 = 21$.",
+    "speedTip": "Minus times negative is plus: $-4(-3) = +12$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "x^2-4x",
+      "vars": {
+        "x": -3
+      }
+    }
+  },
+  {
+    "id": "expr-010",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "Simplify: $\\frac{12x^5}{4x^2}$",
+    "choices": [
+      "$8x^3$",
+      "$3x^3$",
+      "$3x^7$",
+      "$16x^3$"
+    ],
+    "answer": 1,
+    "solution": "Divide the coefficients: $12 \\div 4 = 3$. Subtract exponents: $x^{5-2} = x^3$. Result: $3x^3$.",
+    "speedTip": "Coefficients divide; exponents subtract.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "3x^3"
+    }
+  },
+  {
+    "id": "expr-011",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "Which expression is equivalent to $(2x^3)^2$?",
+    "choices": [
+      "$4x^6$",
+      "$2x^6$",
+      "$4x^5$",
+      "$2x^5$"
+    ],
+    "answer": 0,
+    "solution": "Square each factor: $2^2 = 4$ and $(x^3)^2 = x^{3 \\cdot 2} = x^6$. Result: $4x^6$.",
+    "speedTip": "The outside exponent applies to the number too — $2x^6$ forgets to square the 2.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "4x^6"
+    }
+  },
+  {
+    "id": "expr-012",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "Simplify: $3(2x - 5) - 4(x - 2)$",
+    "choices": [
+      "$2x - 23$",
+      "$2x - 17$",
+      "$2x - 7$",
+      "$10x - 7$"
+    ],
+    "answer": 2,
+    "solution": "Distribute: $6x - 15 - 4x + 8$. (Note $-4 \\cdot -2 = +8$.) Combine: $2x - 7$.",
+    "speedTip": "Distribute the negative sign with the 4: $-4(x - 2) = -4x + 8$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "3(2x-5)-4(x-2)"
+    }
+  },
+  {
+    "id": "expr-013",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "Evaluate $-x^2 + 3x$ when $x = -2$.",
+    "choices": [
+      "$-10$",
+      "$-2$",
+      "$10$",
+      "$2$"
+    ],
+    "answer": 0,
+    "solution": "$-x^2$ means $-(x^2)$: $-(-2)^2 = -4$. Then $3(-2) = -6$. Total: $-4 - 6 = -10$.",
+    "speedTip": "The exponent applies before the leading minus sign: $-x^2$ is always $\\le 0$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "-x^2+3x",
+      "vars": {
+        "x": -2
+      }
+    }
+  },
+  {
+    "id": "expr-014",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 1,
+    "prompt": "What is the value of $2^{-3}$?",
+    "choices": [
+      "$-8$",
+      "$\\frac{1}{8}$",
+      "$-6$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 1,
+    "solution": "A negative exponent means take the reciprocal: $2^{-3} = \\frac{1}{2^3} = \\frac{1}{8}$.",
+    "speedTip": "Negative exponents never make the answer negative — they flip it into a fraction.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "2^(-3)"
+    }
+  },
+  {
+    "id": "expr-015",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 3,
+    "prompt": "Simplify: $\\frac{x^{-2} y^3}{x^4 y^{-1}}$",
+    "choices": [
+      "$\\frac{y^2}{x^2}$",
+      "$\\frac{y^4}{x^2}$",
+      "$\\frac{y^4}{x^6}$",
+      "$x^6 y^4$"
+    ],
+    "answer": 2,
+    "solution": "Subtract exponents base by base. $x$: $-2 - 4 = -6$. $y$: $3 - (-1) = 4$. So $x^{-6} y^4 = \\frac{y^4}{x^6}$.",
+    "speedTip": "Subtracting a negative exponent adds: $y^{3-(-1)} = y^4$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "y^4/x^6"
+    }
+  },
+  {
+    "id": "expr-016",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "What is the value of $18 \\div 3 \\times 2 - 4^2 \\div 8$?",
+    "choices": [
+      "$10$",
+      "$1$",
+      "$11$",
+      "$4$"
+    ],
+    "answer": 0,
+    "solution": "Exponent first: $4^2 = 16$. Then multiply/divide left to right: $18 \\div 3 = 6$, $6 \\times 2 = 12$, $16 \\div 8 = 2$. Finally $12 - 2 = 10$.",
+    "speedTip": "Multiplication and division share a level — go left to right, don't do $3 \\times 2$ first.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "18/3*2-4^2/8"
+    }
+  },
+  {
+    "id": "expr-017",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "Simplify: $2x^2 - 3x + 5 - x^2 + 7x - 9$",
+    "choices": [
+      "$3x^2 + 4x - 4$",
+      "$x^2 - 10x - 4$",
+      "$x^2 + 4x - 4$",
+      "$x^2 + 4x + 4$"
+    ],
+    "answer": 2,
+    "solution": "$x^2$ terms: $2x^2 - x^2 = x^2$. $x$ terms: $-3x + 7x = 4x$. Constants: $5 - 9 = -4$. Result: $x^2 + 4x - 4$.",
+    "speedTip": "Cross off terms as you combine them so none get used twice or skipped.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "x^2+4x-4"
+    }
+  },
+  {
+    "id": "expr-018",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "Evaluate $\\frac{a + b}{a - b}$ when $a = 3$ and $b = -5$.",
+    "choices": [
+      "$\\frac{1}{4}$",
+      "$-4$",
+      "$4$",
+      "$-\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "solution": "Numerator: $3 + (-5) = -2$. Denominator: $3 - (-5) = 8$. So $\\frac{-2}{8} = -\\frac{1}{4}$.",
+    "speedTip": "$a - b$ with negative $b$ becomes addition: $3 + 5 = 8$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(a+b)/(a-b)",
+      "vars": {
+        "a": 3,
+        "b": -5
+      }
+    }
+  },
+  {
+    "id": "expr-019",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "Simplify: $(3x^2 y)(-2x y^4)$",
+    "choices": [
+      "$-6x^3 y^5$",
+      "$-6x^2 y^4$",
+      "$6x^3 y^5$",
+      "$-x^3 y^5$"
+    ],
+    "answer": 0,
+    "solution": "Multiply coefficients: $3 \\cdot (-2) = -6$. Add exponents: $x^{2+1} = x^3$, $y^{1+4} = y^5$. Result: $-6x^3 y^5$.",
+    "speedTip": "A variable with no exponent has exponent 1 — don't drop it.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "-6x^3*y^5"
+    }
+  },
+  {
+    "id": "expr-020",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "What is the value of $\\frac{2^7 \\cdot 2^3}{2^8}$?",
+    "choices": [
+      "$8$",
+      "$2$",
+      "$16$",
+      "$4$"
+    ],
+    "answer": 3,
+    "solution": "Add exponents on top: $2^{10}$. Subtract the bottom exponent: $2^{10-8} = 2^2 = 4$.",
+    "speedTip": "Work with exponents only, then compute one small power at the end.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(2^7*2^3)/2^8"
+    }
+  },
+  {
+    "id": "expr-021",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 3,
+    "prompt": "Simplify: $x(x + 4) - 2(x^2 - 3x)$",
+    "choices": [
+      "$-x^2 - 2x$",
+      "$3x^2 + 10x$",
+      "$-x^2 + 4x$",
+      "$-x^2 + 10x$"
+    ],
+    "answer": 3,
+    "solution": "Distribute: $x^2 + 4x - 2x^2 + 6x$. Combine: $-x^2 + 10x$.",
+    "speedTip": "$-2 \\cdot (-3x) = +6x$; the sign error gives $-x^2 - 2x$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "x(x+4)-2(x^2-3x)"
+    }
+  },
+  {
+    "id": "expr-022",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "Evaluate $(a - b)^2$ when $a = 2$ and $b = -3$.",
+    "choices": [
+      "$1$",
+      "$25$",
+      "$-25$",
+      "$13$"
+    ],
+    "answer": 1,
+    "solution": "$a - b = 2 - (-3) = 5$, and $5^2 = 25$.",
+    "speedTip": "Simplify inside the parentheses first. $13$ is $a^2 + b^2$, which is not the same thing.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(a-b)^2",
+      "vars": {
+        "a": 2,
+        "b": -3
+      }
+    }
+  },
+  {
+    "id": "expr-023",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 1,
+    "prompt": "Which expression is equivalent to $\\frac{6x + 9}{3}$?",
+    "choices": [
+      "$2x + 9$",
+      "$6x + 3$",
+      "$2x + 3$",
+      "$5x$"
+    ],
+    "answer": 2,
+    "solution": "Divide each term by 3: $\\frac{6x}{3} + \\frac{9}{3} = 2x + 3$.",
+    "speedTip": "The denominator divides EVERY term in the numerator.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "2x+3"
+    }
+  },
+  {
+    "id": "expr-024",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "Evaluate $2x^2 - 3xy + y^2$ when $x = 3$ and $y = -1$.",
+    "choices": [
+      "$10$",
+      "$26$",
+      "$28$",
+      "$46$"
+    ],
+    "answer": 2,
+    "solution": "$2(3)^2 = 18$; $-3(3)(-1) = +9$; $(-1)^2 = 1$. Total: $18 + 9 + 1 = 28$.",
+    "speedTip": "Evaluate each term separately with its sign, then add.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "2x^2-3x*y+y^2",
+      "vars": {
+        "x": 3,
+        "y": -1
+      }
+    }
+  },
+  {
+    "id": "expr-025",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "What is the value of $4 - 2[3 - (5 - 8)]$?",
+    "choices": [
+      "$-8$",
+      "$12$",
+      "$24$",
+      "$4$"
+    ],
+    "answer": 0,
+    "solution": "Innermost first: $5 - 8 = -3$. Then $3 - (-3) = 6$. Then $2 \\cdot 6 = 12$, and $4 - 12 = -8$.",
+    "speedTip": "$12$ comes from doing $4 - 2$ first — multiplication comes before subtraction.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "4-2*(3-(5-8))"
+    }
+  },
+  {
+    "id": "expr-026",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 3,
+    "prompt": "Which expression is equivalent to $\\left(\\frac{x^3}{2}\\right)^{-2}$?",
+    "choices": [
+      "$\\frac{x^6}{4}$",
+      "$\\frac{4}{x^6}$",
+      "$\\frac{1}{4x^6}$",
+      "$-\\frac{x^6}{4}$"
+    ],
+    "answer": 1,
+    "solution": "A negative exponent flips the fraction: $\\left(\\frac{2}{x^3}\\right)^2 = \\frac{2^2}{(x^3)^2} = \\frac{4}{x^6}$.",
+    "speedTip": "Flip first, then square — the negative exponent never makes the result negative.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "4/x^6"
+    }
+  },
+  {
+    "id": "expr-027",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 2,
+    "prompt": "If $x = -1$, what is the value of $x^3 - x^2 + x$?",
+    "choices": [
+      "$1$",
+      "$-3$",
+      "$-1$",
+      "$3$"
+    ],
+    "answer": 1,
+    "solution": "$(-1)^3 = -1$, $(-1)^2 = 1$. So $-1 - 1 + (-1) = -3$.",
+    "speedTip": "Odd powers of $-1$ are $-1$; even powers are $+1$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "x^3-x^2+x",
+      "vars": {
+        "x": -1
+      }
+    }
+  },
+  {
+    "id": "expr-028",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 3,
+    "prompt": "Simplify: $\\frac{(2a^3 b)^3}{4a^5 b^2}$",
+    "choices": [
+      "$2a^4 b$",
+      "$\\frac{3}{2}a^4 b$",
+      "$2a b$",
+      "$\\frac{1}{2}a^4 b$"
+    ],
+    "answer": 0,
+    "solution": "Top: $(2a^3 b)^3 = 8a^9 b^3$. Divide: $\\frac{8}{4} = 2$, $a^{9-5} = a^4$, $b^{3-2} = b$. Result: $2a^4 b$.",
+    "speedTip": "Cube the 2 too: $2^3 = 8$, not 6.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "2a^4*b"
+    }
+  },
+  {
+    "id": "expr-029",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 3,
+    "prompt": "What is the value of $-2^4 + (-2)^3 - (-1)^5$?",
+    "choices": [
+      "$9$",
+      "$-23$",
+      "$-25$",
+      "$25$"
+    ],
+    "answer": 1,
+    "solution": "$-2^4 = -(2^4) = -16$. $(-2)^3 = -8$. $(-1)^5 = -1$, so $-(-1) = +1$. Total: $-16 - 8 + 1 = -23$.",
+    "speedTip": "Without parentheses, the minus sign is NOT part of the base: $-2^4 = -16$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "-2^4+(-2)^3-(-1)^5"
+    }
+  },
+  {
+    "id": "expr-030",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 3,
+    "prompt": "Simplify: $\\frac{1}{2}(4x - 6) - \\frac{1}{3}(9 - 6x)$",
+    "choices": [
+      "$-6$",
+      "$4x$",
+      "$2x - 6$",
+      "$4x - 6$"
+    ],
+    "answer": 3,
+    "solution": "$\\frac{1}{2}(4x - 6) = 2x - 3$. $-\\frac{1}{3}(9 - 6x) = -3 + 2x$. Combine: $4x - 6$.",
+    "speedTip": "Check with $x = 0$: the expression is $-3 - 3 = -6$, which eliminates $4x$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(1/2)(4x-6)-(1/3)(9-6x)"
+    }
+  },
+  {
+    "id": "expr-031",
+    "section": "math",
+    "topic": "expressions",
+    "difficulty": 3,
+    "prompt": "If $a = -2$ and $b = 3$, what is the value of $\\frac{a^3 - b^2}{ab}$?",
+    "choices": [
+      "$-\\frac{17}{6}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{17}{6}$",
+      "$-\\frac{1}{6}$"
+    ],
+    "answer": 2,
+    "solution": "$a^3 = -8$, $b^2 = 9$, so the top is $-8 - 9 = -17$. The bottom is $(-2)(3) = -6$. $\\frac{-17}{-6} = \\frac{17}{6}$.",
+    "speedTip": "Negative divided by negative is positive — that eliminates two choices.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(a^3-b^2)/(a*b)",
+      "vars": {
+        "a": -2,
+        "b": 3
+      }
+    }
+  }
+]

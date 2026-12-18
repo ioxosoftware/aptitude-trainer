@@ -1,0 +1,603 @@
+[
+  {
+    "id": "poly-002",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 1,
+    "prompt": "Simplify: $(3x^2 + 5x - 2) + (x^2 - 7x + 6)$",
+    "choices": [
+      "$4x^2 + 12x + 4$",
+      "$4x^2 - 2x - 8$",
+      "$3x^2 - 2x + 4$",
+      "$4x^2 - 2x + 4$"
+    ],
+    "answer": 3,
+    "solution": "Combine like terms: $x^2$ terms $3 + 1 = 4$; $x$ terms $5 - 7 = -2$; constants $-2 + 6 = 4$. Result: $4x^2 - 2x + 4$.",
+    "speedTip": "Line up like terms in columns and add each column. Watch the sign on $-7x$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(3x^2+5x-2)+(x^2-7x+6)"
+    }
+  },
+  {
+    "id": "poly-003",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 1,
+    "prompt": "Simplify: $(5x^2 - 3x + 4) - (2x^2 + x - 6)$",
+    "choices": [
+      "$3x^2 - 2x - 2$",
+      "$3x^2 - 4x + 10$",
+      "$3x^2 - 4x - 2$",
+      "$3x^2 - 2x + 10$"
+    ],
+    "answer": 1,
+    "solution": "Distribute the minus sign to every term: $5x^2 - 3x + 4 - 2x^2 - x + 6$. Combine: $3x^2 - 4x + 10$.",
+    "speedTip": "Subtracting a polynomial = change every sign in the second one, then add. Most mistakes come from changing only the first sign.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(5x^2-3x+4)-(2x^2+x-6)"
+    }
+  },
+  {
+    "id": "poly-004",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 1,
+    "prompt": "Which expression is equivalent to $4x(2x - 3)$?",
+    "choices": [
+      "$8x^2 - 3$",
+      "$8x^2 - 12x$",
+      "$6x^2 - 12x$",
+      "$8x^2 - 12$"
+    ],
+    "answer": 1,
+    "solution": "Multiply $4x$ by each term: $4x \\cdot 2x = 8x^2$ and $4x \\cdot (-3) = -12x$. Result: $8x^2 - 12x$.",
+    "speedTip": "The monomial multiplies every term inside the parentheses — both terms keep an $x$ here.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "4x*(2x-3)"
+    }
+  },
+  {
+    "id": "poly-005",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 1,
+    "prompt": "Which of the following is $6x^2 + 9x$ written in factored form?",
+    "choices": [
+      "$3x(2x + 3)$",
+      "$3x(2x + 9)$",
+      "$6x(x + 9)$",
+      "$3x(3x + 2)$"
+    ],
+    "answer": 0,
+    "solution": "The greatest common factor of $6x^2$ and $9x$ is $3x$. Divide each term by $3x$: $6x^2 \\div 3x = 2x$ and $9x \\div 3x = 3$. So $6x^2 + 9x = 3x(2x + 3)$.",
+    "speedTip": "Check by multiplying back out: $3x(2x+3) = 6x^2 + 9x$. ✔",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "6x^2+9x"
+    }
+  },
+  {
+    "id": "poly-006",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 1,
+    "prompt": "Which expression is equivalent to $(x + 4)(x + 6)$?",
+    "choices": [
+      "$x^2 + 24x + 10$",
+      "$x^2 + 10x + 10$",
+      "$x^2 + 10x + 24$",
+      "$x^2 + 24$"
+    ],
+    "answer": 2,
+    "solution": "FOIL: $x^2 + 6x + 4x + 24 = x^2 + 10x + 24$.",
+    "speedTip": "Middle term = sum of the constants ($4 + 6 = 10$); last term = product ($4 \\cdot 6 = 24$).",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(x+4)*(x+6)"
+    }
+  },
+  {
+    "id": "poly-007",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 1,
+    "prompt": "Factor: $x^2 - 49$",
+    "choices": [
+      "$(x - 7)^2$",
+      "$(x + 7)^2$",
+      "$(x - 49)(x + 1)$",
+      "$(x + 7)(x - 7)$"
+    ],
+    "answer": 3,
+    "solution": "This is a difference of squares: $a^2 - b^2 = (a + b)(a - b)$ with $a = x$, $b = 7$. So $x^2 - 49 = (x + 7)(x - 7)$.",
+    "speedTip": "Two perfect squares with a minus between them → one plus factor and one minus factor.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "x^2-49"
+    }
+  },
+  {
+    "id": "poly-008",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 1,
+    "prompt": "Factor: $x^2 + 7x + 12$",
+    "choices": [
+      "$(x + 3)(x + 4)$",
+      "$(x + 2)(x + 6)$",
+      "$(x + 1)(x + 12)$",
+      "$(x - 3)(x - 4)$"
+    ],
+    "answer": 0,
+    "solution": "Find two numbers that multiply to $12$ and add to $7$: $3$ and $4$. So $x^2 + 7x + 12 = (x + 3)(x + 4)$.",
+    "speedTip": "All three pairs $(1,12), (2,6), (3,4)$ multiply to 12 — only $3 + 4$ gives the middle term 7.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "x^2+7x+12"
+    }
+  },
+  {
+    "id": "poly-009",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 1,
+    "prompt": "Simplify: $\\frac{12x^3 - 8x^2 + 4x}{4x}$",
+    "choices": [
+      "$3x^2 - 2x$",
+      "$3x^3 - 2x^2 + x$",
+      "$3x^2 + 2x + 1$",
+      "$3x^2 - 2x + 1$"
+    ],
+    "answer": 3,
+    "solution": "Divide each term by $4x$: $\\frac{12x^3}{4x} = 3x^2$, $\\frac{-8x^2}{4x} = -2x$, $\\frac{4x}{4x} = 1$. Result: $3x^2 - 2x + 1$.",
+    "speedTip": "Every term gets divided — the last term becomes $1$, not $0$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(12x^3-8x^2+4x)/(4x)"
+    }
+  },
+  {
+    "id": "poly-010",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Which expression is equivalent to $(2x - 3)(x + 5)$?",
+    "choices": [
+      "$2x^2 + 13x - 15$",
+      "$2x^2 + 7x - 15$",
+      "$2x^2 - 7x - 15$",
+      "$2x^2 + 2x - 15$"
+    ],
+    "answer": 1,
+    "solution": "FOIL: first $2x^2$, outer $10x$, inner $-3x$, last $-15$. Combine: $2x^2 + 7x - 15$.",
+    "speedTip": "Outer + inner: $2x \\cdot 5 + (-3)(x) = 10x - 3x = 7x$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(2x-3)*(x+5)"
+    }
+  },
+  {
+    "id": "poly-011",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Which expression is equivalent to $(x - 6)^2$?",
+    "choices": [
+      "$x^2 - 12x + 36$",
+      "$x^2 + 36$",
+      "$x^2 - 36$",
+      "$x^2 - 6x + 36$"
+    ],
+    "answer": 0,
+    "solution": "$(a - b)^2 = a^2 - 2ab + b^2$: $x^2 - 2(6)x + 36 = x^2 - 12x + 36$.",
+    "speedTip": "Squaring a binomial always gives a middle term. $x^2 - 36$ and $x^2 + 36$ are the classic traps.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(x-6)^2"
+    }
+  },
+  {
+    "id": "poly-012",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Which expression is equivalent to $(3x + 2)^2$?",
+    "choices": [
+      "$9x^2 + 4$",
+      "$9x^2 + 6x + 4$",
+      "$9x^2 + 12x + 4$",
+      "$3x^2 + 12x + 4$"
+    ],
+    "answer": 2,
+    "solution": "$(a + b)^2 = a^2 + 2ab + b^2$ with $a = 3x$, $b = 2$: $9x^2 + 2(3x)(2) + 4 = 9x^2 + 12x + 4$.",
+    "speedTip": "Middle term is twice the product: $2 \\cdot 3x \\cdot 2 = 12x$. Square the $3$ too: $(3x)^2 = 9x^2$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(3x+2)^2"
+    }
+  },
+  {
+    "id": "poly-013",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Factor: $2x^2 + 7x + 3$",
+    "choices": [
+      "$(2x + 1)(x + 3)$",
+      "$(2x + 3)(x + 1)$",
+      "$(2x - 1)(x - 3)$",
+      "$(2x + 1)(x - 3)$"
+    ],
+    "answer": 0,
+    "solution": "Try factors of the form $(2x + \\_)(x + \\_)$ with constants multiplying to 3. $(2x + 1)(x + 3)$: outer $6x$ + inner $x$ = $7x$. ✔ (The other order, $(2x+3)(x+1)$, gives $5x$.)",
+    "speedTip": "All signs in the trinomial are $+$, so both factors have $+$. Then just test which placement gives $7x$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "2x^2+7x+3"
+    }
+  },
+  {
+    "id": "poly-014",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Factor: $3x^2 - 10x - 8$",
+    "choices": [
+      "$(3x - 2)(x + 4)$",
+      "$(3x + 2)(x - 4)$",
+      "$(3x - 4)(x + 2)$",
+      "$(3x + 4)(x - 2)$"
+    ],
+    "answer": 1,
+    "solution": "Check $(3x + 2)(x - 4)$: $3x^2 - 12x + 2x - 8 = 3x^2 - 10x - 8$. ✔",
+    "speedTip": "The constant is negative, so the signs differ. The middle term $-10x$ is negative, so the bigger product (outer or inner) must be negative: $3x \\cdot (-4) = -12x$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "3x^2-10x-8"
+    }
+  },
+  {
+    "id": "poly-015",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Factor completely: $2x^2 - 18$",
+    "choices": [
+      "$2(x - 3)^2$",
+      "$2(x + 9)(x - 9)$",
+      "$2(x + 3)(x - 3)$",
+      "$2(x + 3)^2$"
+    ],
+    "answer": 2,
+    "solution": "Pull out the GCF first: $2(x^2 - 9)$. Then $x^2 - 9$ is a difference of squares: $2(x + 3)(x - 3)$.",
+    "speedTip": "\\\"Factor completely\\\" means: GCF first, then look for a special pattern in what's left.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "2x^2-18"
+    }
+  },
+  {
+    "id": "poly-016",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Factor: $x^2 - x - 30$",
+    "choices": [
+      "$(x - 6)(x + 5)$",
+      "$(x + 6)(x - 5)$",
+      "$(x - 10)(x + 3)$",
+      "$(x - 15)(x + 2)$"
+    ],
+    "answer": 0,
+    "solution": "Need two numbers that multiply to $-30$ and add to $-1$: $-6$ and $5$. So $(x - 6)(x + 5)$.",
+    "speedTip": "The middle term is $-1x$, so the pair must be close together, with the larger one negative.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "x^2-x-30"
+    }
+  },
+  {
+    "id": "poly-017",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Which expression is equivalent to $(x + 2)(x^2 - 3x + 4)$?",
+    "choices": [
+      "$x^3 - 5x^2 + 10x + 8$",
+      "$x^3 + x^2 - 2x + 8$",
+      "$x^3 - x^2 - 2x + 8$",
+      "$x^3 - x^2 + 2x + 8$"
+    ],
+    "answer": 2,
+    "solution": "Distribute: $x(x^2 - 3x + 4) = x^3 - 3x^2 + 4x$ and $2(x^2 - 3x + 4) = 2x^2 - 6x + 8$. Add: $x^3 - x^2 - 2x + 8$.",
+    "speedTip": "Quick check with $x = 1$: $(3)(1 - 3 + 4) = 6$, and $1 - 1 - 2 + 8 = 6$. ✔",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(x+2)*(x^2-3x+4)"
+    }
+  },
+  {
+    "id": "poly-018",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Factor: $4x^2 - 25$",
+    "choices": [
+      "$(2x - 5)^2$",
+      "$(2x + 5)^2$",
+      "$(4x + 5)(4x - 5)$",
+      "$(2x + 5)(2x - 5)$"
+    ],
+    "answer": 3,
+    "solution": "$4x^2 = (2x)^2$ and $25 = 5^2$, so this is a difference of squares: $(2x + 5)(2x - 5)$.",
+    "speedTip": "Take the square root of each term: $\\sqrt{4x^2} = 2x$, $\\sqrt{25} = 5$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "4x^2-25"
+    }
+  },
+  {
+    "id": "poly-019",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Factor completely: $5x^3 - 20x^2 + 15x$",
+    "choices": [
+      "$5x(x - 1)(x - 3)$",
+      "$5x(x + 1)(x + 3)$",
+      "$5(x - 1)(x - 3)$",
+      "$5x(x - 1)(x + 3)$"
+    ],
+    "answer": 0,
+    "solution": "GCF is $5x$: $5x(x^2 - 4x + 3)$. Numbers that multiply to $3$ and add to $-4$: $-1$ and $-3$. Result: $5x(x - 1)(x - 3)$.",
+    "speedTip": "Every term has an $x$, so the answer must keep an $x$ outside — that eliminates $5(x-1)(x-3)$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "5x^3-20x^2+15x"
+    }
+  },
+  {
+    "id": "poly-020",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Simplify: $3(x^2 - 2x) - 2(x^2 + x - 5)$",
+    "choices": [
+      "$x^2 - 4x + 10$",
+      "$x^2 - 8x - 10$",
+      "$x^2 - 5x - 5$",
+      "$x^2 - 8x + 10$"
+    ],
+    "answer": 3,
+    "solution": "Distribute: $3x^2 - 6x - 2x^2 - 2x + 10$. Combine: $x^2 - 8x + 10$.",
+    "speedTip": "The $-2$ multiplies all three terms: $-2 \\cdot (-5) = +10$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "3(x^2-2x)-2(x^2+x-5)"
+    }
+  },
+  {
+    "id": "poly-021",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Simplify: $(-2a^3b)(4ab^2)$",
+    "choices": [
+      "$-8a^3b^2$",
+      "$8a^4b^3$",
+      "$-6a^4b^3$",
+      "$-8a^4b^3$"
+    ],
+    "answer": 3,
+    "solution": "Multiply coefficients: $-2 \\cdot 4 = -8$. Add exponents of like bases: $a^{3+1} = a^4$, $b^{1+2} = b^3$. Result: $-8a^4b^3$.",
+    "speedTip": "When multiplying, coefficients multiply but exponents add.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(-2a^3*b)*(4a*b^2)"
+    }
+  },
+  {
+    "id": "poly-022",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Simplify: $\\frac{18a^3b^2 - 12a^2b}{6ab}$",
+    "choices": [
+      "$3a^2b - 2ab$",
+      "$3a^2b - 2a$",
+      "$3a^2b^2 - 2a$",
+      "$12a^2b - 6a$"
+    ],
+    "answer": 1,
+    "solution": "Divide each term by $6ab$: $\\frac{18a^3b^2}{6ab} = 3a^2b$ and $\\frac{-12a^2b}{6ab} = -2a$. Result: $3a^2b - 2a$.",
+    "speedTip": "When dividing, subtract exponents: $a^{3-1}b^{2-1}$ and $a^{2-1}b^{1-1} = a$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(18a^3*b^2-12a^2*b)/(6a*b)"
+    }
+  },
+  {
+    "id": "poly-023",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "If $(x + 5)(x - a) = x^2 + 2x - 15$ for all $x$, what is the value of $a$?",
+    "choices": [
+      "$-3$",
+      "$5$",
+      "$3$",
+      "$-10$"
+    ],
+    "answer": 2,
+    "solution": "Expand: $x^2 + (5 - a)x - 5a$. Match the constant: $-5a = -15$, so $a = 3$. Check the middle: $5 - 3 = 2$. ✔",
+    "speedTip": "Use the constant term: $5 \\cdot (-a) = -15$ gives $a$ in one step.",
+    "verify": {
+      "kind": "solveLinear",
+      "equation": "5 - a = 2",
+      "variable": "a"
+    }
+  },
+  {
+    "id": "poly-024",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 2,
+    "prompt": "Which expression is equivalent to $(x + 3)(x - 3)(x^2 + 9)$?",
+    "choices": [
+      "$x^4 + 81$",
+      "$x^4 - 18x^2 - 81$",
+      "$x^4 - 81$",
+      "$x^2 - 81$"
+    ],
+    "answer": 2,
+    "solution": "First $(x + 3)(x - 3) = x^2 - 9$. Then $(x^2 - 9)(x^2 + 9) = x^4 - 81$ (difference of squares again).",
+    "speedTip": "Spot the conjugate pairs and multiply them first — the middle terms cancel each time.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(x+3)*(x-3)*(x^2+9)"
+    }
+  },
+  {
+    "id": "poly-025",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 3,
+    "prompt": "Simplify: $(2x - 1)(3x + 4) - 6x^2$",
+    "choices": [
+      "$5x - 4$",
+      "$11x - 4$",
+      "$5x + 4$",
+      "$12x^2 + 5x - 4$"
+    ],
+    "answer": 0,
+    "solution": "Expand: $(2x - 1)(3x + 4) = 6x^2 + 8x - 3x - 4 = 6x^2 + 5x - 4$. Subtract $6x^2$: $5x - 4$.",
+    "speedTip": "The $6x^2$ terms cancel, so the answer can't contain $x^2$. Plug in $x = 1$: $(1)(7) - 6 = 1$, and $5(1) - 4 = 1$. ✔",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(2x-1)*(3x+4)-6x^2"
+    }
+  },
+  {
+    "id": "poly-026",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 3,
+    "prompt": "A rectangular panel measures $(2x + 3)$ inches by $(x - 1)$ inches. A square opening with sides of $x$ inches is cut out of it. Which expression gives the remaining area, in square inches?",
+    "choices": [
+      "$x^2 + 5x - 3$",
+      "$x^2 + x - 3$",
+      "$2x^2 + x - 3$",
+      "$x^2 - x - 3$"
+    ],
+    "answer": 1,
+    "solution": "Panel area: $(2x + 3)(x - 1) = 2x^2 - 2x + 3x - 3 = 2x^2 + x - 3$. Subtract the opening, $x^2$: $x^2 + x - 3$.",
+    "speedTip": "Test $x = 2$: panel $7 \\cdot 1 = 7$, opening $4$, remaining $3$. Only $x^2 + x - 3$ gives $3$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(2x+3)*(x-1)-x^2"
+    }
+  },
+  {
+    "id": "poly-027",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 3,
+    "prompt": "Factor completely: $x^4 - 16$",
+    "choices": [
+      "$(x + 2)^2(x - 2)^2$",
+      "$(x^2 + 4)(x + 2)(x - 2)$",
+      "$(x - 2)^4$",
+      "$(x^2 + 4)(x - 2)^2$"
+    ],
+    "answer": 1,
+    "solution": "$x^4 - 16 = (x^2)^2 - 4^2 = (x^2 + 4)(x^2 - 4)$. The second factor is again a difference of squares: $(x^2 + 4)(x + 2)(x - 2)$. ($x^2 + 4$, a sum of squares, does not factor.)",
+    "speedTip": "Keep applying difference of squares until no minus-sign-between-squares remains.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "x^4-16"
+    }
+  },
+  {
+    "id": "poly-028",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 3,
+    "prompt": "Factor completely: $3x^3 + 6x^2 - 24x$",
+    "choices": [
+      "$3x(x + 4)(x - 2)$",
+      "$3x(x - 4)(x + 2)$",
+      "$3(x + 4)(x - 2)$",
+      "$3x(x + 8)(x - 1)$"
+    ],
+    "answer": 0,
+    "solution": "GCF $3x$: $3x(x^2 + 2x - 8)$. Two numbers with product $-8$ and sum $+2$: $4$ and $-2$. Result: $3x(x + 4)(x - 2)$.",
+    "speedTip": "Positive middle term with a negative constant → the larger number is positive ($+4$).",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "3x^3+6x^2-24x"
+    }
+  },
+  {
+    "id": "poly-029",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 3,
+    "prompt": "Factor: $6x^2 + x - 12$",
+    "choices": [
+      "$(3x + 4)(2x - 3)$",
+      "$(3x - 4)(2x + 3)$",
+      "$(6x - 4)(x + 3)$",
+      "$(2x - 4)(3x + 3)$"
+    ],
+    "answer": 1,
+    "solution": "AC method: $6 \\cdot (-12) = -72$. Two numbers with product $-72$ and sum $1$: $9$ and $-8$. Split: $6x^2 + 9x - 8x - 12 = 3x(2x + 3) - 4(2x + 3) = (3x - 4)(2x + 3)$.",
+    "speedTip": "Eliminate choices with a common factor inside a binomial (like $6x - 4$ or $2x - 4$): the original has no GCF, so its factors can't either.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "6x^2+x-12"
+    }
+  },
+  {
+    "id": "poly-030",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 3,
+    "prompt": "If $x^2 + y^2 = 34$ and $xy = 15$, what is the value of $(x + y)^2$?",
+    "choices": [
+      "$49$",
+      "$34$",
+      "$4$",
+      "$64$"
+    ],
+    "answer": 3,
+    "solution": "$(x + y)^2 = x^2 + 2xy + y^2 = (x^2 + y^2) + 2xy = 34 + 2(15) = 64$.",
+    "speedTip": "Don't solve for $x$ and $y$ — use the identity. $4$ is $(x - y)^2$, the trap for a sign slip.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "34+2*15"
+    }
+  },
+  {
+    "id": "poly-031",
+    "section": "math",
+    "topic": "polynomials",
+    "difficulty": 3,
+    "prompt": "Simplify: $(x + y)^2 - (x - y)^2$",
+    "choices": [
+      "$2x y$",
+      "$2y^2$",
+      "$4x y$",
+      "$0$"
+    ],
+    "answer": 2,
+    "solution": "$(x + y)^2 = x^2 + 2xy + y^2$ and $(x - y)^2 = x^2 - 2xy + y^2$. Subtract: $2xy - (-2xy) = 4xy$; the $x^2$ and $y^2$ terms cancel.",
+    "speedTip": "Try $x = 2, y = 1$: $9 - 1 = 8$, and $4(2)(1) = 8$. ✔",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(x+y)^2-(x-y)^2"
+    }
+  }
+]

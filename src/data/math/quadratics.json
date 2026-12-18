@@ -1,0 +1,640 @@
+[
+  {
+    "id": "quad-002",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 1,
+    "prompt": "What are the solutions of $x^2 - 9x + 20 = 0$?",
+    "choices": [
+      "$x = -4$ and $x = -5$",
+      "$x = 4$ and $x = 5$",
+      "$x = 2$ and $x = 10$",
+      "$x = -2$ and $x = 10$"
+    ],
+    "answer": 1,
+    "solution": "Two numbers that multiply to $20$ and add to $-9$: $-4$ and $-5$. So $(x - 4)(x - 5) = 0$, giving $x = 4$ or $x = 5$.",
+    "speedTip": "Plug in a choice: $16 - 36 + 20 = 0$. ✔",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 1,
+      "b": -9,
+      "c": 20
+    }
+  },
+  {
+    "id": "quad-003",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 1,
+    "prompt": "Solve: $x^2 = 49$",
+    "choices": [
+      "$x = 7$",
+      "$x = 49$ and $x = -49$",
+      "$x = 7$ and $x = -7$",
+      "$x = 24.5$"
+    ],
+    "answer": 2,
+    "solution": "Take the square root of both sides, remembering both signs: $x = \\pm 7$.",
+    "speedTip": "A squared variable equal to a positive number always has two answers: positive and negative.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 1,
+      "b": 0,
+      "c": -49
+    }
+  },
+  {
+    "id": "quad-004",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 1,
+    "prompt": "What are the solutions of $x^2 + 3x - 10 = 0$?",
+    "choices": [
+      "$x = -2$ and $x = 5$",
+      "$x = 2$ and $x = -5$",
+      "$x = 2$ and $x = 5$",
+      "$x = -2$ and $x = -5$"
+    ],
+    "answer": 1,
+    "solution": "Two numbers that multiply to $-10$ and add to $3$: $5$ and $-2$. So $(x + 5)(x - 2) = 0$, giving $x = -5$ or $x = 2$.",
+    "speedTip": "The roots are the factor numbers with their signs flipped.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 1,
+      "b": 3,
+      "c": -10
+    }
+  },
+  {
+    "id": "quad-005",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 1,
+    "prompt": "What are the solutions of $(x - 4)(x + 9) = 0$?",
+    "choices": [
+      "$x = -4$ and $x = 9$",
+      "$x = 4$ and $x = 9$",
+      "$x = -4$ and $x = -9$",
+      "$x = 4$ and $x = -9$"
+    ],
+    "answer": 3,
+    "solution": "Zero-product property: $x - 4 = 0$ gives $x = 4$; $x + 9 = 0$ gives $x = -9$.",
+    "speedTip": "Set each factor equal to zero — the sign inside the parentheses flips.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 1,
+      "b": 5,
+      "c": -36
+    }
+  },
+  {
+    "id": "quad-006",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 1,
+    "prompt": "Solve: $x^2 - 6x = 0$",
+    "choices": [
+      "$x = 6$",
+      "$x = 0$ and $x = -6$",
+      "$x = \\pm\\sqrt{6}$",
+      "$x = 0$ and $x = 6$"
+    ],
+    "answer": 3,
+    "solution": "Factor out $x$: $x(x - 6) = 0$. So $x = 0$ or $x = 6$.",
+    "speedTip": "Never divide both sides by $x$ — you lose the solution $x = 0$.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 1,
+      "b": -6,
+      "c": 0
+    }
+  },
+  {
+    "id": "quad-007",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 1,
+    "prompt": "Solve: $2x^2 = 50$",
+    "choices": [
+      "$x = 5$ and $x = -5$",
+      "$x = 25$ and $x = -25$",
+      "$x = 5$",
+      "$x = 10$ and $x = -10$"
+    ],
+    "answer": 0,
+    "solution": "Divide by 2: $x^2 = 25$. Take square roots: $x = \\pm 5$.",
+    "speedTip": "Divide before taking the square root; $\\pm 25$ comes from skipping the square root.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 2,
+      "b": 0,
+      "c": -50
+    }
+  },
+  {
+    "id": "quad-008",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 1,
+    "prompt": "What is the value of the discriminant, $b^2 - 4ac$, for $x^2 + 4x + 7 = 0$?",
+    "choices": [
+      "$44$",
+      "$-12$",
+      "$12$",
+      "$-16$"
+    ],
+    "answer": 1,
+    "solution": "$a = 1$, $b = 4$, $c = 7$: $b^2 - 4ac = 16 - 28 = -12$. (Negative, so there are no real solutions.)",
+    "speedTip": "Compute $4ac$ first, then subtract it from $b^2$. $44$ comes from adding instead of subtracting.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "4^2-4*1*7"
+    }
+  },
+  {
+    "id": "quad-009",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 1,
+    "prompt": "What is the minimum value of $y = (x - 3)^2 + 5$?",
+    "choices": [
+      "$3$",
+      "$-3$",
+      "$14$",
+      "$5$"
+    ],
+    "answer": 3,
+    "solution": "$(x - 3)^2$ is never negative, and it equals $0$ when $x = 3$. So the smallest $y$ can be is $0 + 5 = 5$.",
+    "speedTip": "In vertex form $y = (x - h)^2 + k$, the minimum value is $k$ (reached at $x = h$).",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(x-3)^2+5",
+      "vars": {
+        "x": 3
+      }
+    }
+  },
+  {
+    "id": "quad-010",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "Solve: $x^2 = 2x + 15$",
+    "choices": [
+      "$x = -5$ and $x = 3$",
+      "$x = 5$ and $x = -3$",
+      "$x = 5$ and $x = 3$",
+      "$x = 15$ and $x = -1$"
+    ],
+    "answer": 1,
+    "solution": "Rewrite in standard form: $x^2 - 2x - 15 = 0$. Factor: $(x - 5)(x + 3) = 0$, so $x = 5$ or $x = -3$.",
+    "speedTip": "Move everything to one side before factoring. Check $x = 5$: $25 = 10 + 15$. ✔",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 1,
+      "b": -2,
+      "c": -15
+    }
+  },
+  {
+    "id": "quad-011",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "What are the solutions of $2x^2 + 5x - 3 = 0$?",
+    "choices": [
+      "$x = -\\frac{1}{2}$ and $x = 3$",
+      "$x = \\frac{1}{2}$ and $x = -3$",
+      "$x = \\frac{3}{2}$ and $x = -1$",
+      "$x = \\frac{1}{2}$ and $x = 3$"
+    ],
+    "answer": 1,
+    "solution": "Factor: $(2x - 1)(x + 3) = 0$ (check: $2x^2 + 6x - x - 3$ ✔). So $2x - 1 = 0 \\Rightarrow x = \\frac{1}{2}$, or $x = -3$.",
+    "speedTip": "Plug in $x = -3$: $18 - 15 - 3 = 0$. ✔ That alone eliminates two choices.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 2,
+      "b": 5,
+      "c": -3
+    }
+  },
+  {
+    "id": "quad-012",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "What are the solutions of $3x^2 - 11x - 4 = 0$?",
+    "choices": [
+      "$x = -4$ and $x = \\frac{1}{3}$",
+      "$x = 4$ and $x = \\frac{1}{3}$",
+      "$x = 4$ and $x = -\\frac{1}{3}$",
+      "$x = -4$ and $x = -\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "solution": "Factor: $(3x + 1)(x - 4) = 0$ (check: $3x^2 - 12x + x - 4$ ✔). So $x = -\\frac{1}{3}$ or $x = 4$.",
+    "speedTip": "Test $x = 4$: $48 - 44 - 4 = 0$. ✔ Then the product of roots must be $\\frac{c}{a} = -\\frac{4}{3}$, so the other root is $-\\frac{1}{3}$.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 3,
+      "b": -11,
+      "c": -4
+    }
+  },
+  {
+    "id": "quad-013",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "Use the quadratic formula to solve $x^2 - 4x + 1 = 0$.",
+    "choices": [
+      "$x = -2 \\pm \\sqrt{3}$",
+      "$x = 2 \\pm \\sqrt{5}$",
+      "$x = 2 \\pm \\sqrt{3}$",
+      "$x = 4 \\pm \\sqrt{3}$"
+    ],
+    "answer": 2,
+    "solution": "$x = \\frac{4 \\pm \\sqrt{16 - 4}}{2} = \\frac{4 \\pm \\sqrt{12}}{2} = \\frac{4 \\pm 2\\sqrt{3}}{2} = 2 \\pm \\sqrt{3}$.",
+    "speedTip": "The center of the roots is always $-\\frac{b}{2a} = 2$. That rules out $-2$ and $4$ immediately.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 1,
+      "b": -4,
+      "c": 1
+    }
+  },
+  {
+    "id": "quad-014",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "Use the quadratic formula to solve $x^2 + 6x + 4 = 0$.",
+    "choices": [
+      "$x = 3 \\pm \\sqrt{5}$",
+      "$x = -3 \\pm \\sqrt{13}$",
+      "$x = -3 \\pm 2\\sqrt{5}$",
+      "$x = -3 \\pm \\sqrt{5}$"
+    ],
+    "answer": 3,
+    "solution": "$x = \\frac{-6 \\pm \\sqrt{36 - 16}}{2} = \\frac{-6 \\pm \\sqrt{20}}{2} = \\frac{-6 \\pm 2\\sqrt{5}}{2} = -3 \\pm \\sqrt{5}$.",
+    "speedTip": "Remember to divide the $2\\sqrt{5}$ by 2 as well — $-3 \\pm 2\\sqrt{5}$ is the half-finished trap.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 1,
+      "b": 6,
+      "c": 4
+    }
+  },
+  {
+    "id": "quad-015",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "What is the sum of the solutions of $2x^2 - 8x + 3 = 0$?",
+    "choices": [
+      "$4$",
+      "$-4$",
+      "$\\frac{3}{2}$",
+      "$8$"
+    ],
+    "answer": 0,
+    "solution": "For $ax^2 + bx + c = 0$, the sum of the roots is $-\\frac{b}{a} = -\\frac{-8}{2} = 4$.",
+    "speedTip": "Sum $= -\\frac{b}{a}$, product $= \\frac{c}{a}$. No need to find the roots themselves.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "-(-8)/2"
+    }
+  },
+  {
+    "id": "quad-016",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "What is the product of the solutions of $3x^2 + 5x - 12 = 0$?",
+    "choices": [
+      "$4$",
+      "$-\\frac{5}{3}$",
+      "$-12$",
+      "$-4$"
+    ],
+    "answer": 3,
+    "solution": "The product of the roots is $\\frac{c}{a} = \\frac{-12}{3} = -4$. (Indeed $(3x - 4)(x + 3) = 0$ gives roots $\\frac{4}{3}$ and $-3$, product $-4$.)",
+    "speedTip": "Product $= \\frac{c}{a}$; $-\\frac{5}{3}$ is the sum, a common mix-up.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "-12/3"
+    }
+  },
+  {
+    "id": "quad-017",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "How many real solutions does $x^2 - 6x + 9 = 0$ have?",
+    "choices": [
+      "$1$",
+      "$0$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 0,
+    "solution": "Discriminant: $b^2 - 4ac = 36 - 36 = 0$, so there is exactly one real solution. Indeed $(x - 3)^2 = 0$ gives only $x = 3$.",
+    "speedTip": "Discriminant $> 0$: two solutions; $= 0$: one; $< 0$: none.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "((-6)^2 - 4*1*9) > 0 ? 2 : (((-6)^2 - 4*1*9) == 0 ? 1 : 0)"
+    }
+  },
+  {
+    "id": "quad-018",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "A rectangular storage pad is 3 feet longer than it is wide. Its area is 40 square feet. What is its width, in feet?",
+    "choices": [
+      "$8$",
+      "$10$",
+      "$5$",
+      "$13$"
+    ],
+    "answer": 2,
+    "solution": "Let the width be $w$: $w(w + 3) = 40$, so $w^2 + 3w - 40 = 0$, which factors as $(w + 8)(w - 5) = 0$. A width can't be negative, so $w = 5$ (length 8).",
+    "speedTip": "Test choices: $5 \\times 8 = 40$. ✔ Note 8 is the length, not the width.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(-3+sqrt(9+160))/2"
+    }
+  },
+  {
+    "id": "quad-019",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "A ball is thrown upward. Its height in feet after $t$ seconds is $h = -16t^2 + 64t$. After how many seconds does it hit the ground?",
+    "choices": [
+      "$4$",
+      "$2$",
+      "$8$",
+      "$16$"
+    ],
+    "answer": 0,
+    "solution": "Set $h = 0$: $-16t^2 + 64t = 0 \\Rightarrow -16t(t - 4) = 0$. So $t = 0$ (launch) or $t = 4$.",
+    "speedTip": "$t = 2$ is when it's highest (halfway), not when it lands.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "64/16"
+    }
+  },
+  {
+    "id": "quad-020",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "A ball's height in feet after $t$ seconds is $h = -16t^2 + 64t$. What is its maximum height, in feet?",
+    "choices": [
+      "$2$",
+      "$128$",
+      "$48$",
+      "$64$"
+    ],
+    "answer": 3,
+    "solution": "The maximum is at $t = -\\frac{b}{2a} = -\\frac{64}{2(-16)} = 2$. Then $h = -16(4) + 64(2) = -64 + 128 = 64$.",
+    "speedTip": "Find the time of the vertex first, then plug it in. $2$ is the time, not the height.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "-16t^2+64t",
+      "vars": {
+        "t": 2
+      }
+    }
+  },
+  {
+    "id": "quad-021",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "What is the $x$-coordinate of the vertex of $y = 2x^2 - 12x + 7$?",
+    "choices": [
+      "$3$",
+      "$-3$",
+      "$6$",
+      "$-11$"
+    ],
+    "answer": 0,
+    "solution": "$x = -\\frac{b}{2a} = -\\frac{-12}{2(2)} = \\frac{12}{4} = 3$.",
+    "speedTip": "$-11$ is the $y$-value at the vertex — read what the question asks for.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "-(-12)/(2*2)"
+    }
+  },
+  {
+    "id": "quad-022",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "What is the minimum value of $y = x^2 + 8x + 10$?",
+    "choices": [
+      "$-6$",
+      "$-4$",
+      "$10$",
+      "$6$"
+    ],
+    "answer": 0,
+    "solution": "Vertex at $x = -\\frac{8}{2} = -4$. Then $y = 16 - 32 + 10 = -6$. (Or complete the square: $y = (x + 4)^2 - 6$.)",
+    "speedTip": "$-4$ is where the minimum happens; the minimum value is the $y$-coordinate.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "x^2+8x+10",
+      "vars": {
+        "x": -4
+      }
+    }
+  },
+  {
+    "id": "quad-023",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "Solve: $(x - 3)^2 = 16$",
+    "choices": [
+      "$x = -7$ and $x = 1$",
+      "$x = 7$ and $x = -1$",
+      "$x = 7$",
+      "$x = 19$ and $x = -13$"
+    ],
+    "answer": 1,
+    "solution": "Take square roots: $x - 3 = \\pm 4$. So $x = 3 + 4 = 7$ or $x = 3 - 4 = -1$.",
+    "speedTip": "Square-root both sides instead of expanding — and keep both $+4$ and $-4$.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 1,
+      "b": -6,
+      "c": -7
+    }
+  },
+  {
+    "id": "quad-024",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 2,
+    "prompt": "The product of two consecutive positive integers is 132. What is the smaller integer?",
+    "choices": [
+      "$12$",
+      "$10$",
+      "$66$",
+      "$11$"
+    ],
+    "answer": 3,
+    "solution": "Let the integers be $n$ and $n + 1$: $n^2 + n - 132 = 0 \\Rightarrow (n + 12)(n - 11) = 0$. Positive, so $n = 11$ (and $11 \\times 12 = 132$).",
+    "speedTip": "$\\sqrt{132}$ is a bit above 11, so try $11 \\times 12$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(-1+sqrt(1+528))/2"
+    }
+  },
+  {
+    "id": "quad-025",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 3,
+    "prompt": "If $x = 3$ is a solution of $x^2 + kx - 12 = 0$, what is the value of $k$?",
+    "choices": [
+      "$-1$",
+      "$-4$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": 2,
+    "solution": "Substitute $x = 3$: $9 + 3k - 12 = 0 \\Rightarrow 3k = 3 \\Rightarrow k = 1$. (The equation is $x^2 + x - 12 = (x + 4)(x - 3)$, other root $-4$.)",
+    "speedTip": "A solution makes the equation true — plug it in and solve the linear equation for $k$.",
+    "verify": {
+      "kind": "solveLinear",
+      "equation": "9 + 3k - 12 = 0",
+      "variable": "k"
+    }
+  },
+  {
+    "id": "quad-026",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 3,
+    "prompt": "For what value of $c$ does $x^2 - 10x + c = 0$ have exactly one real solution?",
+    "choices": [
+      "$25$",
+      "$100$",
+      "$10$",
+      "$-25$"
+    ],
+    "answer": 0,
+    "solution": "Exactly one solution means the discriminant is 0: $(-10)^2 - 4(1)(c) = 0 \\Rightarrow 100 = 4c \\Rightarrow c = 25$. Then $x^2 - 10x + 25 = (x - 5)^2$.",
+    "speedTip": "A perfect-square trinomial has $c = \\left(\\frac{b}{2}\\right)^2 = 5^2$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(10/2)^2"
+    }
+  },
+  {
+    "id": "quad-027",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 3,
+    "prompt": "Solve: $4x^2 - 12x + 9 = 0$",
+    "choices": [
+      "$x = -\\frac{3}{2}$",
+      "$x = \\frac{3}{2}$ and $x = -\\frac{3}{2}$",
+      "$x = \\frac{3}{2}$",
+      "$x = 3$"
+    ],
+    "answer": 2,
+    "solution": "This is a perfect square: $(2x - 3)^2 = 0$. So $2x - 3 = 0$ and $x = \\frac{3}{2}$ (a double root).",
+    "speedTip": "First and last terms are squares ($4x^2$, $9$) and the middle is $2 \\cdot 2x \\cdot 3$ — recognize the pattern.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 4,
+      "b": -12,
+      "c": 9
+    }
+  },
+  {
+    "id": "quad-028",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 3,
+    "prompt": "Use the quadratic formula to solve $2x^2 - 4x - 3 = 0$.",
+    "choices": [
+      "$x = -1 \\pm \\frac{\\sqrt{10}}{2}$",
+      "$x = 1 \\pm \\sqrt{10}$",
+      "$x = 1 \\pm \\frac{\\sqrt{10}}{2}$",
+      "$x = 2 \\pm \\sqrt{10}$"
+    ],
+    "answer": 2,
+    "solution": "$x = \\frac{4 \\pm \\sqrt{16 + 24}}{4} = \\frac{4 \\pm \\sqrt{40}}{4} = \\frac{4 \\pm 2\\sqrt{10}}{4} = 1 \\pm \\frac{\\sqrt{10}}{2}$.",
+    "speedTip": "Since $c$ is negative, $-4ac = +24$. The roots are centered at $-\\frac{b}{2a} = 1$, which eliminates two choices.",
+    "verify": {
+      "kind": "quadraticRoots",
+      "a": 2,
+      "b": -4,
+      "c": -3
+    }
+  },
+  {
+    "id": "quad-029",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 3,
+    "prompt": "A rectangular lot has a perimeter of 34 meters and an area of 60 square meters. What is the length of its longer side, in meters?",
+    "choices": [
+      "$5$",
+      "$12$",
+      "$10$",
+      "$15$"
+    ],
+    "answer": 1,
+    "solution": "$2(L + W) = 34 \\Rightarrow L + W = 17$, and $LW = 60$. So $L$ and $W$ are roots of $t^2 - 17t + 60 = 0 = (t - 5)(t - 12)$. The longer side is 12.",
+    "speedTip": "Look for two numbers that add to 17 and multiply to 60: $5$ and $12$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(17+sqrt(289-240))/2"
+    }
+  },
+  {
+    "id": "quad-030",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 3,
+    "prompt": "The equation $x^2 - 7x + 10 = 0$ has solutions $r$ and $s$. What is the value of $r^2 + s^2$?",
+    "choices": [
+      "$29$",
+      "$49$",
+      "$39$",
+      "$69$"
+    ],
+    "answer": 0,
+    "solution": "Factor: $(x - 2)(x - 5) = 0$, so $r = 2$, $s = 5$ and $r^2 + s^2 = 4 + 25 = 29$. (Or: $(r + s)^2 - 2rs = 49 - 20 = 29$.)",
+    "speedTip": "$r^2 + s^2 = (r + s)^2 - 2rs$ — the sum is $7$ and the product is $10$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "7^2-2*10"
+    }
+  },
+  {
+    "id": "quad-031",
+    "section": "math",
+    "topic": "quadratics",
+    "difficulty": 3,
+    "prompt": "The length of a rectangular cabinet top is 2 inches more than twice its width. Its area is 60 square inches. What is its length, in inches?",
+    "choices": [
+      "$5$",
+      "$12$",
+      "$10$",
+      "$14$"
+    ],
+    "answer": 1,
+    "solution": "Width $w$, length $2w + 2$: $w(2w + 2) = 60 \\Rightarrow 2w^2 + 2w - 60 = 0 \\Rightarrow w^2 + w - 30 = 0 \\Rightarrow (w + 6)(w - 5) = 0$. So $w = 5$ and the length is $2(5) + 2 = 12$.",
+    "speedTip": "Check the choices: length 12 means width 5, and $2(5) + 2 = 12$, $5 \\times 12 = 60$. ✔",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "2*((-1+sqrt(1+120))/2)+2"
+    }
+  }
+]
