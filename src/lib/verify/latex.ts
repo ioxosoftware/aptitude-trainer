@@ -1,0 +1,65 @@
+/**
+ * Convert the LaTeX-ish strings used in question choices into plain expressions
+ * that mathjs can parse. Deliberately small: it handles the notation the bank uses.
+ */
+
+function replaceBraced(src: string, cmd: string, args: number, build: (a: string[]) => string): string {
+  let out = src;
+  for (;;) {
+    const i = out.indexOf(cmd);
+    if (i < 0) return out;
+    let j = i + cmd.length;
+    const parts: string[] = [];
+    for (let k = 0; k < args; k++) {
+      while (out[j] === ' ') j++;
+      if (out[j] !== '{') {
+        // single-token argument, e.g. \sqrt2 or \frac12
+        parts.push(out[j] ?? '');
+        j++;
+        continue;
+      }
+      let depth = 0;
+      const start = j;
+      for (; j < out.length; j++) {
+        if (out[j] === '{') depth++;
+        else if (out[j] === '}') {
+          depth--;
+          if (depth === 0) break;
+        }
+      }
+      parts.push(out.slice(start + 1, j));
+      j++;
+    }
+    out = out.slice(0, i) + build(parts) + out.slice(j);
+  }
+}
+
+export function latexToAscii(input: string): string {
+  let s = input.trim();
+  s = s.replace(/\$/g, ' ');
+  s = s.replace(/\\\$/g, '');
+  s = s.replace(/\\(left|right|displaystyle|,|;|!|quad)/g, '');
+  s = s.replace(/\\text\{([^}]*)\}/g, ' $1 ');
+  s = s.replace(/\\mathrm\{([^}]*)\}/g, ' $1 ');
+  s = s.replace(/\\[dt]?frac/g, '\\frac');
+  s = replaceBraced(s, '\\frac', 2, ([a, b]) => `((${a})/(${b}))`);
+  s = replaceBraced(s, '\\sqrt', 1, ([a]) => `sqrt(${a})`);
+  s = s.replace(/\^\{([^{}]*)\}/g, '^($1)');
+  s = s.replace(/\\(cdot|times)/g, '*');
+  s = s.replace(/\\div/g, '/');
+  s = s.replace(/\\pm/g, '±');
+  s = s.replace(/\\(leq|le)\b/g, '<=').replace(/\\(geq|ge)\b/g, '>=');
+  s = s.replace(/≤/g, '<=').replace(/≥/g, '>=');
+  s = s.replace(/\\%/g, '').replace(/%/g, '');
+  s = s.replace(/−/g, '-').replace(/×/g, '*').replace(/÷/g, '/');
+  s = s.replace(/[{}]/g, (c) => (c === '{' ? '(' : ')'));
+  s = s.replace(/\\/g, '');
+  // thousands separators: 1,200 -> 1200 (comma followed by exactly three digits and no more)
+  s = s.replace(/(\d),(\d{3})(?!\d)/g, '$1$2');
+  return s.replace(/\s+/g, ' ').trim();
+}
+
+/** Insert explicit multiplication where mathjs would otherwise see a function call. */
+export function explicitMultiply(expr: string): string {
+  return expr.replace(/(?<!sqr)([a-zA-Z0-9)])\s*\(/g, '$1*(');
+}

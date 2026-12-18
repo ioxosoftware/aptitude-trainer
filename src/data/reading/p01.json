@@ -1,0 +1,98 @@
+{
+  "id": "p01",
+  "title": "Proving a Circuit Is Dead",
+  "text": "Before an electrician touches a circuit, the most important step is not choosing a tool but confirming that the circuit is actually dead. Turning off a breaker feels like enough, yet panels are often mislabeled, and a single building can be fed from more than one source. For this reason, many companies follow a written procedure known as lockout/tagout.\n\nThe procedure begins by identifying every energy source that could power the equipment. Besides the obvious electrical feed, this may include stored energy in capacitors, compressed air in a pneumatic line, or a heavy part that could fall when a support is removed. Each source is then switched off or blocked, and the worker attaches a personal lock to the disconnecting device. A tag on the lock lists the worker's name and the date. Because only the person who applied the lock holds its key, no one else can restore power while the work is under way.\n\nApplying the lock does not end the process. The worker must next verify that the equipment is truly de-energized. This is usually done with a voltage tester, but a careful electrician first checks the tester on a circuit known to be live. A meter with a dead battery or a broken lead will read zero whether or not voltage is present, so testing the tester protects against a false sense of security. Only after a known-live check, a test of the work circuit, and a second known-live check is the circuit considered safe.\n\nCritics sometimes describe these steps as tedious, especially on small jobs that take only a few minutes. Safety records suggest otherwise. Investigations of electrical injuries often find that the victim assumed a circuit was off and skipped verification to save time. The few minutes the procedure requires are a modest price compared with the cost of a single mistake.",
+  "wordCount": 308,
+  "questions": [
+    {
+      "id": "p01-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what is written on the tag attached to the lock?",
+      "choices": [
+        "The voltage of the circuit",
+        "The worker's name and the date",
+        "The location of the breaker panel",
+        "The name of the worker's supervisor"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 states directly: \"A tag on the lock lists the worker's name and the date.\"",
+      "evidence": "A tag on the lock lists the worker's name and the date."
+    },
+    {
+      "id": "p01-q2",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which title best fits the passage?",
+      "choices": [
+        "How Breaker Panels Are Labeled",
+        "Choosing the Right Voltage Tester",
+        "Making Sure a Circuit Is Dead: The Lockout/Tagout Procedure",
+        "Why Electrical Work Takes So Long"
+      ],
+      "answer": 2,
+      "explanation": "Every paragraph is about the steps of lockout/tagout and why confirming a circuit is dead matters. The other titles cover only a detail or are not discussed.",
+      "evidence": "many companies follow a written procedure known as lockout/tagout"
+    },
+    {
+      "id": "p01-q3",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Why does the passage suggest that only the worker who applied the lock should hold its key?",
+      "choices": [
+        "So that another person cannot turn the power back on during the work",
+        "So that the company can track how long each job takes",
+        "Because keys are expensive to replace",
+        "Because the tag must be removed before testing"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 2 links the single key to the result that \"no one else can restore power while the work is under way.\"",
+      "evidence": "no one else can restore power while the work is under way"
+    },
+    {
+      "id": "p01-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 4, the word \"modest\" most nearly means",
+      "choices": [
+        "humble",
+        "shy",
+        "small",
+        "old-fashioned"
+      ],
+      "answer": 2,
+      "explanation": "The sentence compares the few minutes of the procedure with the cost of a mistake, so \"modest\" means small. \"Humble\" and \"shy\" describe people, not a price.",
+      "evidence": "The few minutes the procedure requires are a modest price compared with the cost of a single mistake."
+    },
+    {
+      "id": "p01-q5",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, why should a worker check the voltage tester on a known-live circuit?",
+      "choices": [
+        "To warm up the meter's battery",
+        "To confirm the tester itself works, since a faulty tester reads zero",
+        "To find which breaker controls the circuit",
+        "To measure how much current the equipment uses"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 3 explains that a meter with a dead battery or broken lead reads zero either way, so testing the tester prevents a false sense of security.",
+      "evidence": "A meter with a dead battery or a broken lead will read zero whether or not voltage is present"
+    },
+    {
+      "id": "p01-q6",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "What is the main purpose of the last paragraph?",
+      "choices": [
+        "To describe how to apply a lock",
+        "To answer the criticism that the procedure is tedious",
+        "To list the different energy sources in a building",
+        "To explain how voltage testers are built"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 4 opens with critics calling the steps tedious and then responds with safety records, so its purpose is to answer that criticism.",
+      "evidence": "Critics sometimes describe these steps as tedious"
+    }
+  ]
+}
