@@ -43,6 +43,7 @@ export default function Today() {
       readingIsWeak,
       reviewsDue: dueCards(reviews, now).length,
       lastMockAt: mocks.at(-1)?.at,
+      studyDays: new Set(attempts.map((a) => dayKey(a.at))).size,
     });
   }, [attempts, reviews, mocks, settings, now]);
 

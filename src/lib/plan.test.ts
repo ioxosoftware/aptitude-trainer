@@ -21,6 +21,7 @@ describe('study plan', () => {
     expect(isMockDay({ ...base, lastMockAt: '2027-01-03T09:00:00' })).toBe(true);
     expect(isMockDay({ ...base, lastMockAt: '2027-01-05T09:00:00' })).toBe(false);
     expect(isMockDay({ ...base, lastMockAt: undefined })).toBe(true);
+    expect(isMockDay({ ...base, lastMockAt: undefined, studyDays: 0 })).toBe(false);
   });
 
   it('final week: mocks only on days -6 and -3', () => {

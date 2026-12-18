@@ -50,7 +50,7 @@ export default function Practice() {
                     <input type="radio" name="topic" value={t} checked={topic === t} onChange={() => setTopic(t)} className="sr-only" />
                     {t === 'mixed' ? 'Mixed (all topics)' : TOPIC_LABELS[t]}
                   </span>
-                  <span className="text-xs text-slate-500">{t === 'mixed' ? MATH.length : counts[t]} q</span>
+                  <span className="text-xs text-slate-600 dark:text-slate-400">{t === 'mixed' ? MATH.length : counts[t]} q</span>
                 </label>
               ))}
             </div>

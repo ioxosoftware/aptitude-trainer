@@ -1,5 +1,4 @@
-import { useMemo } from 'react';
-import { Bar, BarChart, CartesianGrid, LabelList, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
+import { lazy, Suspense, useMemo } from 'react';
 import { getQuestion } from '../data/bank';
 import { SKILL_LABELS, TOPIC_LABELS } from '../data/types';
 import { chartColors, useDark } from '../hooks/useDark';
@@ -9,38 +8,26 @@ import { Card, PageTitle, pct, secs } from '../components/ui';
 import { ERROR_LABELS } from '../components/Feedback';
 
 function AreaChart({ rows, labels }: { rows: AreaStat[]; labels: Record<string, string> }) {
-  const dark = useDark();
-  const c = chartColors(dark);
-  const data = rows.map((r) => ({
-    name: labels[r.key],
-    accuracy: r.accuracy == null ? 0 : Math.round(r.accuracy * 100),
-    label: r.accuracy == null ? 'not yet' : `${Math.round(r.accuracy * 100)}%`,
-    attempts: r.attempts,
-    avg: secs(r.avgMs),
-  }));
+  const c = chartColors(useDark());
   return (
     <>
-      <div style={{ height: rows.length * 34 + 30 }}>
-        <ResponsiveContainer width="100%" height="100%">
-          <BarChart data={data} layout="vertical" margin={{ left: 0, right: 48, top: 4, bottom: 4 }} barCategoryGap={6}>
-            <CartesianGrid horizontal={false} stroke={c.grid} />
-            <XAxis type="number" domain={[0, 100]} tickFormatter={(v) => `${v}%`} tick={{ fill: c.text, fontSize: 12 }} stroke={c.grid} />
-            <YAxis type="category" dataKey="name" width={130} tick={{ fill: c.text, fontSize: 12 }} stroke={c.grid} />
-            <Tooltip
-              cursor={{ fill: dark ? '#ffffff10' : '#00000008' }}
-              contentStyle={{ background: c.surface, border: `1px solid ${c.grid}`, borderRadius: 8 }}
-              formatter={(_v, _n, p) => [`${p.payload.label} of ${p.payload.attempts} · avg ${p.payload.avg}`, 'Accuracy']}
-            />
-            <Bar dataKey="accuracy" fill={c.s1} radius={[0, 4, 4, 0]} isAnimationActive={false}>
-              <LabelList dataKey="label" position="right" style={{ fill: c.text, fontSize: 12 }} />
-            </Bar>
-          </BarChart>
-        </ResponsiveContainer>
-      </div>
+      <ul className="space-y-2" aria-label="Accuracy by area">
+        {rows.map((r) => (
+          <li key={r.key} className="grid grid-cols-[8.5rem_1fr_3.5rem] items-center gap-2 text-sm" title={`${pct(r.accuracy)} of ${r.attempts} · avg ${secs(r.avgMs)}`}>
+            <span className="leading-tight text-slate-700 dark:text-slate-300">{labels[r.key]}</span>
+            <span className="relative h-4 rounded bg-slate-100 dark:bg-slate-800">
+              {r.accuracy != null && (
+                <span className="absolute inset-y-0 left-0 rounded" style={{ width: `${Math.max(2, r.accuracy * 100)}%`, background: c.s1 }} />
+              )}
+            </span>
+            <span className="text-right tabular-nums text-slate-700 dark:text-slate-300">{r.accuracy == null ? 'not yet' : pct(r.accuracy)}</span>
+          </li>
+        ))}
+      </ul>
       <details className="mt-2 text-sm">
-        <summary className="cursor-pointer text-slate-500">Table view</summary>
+        <summary className="cursor-pointer text-slate-600 dark:text-slate-400">Table view</summary>
         <table className="mt-2 w-full text-left">
-          <thead><tr className="text-slate-500"><th className="font-medium">Area</th><th className="font-medium">Accuracy</th><th className="font-medium">Tried</th><th className="font-medium">Avg time</th></tr></thead>
+          <thead><tr className="text-slate-600 dark:text-slate-400"><th className="font-medium">Area</th><th className="font-medium">Accuracy</th><th className="font-medium">Tried</th><th className="font-medium">Avg time</th></tr></thead>
           <tbody>
             {rows.map((r) => (
               <tr key={r.key} className="border-t border-slate-200 dark:border-slate-800">
@@ -54,41 +41,7 @@ function AreaChart({ rows, labels }: { rows: AreaStat[]; labels: Record<string, 
   );
 }
 
-function MockHistory() {
-  const mocks = useStore((s) => s.mocks);
-  const c = chartColors(useDark());
-  if (!mocks.length) return <p className="text-sm text-slate-500">Take a mock exam to start the chart.</p>;
-  const data = mocks.map((m, i) => ({
-    name: `#${i + 1}`,
-    Math: Math.round((m.mathCorrect / m.mathTotal) * 100),
-    Reading: Math.round((m.readingCorrect / Math.max(1, m.readingTotal)) * 100),
-    date: new Date(m.at).toLocaleDateString(),
-  }));
-  return (
-    <>
-      <div className="h-56">
-        <ResponsiveContainer width="100%" height="100%">
-          <LineChart data={data} margin={{ left: -16, right: 16, top: 8, bottom: 0 }}>
-            <CartesianGrid vertical={false} stroke={c.grid} />
-            <XAxis dataKey="name" tick={{ fill: c.text, fontSize: 12 }} stroke={c.grid} />
-            <YAxis domain={[0, 100]} tickFormatter={(v) => `${v}%`} tick={{ fill: c.text, fontSize: 12 }} stroke={c.grid} />
-            <Tooltip contentStyle={{ background: c.surface, border: `1px solid ${c.grid}`, borderRadius: 8 }} formatter={(v) => `${v}%`} labelFormatter={(l, p) => `${l} · ${p?.[0]?.payload.date ?? ''}`} />
-            <Legend wrapperStyle={{ fontSize: 12 }} />
-            <Line type="monotone" dataKey="Math" stroke={c.s1} strokeWidth={2} dot={{ r: 4 }} isAnimationActive={false} />
-            <Line type="monotone" dataKey="Reading" stroke={c.s2} strokeWidth={2} strokeDasharray="6 3" dot={{ r: 4 }} isAnimationActive={false} />
-          </LineChart>
-        </ResponsiveContainer>
-      </div>
-      <details className="mt-2 text-sm">
-        <summary className="cursor-pointer text-slate-500">Table view</summary>
-        <table className="mt-2 w-full text-left">
-          <thead><tr className="text-slate-500"><th className="font-medium">Mock</th><th className="font-medium">Date</th><th className="font-medium">Math</th><th className="font-medium">Reading</th></tr></thead>
-          <tbody>{data.map((d) => <tr key={d.name} className="border-t border-slate-200 dark:border-slate-800"><td className="py-1">{d.name}</td><td>{d.date}</td><td>{d.Math}%</td><td>{d.Reading}%</td></tr>)}</tbody>
-        </table>
-      </details>
-    </>
-  );
-}
+const MockHistory = lazy(() => import('../components/MockHistoryChart'));
 
 export default function Stats() {
   const attempts = useStore((s) => s.attempts);
@@ -117,7 +70,7 @@ export default function Stats() {
       </Card>
       <Card>
         <h2 className="mb-2 font-bold">Mock exam scores</h2>
-        <MockHistory />
+        <Suspense fallback={<p className="h-56 text-sm text-slate-500">Loading chart…</p>}><MockHistory /></Suspense>
       </Card>
       {tally.length > 0 && (
         <Card>

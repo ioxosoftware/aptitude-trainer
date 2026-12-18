@@ -18,16 +18,18 @@ export interface PlanInput {
   readingIsWeak: boolean;
   reviewsDue: number;
   lastMockAt?: string;
+  /** number of distinct days with any practice; the first mock waits until there are a couple */
+  studyDays?: number;
 }
 
 export const FINAL_WEEK_MOCK_DAYS = [6, 3];
 
 /** Should today be a full mock-exam day? */
-export function isMockDay(input: Pick<PlanInput, 'now' | 'testDate' | 'lastMockAt'>): boolean {
+export function isMockDay(input: Pick<PlanInput, 'now' | 'testDate' | 'lastMockAt' | 'studyDays'>): boolean {
   const left = input.testDate ? daysBetween(input.now, input.testDate) : null;
   if (left !== null && left <= 2) return false;
   if (left !== null && left <= 7) return FINAL_WEEK_MOCK_DAYS.includes(left);
-  if (!input.lastMockAt) return true;
+  if (!input.lastMockAt) return (input.studyDays ?? 2) >= 2;
   return daysBetween(input.lastMockAt, input.now) >= 7;
 }
 
