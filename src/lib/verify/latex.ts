@@ -62,5 +62,5 @@ export function latexToAscii(input: string): string {
 
 /** Insert explicit multiplication where mathjs would otherwise see a function call. */
 export function explicitMultiply(expr: string): string {
-  return expr.replace(/(?<!sqr)([a-zA-Z0-9)])\s*\(/g, '$1*(');
+  return expr.replace(/(?<!sqr|ab)([a-zA-Z0-9)])\s*\(/g, '$1*(');
 }

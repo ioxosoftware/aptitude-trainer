@@ -79,6 +79,9 @@ describe('verifyMath', () => {
     const r = verifyMath(q({ choices: ['$1$', '$2$', '$3$', '$4$'], verify: { kind: 'evaluate', expr: '1234*56' } }));
     expect(r.messages.join()).toMatch(/no-calculator/);
   });
+  it('supports abs() in specs', () => {
+    expect(verifyMath(q({ choices: ['$7$', '$-7$', '$1$', '$13$'], answer: 0, verify: { kind: 'evaluate', expr: 'abs(2x-3)', vars: { x: -2 } } })).status).toBe('pass');
+  });
   it('reports unverified questions', () => {
     expect(verifyMath(q({})).status).toBe('unverified');
   });

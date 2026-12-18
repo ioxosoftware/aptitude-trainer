@@ -1,0 +1,626 @@
+[
+  {
+    "id": "fops-002",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 1,
+    "prompt": "If $f(x) = x + 4$ and $g(x) = 2x$, what is $(f + g)(3)$?",
+    "choices": [
+      "$42$",
+      "$10$",
+      "$13$",
+      "$9$"
+    ],
+    "answer": 2,
+    "solution": "$(f + g)(3) = f(3) + g(3) = (3 + 4) + 2(3) = 7 + 6 = 13$.",
+    "speedTip": "Find each function's value separately, then add. 42 is the product $f(3) \\cdot g(3)$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(3+4)+2*3"
+    }
+  },
+  {
+    "id": "fops-003",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 1,
+    "prompt": "If $f(x) = 3x$ and $g(x) = x - 2$, what is $f(g(5))$?",
+    "choices": [
+      "$13$",
+      "$9$",
+      "$15$",
+      "$3$"
+    ],
+    "answer": 1,
+    "solution": "Inside first: $g(5) = 5 - 2 = 3$. Then $f(3) = 3(3) = 9$.",
+    "speedTip": "13 is $g(f(5))$ — always start with the function written closest to the number.",
+    "verify": {
+      "kind": "compose",
+      "f": "3x",
+      "g": "x-2",
+      "at": 5,
+      "order": "f(g(x))"
+    }
+  },
+  {
+    "id": "fops-004",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 1,
+    "prompt": "If $f(x) = x^2$ and $g(x) = x + 1$, what is $g(f(3))$?",
+    "choices": [
+      "$16$",
+      "$7$",
+      "$9$",
+      "$10$"
+    ],
+    "answer": 3,
+    "solution": "Inside first: $f(3) = 3^2 = 9$. Then $g(9) = 9 + 1 = 10$.",
+    "speedTip": "16 is $f(g(3)) = 4^2$, the reverse order.",
+    "verify": {
+      "kind": "compose",
+      "f": "x^2",
+      "g": "x+1",
+      "at": 3,
+      "order": "g(f(x))"
+    }
+  },
+  {
+    "id": "fops-005",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 1,
+    "prompt": "If $f(x) = 5x - 1$ and $g(x) = x + 3$, what is $(f - g)(2)$?",
+    "choices": [
+      "$14$",
+      "$-4$",
+      "$8$",
+      "$4$"
+    ],
+    "answer": 3,
+    "solution": "$f(2) = 10 - 1 = 9$ and $g(2) = 2 + 3 = 5$. So $(f - g)(2) = 9 - 5 = 4$.",
+    "speedTip": "Order matters for subtraction: $f - g$, not $g - f$ (which gives $-4$).",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(5*2-1)-(2+3)"
+    }
+  },
+  {
+    "id": "fops-006",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 1,
+    "prompt": "If $f(x) = x - 4$ and $g(x) = x + 4$, what is $(f \\cdot g)(5)$?",
+    "choices": [
+      "$10$",
+      "$21$",
+      "$9$",
+      "$25$"
+    ],
+    "answer": 2,
+    "solution": "$f(5) = 1$ and $g(5) = 9$, so $(f \\cdot g)(5) = 1 \\cdot 9 = 9$.",
+    "speedTip": "10 is $f(5) + g(5)$ — the dot means multiply.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(5-4)*(5+4)"
+    }
+  },
+  {
+    "id": "fops-007",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 1,
+    "prompt": "If $f(x) = x + 7$, what is $f^{-1}(10)$?",
+    "choices": [
+      "$17$",
+      "$-3$",
+      "$3$",
+      "$\\frac{10}{7}$"
+    ],
+    "answer": 2,
+    "solution": "$f^{-1}(10)$ is the input that gives an output of 10. Solve $x + 7 = 10$: $x = 3$.",
+    "speedTip": "The inverse undoes $f$: $f$ adds 7, so $f^{-1}$ subtracts 7. $10 - 7 = 3$.",
+    "verify": {
+      "kind": "inverse",
+      "f": "x+7",
+      "at": 10
+    }
+  },
+  {
+    "id": "fops-008",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 1,
+    "prompt": "The graph of $y = x^2$ is shifted up 5 units. Which equation describes the new graph?",
+    "choices": [
+      "$y = x^2 + 5$",
+      "$y = (x + 5)^2$",
+      "$y = (x - 5)^2$",
+      "$y = 5x^2$"
+    ],
+    "answer": 0,
+    "solution": "A vertical shift adds to the whole output: up 5 means $y = x^2 + 5$.",
+    "speedTip": "Changes outside the function move it up/down; changes inside the parentheses move it left/right.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "x^2+5"
+    }
+  },
+  {
+    "id": "fops-009",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 1,
+    "prompt": "If $f(x) = 2x$, which of the following is $f^{-1}(x)$?",
+    "choices": [
+      "$f^{-1}(x) = -2x$",
+      "$f^{-1}(x) = \\frac{x}{2}$",
+      "$f^{-1}(x) = \\frac{1}{2x}$",
+      "$f^{-1}(x) = x - 2$"
+    ],
+    "answer": 1,
+    "solution": "$f$ doubles its input, so the inverse halves it: $f^{-1}(x) = \\frac{x}{2}$. Check: $f(3) = 6$ and $\\frac{6}{2} = 3$.",
+    "speedTip": "$f^{-1}$ is the inverse function, not the reciprocal $\\frac{1}{f(x)}$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "x/2"
+    }
+  },
+  {
+    "id": "fops-010",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = 2x + 1$ and $g(x) = x^2 - 3$, what is $f(g(-2))$?",
+    "choices": [
+      "$3$",
+      "$6$",
+      "$-13$",
+      "$1$"
+    ],
+    "answer": 0,
+    "solution": "$g(-2) = (-2)^2 - 3 = 4 - 3 = 1$. Then $f(1) = 2(1) + 1 = 3$.",
+    "speedTip": "6 is $g(f(-2))$, and $-13$ comes from treating $(-2)^2$ as $-4$.",
+    "verify": {
+      "kind": "compose",
+      "f": "2x+1",
+      "g": "x^2-3",
+      "at": -2,
+      "order": "f(g(x))"
+    }
+  },
+  {
+    "id": "fops-011",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = x^2 + 1$ and $g(x) = 3x - 2$, what is $g(f(2))$?",
+    "choices": [
+      "$17$",
+      "$15$",
+      "$13$",
+      "$37$"
+    ],
+    "answer": 2,
+    "solution": "$f(2) = 4 + 1 = 5$. Then $g(5) = 3(5) - 2 = 13$.",
+    "speedTip": "17 is $f(g(2)) = f(4)$ — the reverse order.",
+    "verify": {
+      "kind": "compose",
+      "f": "x^2+1",
+      "g": "3x-2",
+      "at": 2,
+      "order": "g(f(x))"
+    }
+  },
+  {
+    "id": "fops-012",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = 3x + 1$ and $g(x) = x - 4$, which expression is equal to $f(g(x))$?",
+    "choices": [
+      "$3x - 3$",
+      "$3x - 11$",
+      "$3x + 13$",
+      "$3x^2 - 11x - 4$"
+    ],
+    "answer": 1,
+    "solution": "Put $g(x)$ in for $x$ in $f$: $f(x - 4) = 3(x - 4) + 1 = 3x - 12 + 1 = 3x - 11$.",
+    "speedTip": "Check with $x = 4$: $g(4) = 0$ and $f(0) = 1$. Only $3x - 11$ gives 1 at $x = 4$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "3(x-4)+1"
+    }
+  },
+  {
+    "id": "fops-013",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = x + 2$ and $g(x) = x^2$, which expression is equal to $g(f(x))$?",
+    "choices": [
+      "$x^2 + 2$",
+      "$x^2 + 4$",
+      "$x^2 + 4x + 4$",
+      "$x^2 + 2x + 4$"
+    ],
+    "answer": 2,
+    "solution": "$g(f(x)) = (x + 2)^2 = (x + 2)(x + 2) = x^2 + 4x + 4$.",
+    "speedTip": "$x^2 + 2$ is $f(g(x))$. And $(x + 2)^2$ is never just $x^2 + 4$ — don't forget the middle term.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(x+2)^2"
+    }
+  },
+  {
+    "id": "fops-014",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = 4x + 5$, what is $f^{-1}(17)$?",
+    "choices": [
+      "$3$",
+      "$73$",
+      "$\\frac{11}{2}$",
+      "$12$"
+    ],
+    "answer": 0,
+    "solution": "Solve $4x + 5 = 17$: $4x = 12$, so $x = 3$.",
+    "speedTip": "73 is $f(17)$. The inverse undoes the steps in reverse: subtract 5, then divide by 4.",
+    "verify": {
+      "kind": "inverse",
+      "f": "4x+5",
+      "at": 17
+    }
+  },
+  {
+    "id": "fops-015",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = \\frac{x - 3}{2}$, which of the following is $f^{-1}(x)$?",
+    "choices": [
+      "$f^{-1}(x) = 2x - 3$",
+      "$f^{-1}(x) = \\frac{x + 3}{2}$",
+      "$f^{-1}(x) = \\frac{2}{x - 3}$",
+      "$f^{-1}(x) = 2x + 3$"
+    ],
+    "answer": 3,
+    "solution": "Write $y = \\frac{x - 3}{2}$ and swap: $x = \\frac{y - 3}{2}$. Then $2x = y - 3$, so $y = 2x + 3$.",
+    "speedTip": "$f$ subtracts 3 then halves; undo in reverse: double, then add 3. Check: $f(5) = 1$, and $2(1) + 3 = 5$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "2x+3"
+    }
+  },
+  {
+    "id": "fops-016",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "The graph of $y = x^2$ is shifted 3 units right and 2 units down. Which equation describes the new graph?",
+    "choices": [
+      "$y = (x - 3)^2 - 2$",
+      "$y = (x + 3)^2 - 2$",
+      "$y = (x - 3)^2 + 2$",
+      "$y = (x - 2)^2 + 3$"
+    ],
+    "answer": 0,
+    "solution": "Right 3 means replace $x$ with $x - 3$; down 2 means subtract 2 from the output: $y = (x - 3)^2 - 2$.",
+    "speedTip": "Inside shifts feel backwards: $x - 3$ moves right. The new vertex is $(3, -2)$ — plug $x = 3$ and check you get $-2$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(x-3)^2-2"
+    }
+  },
+  {
+    "id": "fops-017",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "The graph of $f(x) = x^2 - 4x$ is reflected across the $x$-axis. Which equation describes the new graph?",
+    "choices": [
+      "$y = x^2 + 4x$",
+      "$y = -x^2 + 4x$",
+      "$y = -x^2 - 4x$",
+      "$y = x^2 - 4x - 1$"
+    ],
+    "answer": 1,
+    "solution": "Reflecting across the $x$-axis flips the sign of every output: $y = -f(x) = -(x^2 - 4x) = -x^2 + 4x$.",
+    "speedTip": "$x^2 + 4x$ is $f(-x)$, the reflection across the $y$-axis. For the $x$-axis, negate the whole function.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "-(x^2-4x)"
+    }
+  },
+  {
+    "id": "fops-018",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = x + 3$ and $g(x) = x - 3$, which expression is equal to $(f \\cdot g)(x)$?",
+    "choices": [
+      "$x^2 - 9$",
+      "$x^2 + 9$",
+      "$2x$",
+      "$x^2 - 6x - 9$"
+    ],
+    "answer": 0,
+    "solution": "$(f \\cdot g)(x) = (x + 3)(x - 3) = x^2 - 3x + 3x - 9 = x^2 - 9$.",
+    "speedTip": "Difference of squares: $(a + b)(a - b) = a^2 - b^2$. $2x$ is $(f + g)(x)$.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(x+3)(x-3)"
+    }
+  },
+  {
+    "id": "fops-019",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = 4x^2 - x + 2$ and $g(x) = x^2 - 3x - 5$, which expression is equal to $(f - g)(x)$?",
+    "choices": [
+      "$3x^2 + 2x + 7$",
+      "$3x^2 - 4x - 3$",
+      "$5x^2 - 4x - 3$",
+      "$3x^2 + 2x - 3$"
+    ],
+    "answer": 0,
+    "solution": "Subtract every term of $g$: $(4x^2 - x + 2) - (x^2 - 3x - 5) = 4x^2 - x + 2 - x^2 + 3x + 5 = 3x^2 + 2x + 7$.",
+    "speedTip": "Check with $x = 0$: $f(0) - g(0) = 2 - (-5) = 7$. Only one choice has constant 7.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(4x^2-x+2)-(x^2-3x-5)"
+    }
+  },
+  {
+    "id": "fops-020",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = \\frac{12}{x}$ and $g(x) = x + 2$, what is $f(g(1))$?",
+    "choices": [
+      "$14$",
+      "$4$",
+      "$6$",
+      "$13$"
+    ],
+    "answer": 1,
+    "solution": "$g(1) = 1 + 2 = 3$. Then $f(3) = \\frac{12}{3} = 4$.",
+    "speedTip": "14 is $g(f(1)) = g(12)$.",
+    "verify": {
+      "kind": "compose",
+      "f": "12/x",
+      "g": "x+2",
+      "at": 1,
+      "order": "f(g(x))"
+    }
+  },
+  {
+    "id": "fops-021",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = 2x - 3$, what is $f(f(4))$?",
+    "choices": [
+      "$5$",
+      "$13$",
+      "$7$",
+      "$25$"
+    ],
+    "answer": 2,
+    "solution": "$f(4) = 8 - 3 = 5$. Then $f(5) = 10 - 3 = 7$.",
+    "speedTip": "5 is only the first step; 25 squares $f(4)$ instead of applying $f$ again.",
+    "verify": {
+      "kind": "compose",
+      "f": "2x-3",
+      "g": "2x-3",
+      "at": 4,
+      "order": "f(g(x))"
+    }
+  },
+  {
+    "id": "fops-022",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "The graph of $f(x) = x^2 + 1$ is stretched vertically by a factor of 3. Which equation describes the new graph?",
+    "choices": [
+      "$y = 3x^2 + 1$",
+      "$y = 3x^2 + 3$",
+      "$y = (3x)^2 + 1$",
+      "$y = x^2 + 4$"
+    ],
+    "answer": 1,
+    "solution": "A vertical stretch multiplies every output by 3: $y = 3f(x) = 3(x^2 + 1) = 3x^2 + 3$.",
+    "speedTip": "At $x = 0$ the original value is 1, so the stretched value must be 3 — only $3x^2 + 3$ gives that.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "3(x^2+1)"
+    }
+  },
+  {
+    "id": "fops-023",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = x^2 - x$ and $g(x) = -2x$, what is $g(f(-3))$?",
+    "choices": [
+      "$30$",
+      "$-24$",
+      "$24$",
+      "$-12$"
+    ],
+    "answer": 1,
+    "solution": "$f(-3) = (-3)^2 - (-3) = 9 + 3 = 12$. Then $g(12) = -2(12) = -24$.",
+    "speedTip": "30 is $f(g(-3)) = f(6)$. Watch the double negative: $-(-3) = +3$.",
+    "verify": {
+      "kind": "compose",
+      "f": "x^2-x",
+      "g": "-2x",
+      "at": -3,
+      "order": "g(f(x))"
+    }
+  },
+  {
+    "id": "fops-024",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 2,
+    "prompt": "If $f(x) = x^2 - 4$ and $g(x) = x + 2$, what is $\\left(\\frac{f}{g}\\right)(4)$?",
+    "choices": [
+      "$6$",
+      "$3$",
+      "$\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 3,
+    "solution": "$f(4) = 16 - 4 = 12$ and $g(4) = 6$. So $\\left(\\frac{f}{g}\\right)(4) = \\frac{12}{6} = 2$.",
+    "speedTip": "Shortcut: $\\frac{x^2 - 4}{x + 2} = x - 2$, and $4 - 2 = 2$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(4^2-4)/(4+2)"
+    }
+  },
+  {
+    "id": "fops-025",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 3,
+    "prompt": "If $f(x) = x^3 + 2$, what is $f^{-1}(29)$?",
+    "choices": [
+      "$27$",
+      "$9$",
+      "$3$",
+      "$-3$"
+    ],
+    "answer": 2,
+    "solution": "Solve $x^3 + 2 = 29$: $x^3 = 27$, so $x = 3$.",
+    "speedTip": "27 is the value of $x^3$, not $x$ — take the cube root as the last step.",
+    "verify": {
+      "kind": "inverse",
+      "f": "x^3+2",
+      "at": 29
+    }
+  },
+  {
+    "id": "fops-026",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 3,
+    "prompt": "If $f(x) = x^2 - 1$ and $g(x) = 2x + 3$, which expression is equal to $f(g(x))$?",
+    "choices": [
+      "$4x^2 + 12x + 8$",
+      "$2x^2 + 1$",
+      "$4x^2 + 8$",
+      "$2x^2 + 12x + 8$"
+    ],
+    "answer": 0,
+    "solution": "$f(g(x)) = (2x + 3)^2 - 1 = 4x^2 + 12x + 9 - 1 = 4x^2 + 12x + 8$.",
+    "speedTip": "$2x^2 + 1$ is $g(f(x))$. Test $x = 1$: $g(1) = 5$ and $f(5) = 24$; only $4x^2 + 12x + 8$ gives 24.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "(2x+3)^2-1"
+    }
+  },
+  {
+    "id": "fops-027",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 3,
+    "prompt": "If $f(x) = \\frac{3}{x} + 2$, which of the following is $f^{-1}(x)$?",
+    "choices": [
+      "$f^{-1}(x) = \\frac{3}{x - 2}$",
+      "$f^{-1}(x) = \\frac{x - 2}{3}$",
+      "$f^{-1}(x) = \\frac{3}{x} - 2$",
+      "$f^{-1}(x) = \\frac{3}{x + 2}$"
+    ],
+    "answer": 0,
+    "solution": "Swap $x$ and $y$: $x = \\frac{3}{y} + 2$. Then $x - 2 = \\frac{3}{y}$, so $y = \\frac{3}{x - 2}$.",
+    "speedTip": "Test a value: $f(1) = 5$, so $f^{-1}(5)$ must be 1. $\\frac{3}{5 - 2} = 1$. ✓",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "3/(x-2)"
+    }
+  },
+  {
+    "id": "fops-028",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 3,
+    "prompt": "Let $f(x) = 2x + k$ and $g(x) = x^2$. If $f(g(3)) = 20$, what is $g(f(1))$?",
+    "choices": [
+      "$4$",
+      "$36$",
+      "$20$",
+      "$16$"
+    ],
+    "answer": 3,
+    "solution": "$g(3) = 9$, so $f(9) = 18 + k = 20$ and $k = 2$. Then $f(1) = 2 + 2 = 4$ and $g(4) = 16$.",
+    "speedTip": "Find $k$ first; 4 is $f(1)$, only halfway to $g(f(1))$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "(2*1+2)^2"
+    }
+  },
+  {
+    "id": "fops-029",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 3,
+    "prompt": "If $f(x) = x^2$, which equation describes $g(x) = -2f(x + 1) + 3$?",
+    "choices": [
+      "$g(x) = -2(x - 1)^2 + 3$",
+      "$g(x) = -2(x + 1)^2 + 3$",
+      "$g(x) = 2(x + 1)^2 - 3$",
+      "$g(x) = -2x^2 + 4$"
+    ],
+    "answer": 1,
+    "solution": "Replace $x$ with $x + 1$ inside $f$: $f(x + 1) = (x + 1)^2$. Then multiply by $-2$ and add 3: $g(x) = -2(x + 1)^2 + 3$.",
+    "speedTip": "Check $x = -1$: $f(0) = 0$, so $g(-1) = 3$. Only the correct choice gives 3 there.",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "-2(x+1)^2+3"
+    }
+  },
+  {
+    "id": "fops-030",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 3,
+    "prompt": "If $f(x) = 5x + 2$, what is $f^{-1}(f^{-1}(62))$?",
+    "choices": [
+      "$12$",
+      "$\\frac{12}{5}$",
+      "$10$",
+      "$2$"
+    ],
+    "answer": 3,
+    "solution": "$f^{-1}(x) = \\frac{x - 2}{5}$. First $f^{-1}(62) = \\frac{60}{5} = 12$. Then $f^{-1}(12) = \\frac{10}{5} = 2$.",
+    "speedTip": "Check forward: $f(2) = 12$ and $f(12) = 62$. ✓",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "((62-2)/5-2)/5"
+    }
+  },
+  {
+    "id": "fops-031",
+    "section": "math",
+    "topic": "function-ops",
+    "difficulty": 3,
+    "prompt": "If $f(x) = x^2 + 1$ and $f(g(x)) = (x - 4)^2 + 1$, which of the following could be $g(x)$?",
+    "choices": [
+      "$g(x) = x + 4$",
+      "$g(x) = x^2 - 4$",
+      "$g(x) = (x - 4)^2$",
+      "$g(x) = x - 4$"
+    ],
+    "answer": 3,
+    "solution": "$f$ squares its input and adds 1. Since $f(g(x)) = (x - 4)^2 + 1$, the input being squared is $x - 4$, so $g(x) = x - 4$.",
+    "speedTip": "Plug in: $f(x - 4) = (x - 4)^2 + 1$. ✓",
+    "verify": {
+      "kind": "equivalent",
+      "expr": "x-4"
+    }
+  }
+]

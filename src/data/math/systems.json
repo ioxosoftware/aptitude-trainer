@@ -1,0 +1,714 @@
+[
+  {
+    "id": "systems-002",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 1,
+    "prompt": "If $x + y = 10$ and $x - y = 4$, what is the value of $x$?",
+    "choices": [
+      "$3$",
+      "$7$",
+      "$6$",
+      "$14$"
+    ],
+    "answer": 1,
+    "solution": "Add the equations: $2x = 14$, so $x = 7$. (Then $y = 3$.)",
+    "speedTip": "Adding cancels $y$ right away.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x+y=10",
+        "x-y=4"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-003",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 1,
+    "prompt": "If $y = 2x$ and $x + y = 12$, what is the value of $y$?",
+    "choices": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$24$"
+    ],
+    "answer": 2,
+    "solution": "Substitute $y = 2x$: $x + 2x = 12$, so $3x = 12$ and $x = 4$. Then $y = 2(4) = 8$.",
+    "speedTip": "The question asks for $y$, not $x$ — 4 is the trap.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "y=2x",
+        "x+y=12"
+      ],
+      "ask": "y"
+    }
+  },
+  {
+    "id": "systems-004",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 1,
+    "prompt": "Which ordered pair $(x, y)$ solves the system $y = x + 3$ and $2x + y = 12$?",
+    "choices": [
+      "$(6, 3)$",
+      "$(3, 6)$",
+      "$(2, 5)$",
+      "$(4, 4)$"
+    ],
+    "answer": 1,
+    "solution": "Substitute: $2x + (x + 3) = 12$, so $3x = 9$ and $x = 3$. Then $y = 3 + 3 = 6$.",
+    "speedTip": "Test the choices in both equations: only $(3, 6)$ works in both.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "y=x+3",
+        "2x+y=12"
+      ],
+      "ask": "pair"
+    }
+  },
+  {
+    "id": "systems-005",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 1,
+    "prompt": "If $3x + 2y = 16$ and $x = 2$, what is the value of $y$?",
+    "choices": [
+      "$10$",
+      "$7$",
+      "$3$",
+      "$5$"
+    ],
+    "answer": 3,
+    "solution": "Substitute $x = 2$: $6 + 2y = 16$, so $2y = 10$ and $y = 5$.",
+    "speedTip": "Don't stop at $2y = 10$ — divide by 2.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "3x+2y=16",
+        "x=2"
+      ],
+      "ask": "y"
+    }
+  },
+  {
+    "id": "systems-006",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 1,
+    "prompt": "If $x + y = 9$ and $x - y = 1$, what is the value of $x + y$?",
+    "choices": [
+      "$5$",
+      "$4$",
+      "$10$",
+      "$9$"
+    ],
+    "answer": 3,
+    "solution": "The first equation already says $x + y = 9$. (Solving gives $x = 5$, $y = 4$, and $5 + 4 = 9$.)",
+    "speedTip": "Read what is asked: sometimes the answer is given directly.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x+y=9",
+        "x-y=1"
+      ],
+      "ask": "sum"
+    }
+  },
+  {
+    "id": "systems-007",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 1,
+    "prompt": "If $2x + 3y = 13$ and $2x - y = 1$, what is the value of $y$?",
+    "choices": [
+      "$3$",
+      "$2$",
+      "$-3$",
+      "$4$"
+    ],
+    "answer": 0,
+    "solution": "Subtract the second equation from the first: $4y = 12$, so $y = 3$. (Then $x = 2$.)",
+    "speedTip": "Same $x$ coefficient: subtract the equations to eliminate $x$.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "2x+3y=13",
+        "2x-y=1"
+      ],
+      "ask": "y"
+    }
+  },
+  {
+    "id": "systems-008",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 1,
+    "prompt": "Adult tickets cost \\$8 and child tickets cost \\$5. A family bought 5 tickets for \\$34. How many adult tickets did they buy?",
+    "choices": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$1$"
+    ],
+    "answer": 1,
+    "solution": "Let $a$ = adult, $c$ = child: $a + c = 5$ and $8a + 5c = 34$. Substitute $c = 5 - a$: $8a + 25 - 5a = 34$, so $3a = 9$ and $a = 3$.",
+    "speedTip": "Test choices: 3 adults and 2 children cost $24 + 10 = 34$. ✔",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x+y=5",
+        "8x+5y=34"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-009",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 1,
+    "prompt": "If $y = 3x - 1$ and $y = x + 5$, what is the value of $x$?",
+    "choices": [
+      "$2$",
+      "$8$",
+      "$-3$",
+      "$3$"
+    ],
+    "answer": 3,
+    "solution": "Set the expressions equal: $3x - 1 = x + 5$. Then $2x = 6$, so $x = 3$. (And $y = 8$.)",
+    "speedTip": "When both equations are solved for $y$, set them equal.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "y=3x-1",
+        "y=x+5"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-010",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "Which ordered pair $(x, y)$ solves the system $3x + 2y = 12$ and $5x - 2y = 4$?",
+    "choices": [
+      "$(3, 2)$",
+      "$(2, 3)$",
+      "$(2, -3)$",
+      "$(4, 0)$"
+    ],
+    "answer": 1,
+    "solution": "Add the equations: $8x = 16$, so $x = 2$. Then $6 + 2y = 12$, so $y = 3$.",
+    "speedTip": "$(4, 0)$ fits the first equation only — always check both.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "3x+2y=12",
+        "5x-2y=4"
+      ],
+      "ask": "pair"
+    }
+  },
+  {
+    "id": "systems-011",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "If $2x + 5y = 1$ and $3x - 2y = 11$, what is the value of $y$?",
+    "choices": [
+      "$1$",
+      "$-1$",
+      "$3$",
+      "$-2$"
+    ],
+    "answer": 1,
+    "solution": "Multiply the first by 2 and the second by 5: $4x + 10y = 2$ and $15x - 10y = 55$. Add: $19x = 57$, so $x = 3$. Then $6 + 5y = 1$, so $y = -1$.",
+    "speedTip": "After finding $x = 3$, substitute into the simpler-looking equation.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "2x+5y=1",
+        "3x-2y=11"
+      ],
+      "ask": "y"
+    }
+  },
+  {
+    "id": "systems-012",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "If $x = 2y - 3$ and $4x - 5y = 3$, what is the value of $x$?",
+    "choices": [
+      "$5$",
+      "$9$",
+      "$7$",
+      "$3$"
+    ],
+    "answer": 2,
+    "solution": "Substitute: $4(2y - 3) - 5y = 3$, so $8y - 12 - 5y = 3$, $3y = 15$, $y = 5$. Then $x = 2(5) - 3 = 7$.",
+    "speedTip": "5 is $y$ — finish by computing $x$.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x=2y-3",
+        "4x-5y=3"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-013",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "A jar holds 30 coins, all dimes and quarters, worth \\$4.50 in total. How many quarters are in the jar?",
+    "choices": [
+      "$20$",
+      "$18$",
+      "$10$",
+      "$12$"
+    ],
+    "answer": 2,
+    "solution": "Let $d$ = dimes, $q$ = quarters: $d + q = 30$ and $10d + 25q = 450$ (in cents). Substitute $d = 30 - q$: $300 - 10q + 25q = 450$, so $15q = 150$ and $q = 10$.",
+    "speedTip": "Check: 10 quarters (\\$2.50) + 20 dimes (\\$2.00) = \\$4.50. ✔",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x+y=30",
+        "10x+25y=450"
+      ],
+      "ask": "y"
+    }
+  },
+  {
+    "id": "systems-014",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "Three spools of wire type A and two spools of type B cost \\$310. One spool of A and four spools of B cost \\$270. What is the cost of one spool of type A?",
+    "choices": [
+      "$\\$50$",
+      "$\\$60$",
+      "$\\$80$",
+      "$\\$70$"
+    ],
+    "answer": 3,
+    "solution": "$3a + 2b = 310$ and $a + 4b = 270$. From the second, $a = 270 - 4b$. Substitute: $810 - 12b + 2b = 310$, so $10b = 500$, $b = 50$, and $a = 270 - 200 = 70$.",
+    "speedTip": "Check: $3(70) + 2(50) = 310$ ✔ and $70 + 4(50) = 270$ ✔.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "3x+2y=310",
+        "x+4y=270"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-015",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "If $3x + 2y = 17$ and $2x + 3y = 18$, what is the value of $x + y$?",
+    "choices": [
+      "$7$",
+      "$35$",
+      "$5$",
+      "$-1$"
+    ],
+    "answer": 0,
+    "solution": "Add the equations: $5x + 5y = 35$. Divide by 5: $x + y = 7$. (Indeed $x = 3$, $y = 4$.)",
+    "speedTip": "When the coefficients are swapped, add the equations to get $x + y$ directly.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "3x+2y=17",
+        "2x+3y=18"
+      ],
+      "ask": "sum"
+    }
+  },
+  {
+    "id": "systems-016",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "If $y = -2x + 7$ and $3x - y = 8$, what is the value of $y$?",
+    "choices": [
+      "$3$",
+      "$-1$",
+      "$5$",
+      "$1$"
+    ],
+    "answer": 3,
+    "solution": "Substitute: $3x - (-2x + 7) = 8$, so $5x - 7 = 8$, $x = 3$. Then $y = -6 + 7 = 1$.",
+    "speedTip": "Use parentheses when substituting after a minus sign.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "y=-2x+7",
+        "3x-y=8"
+      ],
+      "ask": "y"
+    }
+  },
+  {
+    "id": "systems-017",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "The sum of two numbers is 42 and their difference is 8. What is the larger number?",
+    "choices": [
+      "$25$",
+      "$17$",
+      "$21$",
+      "$34$"
+    ],
+    "answer": 0,
+    "solution": "$x + y = 42$ and $x - y = 8$. Add: $2x = 50$, so $x = 25$. The smaller is 17.",
+    "speedTip": "Larger number = (sum + difference) ÷ 2 = $(42 + 8) \\div 2 = 25$.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x+y=42",
+        "x-y=8"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-018",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "Rental company A charges \\$40 plus \\$0.25 per mile. Company B charges \\$25 plus \\$0.40 per mile. For how many miles do the two companies charge the same amount?",
+    "choices": [
+      "$60$",
+      "$150$",
+      "$100$",
+      "$40$"
+    ],
+    "answer": 2,
+    "solution": "Set $40 + 0.25m = 25 + 0.40m$. Subtract: $15 = 0.15m$, so $m = 15 \\div 0.15 = 100$.",
+    "speedTip": "B starts \\$15 cheaper but costs \\$0.15 more per mile: $15 \\div 0.15 = 100$.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "y=40+0.25x",
+        "y=25+0.40x"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-019",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "Which ordered pair $(x, y)$ solves the system $5x - 3y = 7$ and $2x + y = 5$?",
+    "choices": [
+      "$(2, 1)$",
+      "$(1, 2)$",
+      "$(2, -1)$",
+      "$(1, 3)$"
+    ],
+    "answer": 0,
+    "solution": "From the second equation, $y = 5 - 2x$. Substitute: $5x - 3(5 - 2x) = 7$, so $11x - 15 = 7$, $x = 2$. Then $y = 5 - 4 = 1$.",
+    "speedTip": "Plug choices into the first equation: $5(2) - 3(1) = 7$. ✔",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "5x-3y=7",
+        "2x+y=5"
+      ],
+      "ask": "pair"
+    }
+  },
+  {
+    "id": "systems-020",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "If $\\frac{x}{2} + \\frac{y}{3} = 4$ and $x - y = 3$, what is the value of $x$?",
+    "choices": [
+      "$3$",
+      "$9$",
+      "$4$",
+      "$6$"
+    ],
+    "answer": 3,
+    "solution": "Multiply the first equation by 6: $3x + 2y = 24$. Substitute $x = y + 3$: $3y + 9 + 2y = 24$, so $y = 3$ and $x = 6$.",
+    "speedTip": "Clear fractions first by multiplying through by the LCD (6).",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x/2+y/3=4",
+        "x-y=3"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-021",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "A show sold 200 tickets. Adult tickets cost \\$12 and student tickets cost \\$7. Ticket sales totaled \\$2,000. How many student tickets were sold?",
+    "choices": [
+      "$80$",
+      "$120$",
+      "$100$",
+      "$60$"
+    ],
+    "answer": 0,
+    "solution": "$a + s = 200$ and $12a + 7s = 2000$. Substitute $a = 200 - s$: $2400 - 12s + 7s = 2000$, so $5s = 400$ and $s = 80$.",
+    "speedTip": "If all 200 were adult, sales would be \\$2,400; each student ticket lowers that by \\$5: $400 \\div 5 = 80$.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x+y=200",
+        "12x+7y=2000"
+      ],
+      "ask": "y"
+    }
+  },
+  {
+    "id": "systems-022",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "If $2x + y = 11$ and $x + 2y = 10$, what is the value of $x - y$?",
+    "choices": [
+      "$1$",
+      "$7$",
+      "$21$",
+      "$3$"
+    ],
+    "answer": 0,
+    "solution": "Subtract the second equation from the first: $(2x + y) - (x + 2y) = 11 - 10$, so $x - y = 1$. (Indeed $x = 4$, $y = 3$.)",
+    "speedTip": "Subtracting the equations gives $x - y$ in one step.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "11 - 10"
+    }
+  },
+  {
+    "id": "systems-023",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "Which ordered pair $(x, y)$ solves the system $2x + y = 4$ and $x - y = 5$?",
+    "choices": [
+      "$(3, 2)$",
+      "$(3, -2)$",
+      "$(-2, 3)$",
+      "$(2, 0)$"
+    ],
+    "answer": 1,
+    "solution": "Add the equations: $3x = 9$, so $x = 3$. Then $3 - y = 5$, so $y = -2$.",
+    "speedTip": "Check both: $6 + (-2) = 4$ ✔ and $3 - (-2) = 5$ ✔.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "2x+y=4",
+        "x-y=5"
+      ],
+      "ask": "pair"
+    }
+  },
+  {
+    "id": "systems-024",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 2,
+    "prompt": "An apprentice and a journeyman together earn \\$78 per hour. The journeyman earns \\$22 more per hour than the apprentice. What is the apprentice's hourly rate?",
+    "choices": [
+      "$\\$50$",
+      "$\\$39$",
+      "$\\$56$",
+      "$\\$28$"
+    ],
+    "answer": 3,
+    "solution": "$a + j = 78$ and $j - a = 22$. Subtract: $2a = 56$, so $a = 28$ (and $j = 50$).",
+    "speedTip": "Smaller = (sum − difference) ÷ 2 = $(78 - 22) \\div 2 = 28$.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x+y=78",
+        "y-x=22"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-025",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 3,
+    "prompt": "How many liters of a 20\\% solution must be mixed with a 50\\% solution to make 30 liters of a 30\\% solution?",
+    "choices": [
+      "$10$",
+      "$15$",
+      "$20$",
+      "$18$"
+    ],
+    "answer": 2,
+    "solution": "Let $x$ = liters of 20\\%, $y$ = liters of 50\\%. Then $x + y = 30$ and $0.2x + 0.5y = 0.3(30) = 9$. Multiply by 10: $2x + 5y = 90$. Substitute $y = 30 - x$: $2x + 150 - 5x = 90$, so $3x = 60$ and $x = 20$.",
+    "speedTip": "30\\% is closer to 20\\% than to 50\\%, so you need MORE of the 20\\% solution — more than 15 liters.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x+y=30",
+        "2x+5y=90"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-026",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 3,
+    "prompt": "A boat travels 36 miles downstream in 2 hours and returns the same 36 miles upstream in 3 hours. What is the boat's speed in still water, in miles per hour?",
+    "choices": [
+      "$15$",
+      "$18$",
+      "$12$",
+      "$3$"
+    ],
+    "answer": 0,
+    "solution": "Downstream speed $= 36 \\div 2 = 18$, upstream speed $= 36 \\div 3 = 12$. With boat speed $b$ and current $c$: $b + c = 18$, $b - c = 12$. Add: $2b = 30$, so $b = 15$.",
+    "speedTip": "Still-water speed is the average of the downstream and upstream speeds.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "x+y=18",
+        "x-y=12"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-027",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 3,
+    "prompt": "If $3x - 4y = -6$ and $5x + 6y = 28$, what is the value of $y$?",
+    "choices": [
+      "$2$",
+      "$-3$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 2,
+    "solution": "Multiply the first by 3 and the second by 2: $9x - 12y = -18$ and $10x + 12y = 56$. Add: $19x = 38$, so $x = 2$. Then $6 - 4y = -6$, so $y = 3$.",
+    "speedTip": "Pick multipliers that make the $y$ terms opposites (12 and −12).",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "3x-4y=-6",
+        "5x+6y=28"
+      ],
+      "ask": "y"
+    }
+  },
+  {
+    "id": "systems-028",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 3,
+    "prompt": "A collection of nickels and dimes is worth \\$3.30. There are 9 more dimes than nickels. How many dimes are there?",
+    "choices": [
+      "$16$",
+      "$22$",
+      "$25$",
+      "$30$"
+    ],
+    "answer": 2,
+    "solution": "Let $n$ = nickels, $d$ = dimes: $d = n + 9$ and $5n + 10d = 330$. Substitute: $5n + 10n + 90 = 330$, so $15n = 240$, $n = 16$, and $d = 25$.",
+    "speedTip": "Check: $16(5) + 25(10) = 80 + 250 = 330$ cents. ✔",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "y=x+9",
+        "5x+10y=330"
+      ],
+      "ask": "y"
+    }
+  },
+  {
+    "id": "systems-029",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 3,
+    "prompt": "The perimeter of a rectangle is 46 feet. The length is 5 feet more than twice the width. What is the length, in feet?",
+    "choices": [
+      "$6$",
+      "$17$",
+      "$12$",
+      "$18$"
+    ],
+    "answer": 1,
+    "solution": "$2L + 2W = 46$ and $L = 2W + 5$. Substitute: $2(2W + 5) + 2W = 46$, so $6W + 10 = 46$, $W = 6$, and $L = 17$.",
+    "speedTip": "Divide the perimeter by 2 first: $L + W = 23$.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "2x+2y=46",
+        "x=2y+5"
+      ],
+      "ask": "x"
+    }
+  },
+  {
+    "id": "systems-030",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 3,
+    "prompt": "For what value of $k$ does the system $2x + 3y = 7$ and $4x + ky = 10$ have no solution?",
+    "choices": [
+      "$6$",
+      "$3$",
+      "$-6$",
+      "$5$"
+    ],
+    "answer": 0,
+    "solution": "No solution means the lines are parallel: the $x$ and $y$ coefficients are in the same ratio but the constants are not. Since $4 = 2 \\times 2$, need $k = 2 \\times 3 = 6$. Then the second equation is $2x + 3y = 5$, which contradicts $2x + 3y = 7$.",
+    "speedTip": "Double the first equation: $4x + 6y = 14$. Matching the left side requires $k = 6$, and $14 \\ne 10$.",
+    "verify": {
+      "kind": "evaluate",
+      "expr": "3*4/2"
+    }
+  },
+  {
+    "id": "systems-031",
+    "section": "math",
+    "topic": "systems",
+    "difficulty": 3,
+    "prompt": "If $7x + 3y = 31$ and $3x + 7y = 19$, what is the value of $x + y$?",
+    "choices": [
+      "$50$",
+      "$5$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": 1,
+    "solution": "Add the equations: $10x + 10y = 50$. Divide by 10: $x + y = 5$. (Solving fully: $x = 4$, $y = 1$.)",
+    "speedTip": "Swapped coefficients: add the equations and divide — no need to find $x$ and $y$ separately.",
+    "verify": {
+      "kind": "system",
+      "eqs": [
+        "7x+3y=31",
+        "3x+7y=19"
+      ],
+      "ask": "sum"
+    }
+  }
+]
