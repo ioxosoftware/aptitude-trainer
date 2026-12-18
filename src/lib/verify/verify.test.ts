@@ -21,6 +21,7 @@ describe('choice parsing', () => {
     ['$2\\sqrt{3}$', [2 * Math.sqrt(3)]],
     ['$3 \\pm \\sqrt{2}$', [3 + Math.SQRT2, 3 - Math.SQRT2]],
     ['$f(x) = 7$', [7]],
+    ['$1{,}600$', [1600]],
   ])('%s', (input, expected) => {
     const got = choiceNumbers(input)!;
     expect(got).toHaveLength(expected.length);

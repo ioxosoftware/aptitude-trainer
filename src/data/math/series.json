@@ -1,0 +1,791 @@
+[
+  {
+    "id": "series-002",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 1,
+    "prompt": "What number comes next? $4, 9, 14, 19, 24, \\ ?$",
+    "choices": [
+      "$28$",
+      "$29$",
+      "$30$",
+      "$34$"
+    ],
+    "answer": 1,
+    "solution": "Each term is $5$ more than the one before: $24 + 5 = 29$.",
+    "speedTip": "Subtract the first two terms; if that gap repeats, just add it once more.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        4,
+        9,
+        14,
+        19,
+        24
+      ]
+    }
+  },
+  {
+    "id": "series-003",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 1,
+    "prompt": "Find the next number in the series: $50, 43, 36, 29, 22, \\ ?$",
+    "choices": [
+      "$16$",
+      "$14$",
+      "$15$",
+      "$8$"
+    ],
+    "answer": 2,
+    "solution": "Each term is $7$ less than the one before: $22 - 7 = 15$.",
+    "speedTip": "A steadily falling series usually subtracts a constant — check $50-43$ and $43-36$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        50,
+        43,
+        36,
+        29,
+        22
+      ]
+    }
+  },
+  {
+    "id": "series-004",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 1,
+    "prompt": "Which number should come next? $3, 6, 12, 24, 48, \\ ?$",
+    "choices": [
+      "$72$",
+      "$60$",
+      "$96$",
+      "$51$"
+    ],
+    "answer": 2,
+    "solution": "Each term is doubled: $48 \\times 2 = 96$.",
+    "speedTip": "If the gaps keep growing ($3, 6, 12, 24$), try dividing neighbors instead of subtracting.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        3,
+        6,
+        12,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "series-005",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 1,
+    "prompt": "What number comes next? $1, 4, 9, 16, 25, \\ ?$",
+    "choices": [
+      "$36$",
+      "$34$",
+      "$35$",
+      "$49$"
+    ],
+    "answer": 0,
+    "solution": "These are the perfect squares $1^2, 2^2, 3^2, 4^2, 5^2$. Next is $6^2 = 36$.",
+    "speedTip": "Memorize squares to $15^2$ — they show up constantly in series questions.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        1,
+        4,
+        9,
+        16,
+        25
+      ]
+    }
+  },
+  {
+    "id": "series-006",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 1,
+    "prompt": "Find the next number in the series: $160, 80, 40, 20, 10, \\ ?$",
+    "choices": [
+      "$0$",
+      "$2$",
+      "$8$",
+      "$5$"
+    ],
+    "answer": 3,
+    "solution": "Each term is half the one before: $10 \\div 2 = 5$.",
+    "speedTip": "$0$ is the trap from subtracting $10$ — the gaps ($80, 40, 20, 10$) aren't constant, so it isn't subtraction.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        160,
+        80,
+        40,
+        20,
+        10
+      ]
+    }
+  },
+  {
+    "id": "series-007",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 1,
+    "prompt": "Which number should come next? $-8, -5, -2, 1, 4, \\ ?$",
+    "choices": [
+      "$7$",
+      "$5$",
+      "$6$",
+      "$-7$"
+    ],
+    "answer": 0,
+    "solution": "Each term is $3$ more than the one before: $-8 \\to -5 \\to -2 \\to 1 \\to 4 \\to 7$.",
+    "speedTip": "Count up on a number line when negatives cross zero — it avoids sign slips.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        -8,
+        -5,
+        -2,
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "series-008",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "What number comes next? $2, 6, 18, 54, 162, \\ ?$",
+    "choices": [
+      "$324$",
+      "$486$",
+      "$216$",
+      "$170$"
+    ],
+    "answer": 1,
+    "solution": "Each term is multiplied by $3$: $162 \\times 3 = 486$.",
+    "speedTip": "Multiply in pieces: $160 \\times 3 + 2 \\times 3 = 480 + 6$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        2,
+        6,
+        18,
+        54,
+        162
+      ]
+    }
+  },
+  {
+    "id": "series-009",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 1,
+    "prompt": "Find the next number in the series: $2, 3, 5, 8, 12, \\ ?$",
+    "choices": [
+      "$17$",
+      "$16$",
+      "$18$",
+      "$20$"
+    ],
+    "answer": 0,
+    "solution": "The differences are $1, 2, 3, 4$. The next difference is $5$: $12 + 5 = 17$.",
+    "speedTip": "$20$ is the Fibonacci trap ($8 + 12$) — check: $5 + 8 = 13$, not $12$, so it isn't Fibonacci.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        2,
+        3,
+        5,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "series-010",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "Which number should come next? $3, 5, 9, 15, 23, \\ ?$",
+    "choices": [
+      "$31$",
+      "$32$",
+      "$35$",
+      "$33$"
+    ],
+    "answer": 3,
+    "solution": "Differences: $2, 4, 6, 8$ — they go up by $2$. Next difference is $10$: $23 + 10 = 33$.",
+    "speedTip": "Write the differences under the series; a pattern in the differences is the most common test trick.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        3,
+        5,
+        9,
+        15,
+        23
+      ]
+    }
+  },
+  {
+    "id": "series-011",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "What number comes next? $1, 2, 5, 10, 13, 26, \\ ?$",
+    "choices": [
+      "$52$",
+      "$29$",
+      "$39$",
+      "$31$"
+    ],
+    "answer": 1,
+    "solution": "The operations alternate: $\\times 2$, $+3$, $\\times 2$, $+3$, $\\times 2$. The next step is $+3$: $26 + 3 = 29$.",
+    "speedTip": "If the gaps jump around, check whether two operations take turns. $52$ is the trap of doubling twice in a row.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        1,
+        2,
+        5,
+        10,
+        13,
+        26
+      ]
+    }
+  },
+  {
+    "id": "series-012",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "Find the next number in the series: $4, 9, 7, 12, 10, 15, \\ ?$",
+    "choices": [
+      "$20$",
+      "$13$",
+      "$17$",
+      "$12$"
+    ],
+    "answer": 1,
+    "solution": "The steps alternate $+5$, $-2$: $4 \\to 9 \\to 7 \\to 12 \\to 10 \\to 15$. Next is $-2$: $15 - 2 = 13$.",
+    "speedTip": "Also visible as two interleaved series: $4, 7, 10, 13$ and $9, 12, 15$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        4,
+        9,
+        7,
+        12,
+        10,
+        15
+      ]
+    }
+  },
+  {
+    "id": "series-013",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "Which number should come next? $2, 20, 4, 17, 6, 14, \\ ?$",
+    "choices": [
+      "$11$",
+      "$8$",
+      "$12$",
+      "$10$"
+    ],
+    "answer": 1,
+    "solution": "Two series are interleaved. Odd positions: $2, 4, 6$ (add $2$). Even positions: $20, 17, 14$ (subtract $3$). The next term is in the odd positions: $6 + 2 = 8$.",
+    "speedTip": "When the series zigzags wildly, read every other term. $11$ is the trap of continuing the wrong strand.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        2,
+        20,
+        4,
+        17,
+        6,
+        14
+      ]
+    }
+  },
+  {
+    "id": "series-014",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "What number comes next? $3, 4, 7, 11, 18, 29, \\ ?$",
+    "choices": [
+      "$40$",
+      "$46$",
+      "$47$",
+      "$58$"
+    ],
+    "answer": 2,
+    "solution": "Each term is the sum of the two before it: $18 + 29 = 47$.",
+    "speedTip": "Fibonacci-like test: does $3 + 4 = 7$ and $4 + 7 = 11$? Then keep adding pairs.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        3,
+        4,
+        7,
+        11,
+        18,
+        29
+      ]
+    }
+  },
+  {
+    "id": "series-015",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "Find the next number in the series: $2, 5, 7, 12, 19, \\ ?$",
+    "choices": [
+      "$26$",
+      "$29$",
+      "$38$",
+      "$31$"
+    ],
+    "answer": 3,
+    "solution": "Each term is the sum of the two before it: $2+5=7$, $5+7=12$, $7+12=19$, so $12 + 19 = 31$.",
+    "speedTip": "The differences $3, 2, 5, 7$ look random — that's the signal to try adding the previous two terms.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        2,
+        5,
+        7,
+        12,
+        19
+      ]
+    }
+  },
+  {
+    "id": "series-016",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "Which number should come next? $1, 8, 27, 64, 125, \\ ?$",
+    "choices": [
+      "$186$",
+      "$196$",
+      "$250$",
+      "$216$"
+    ],
+    "answer": 3,
+    "solution": "These are cubes: $1^3, 2^3, 3^3, 4^3, 5^3$. Next is $6^3 = 216$.",
+    "speedTip": "Know the cubes to $10^3$: $1, 8, 27, 64, 125, 216, 343, 512, 729, 1000$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        1,
+        8,
+        27,
+        64,
+        125
+      ]
+    }
+  },
+  {
+    "id": "series-017",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "What number comes next? $3, 7, 15, 31, 63, \\ ?$",
+    "choices": [
+      "$127$",
+      "$95$",
+      "$126$",
+      "$99$"
+    ],
+    "answer": 0,
+    "solution": "Each term is double the previous plus $1$: $63 \\times 2 + 1 = 127$.",
+    "speedTip": "The differences $4, 8, 16, 32$ double too, so the next difference is $64$: $63 + 64 = 127$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        3,
+        7,
+        15,
+        31,
+        63
+      ]
+    }
+  },
+  {
+    "id": "series-018",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "Find the next number in the series: $5, 6, 8, 12, 20, \\ ?$",
+    "choices": [
+      "$36$",
+      "$28$",
+      "$32$",
+      "$40$"
+    ],
+    "answer": 0,
+    "solution": "The differences are $1, 2, 4, 8$ — each doubles. Next difference is $16$: $20 + 16 = 36$.",
+    "speedTip": "$28$ is the trap of reusing the last difference $8$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        5,
+        6,
+        8,
+        12,
+        20
+      ]
+    }
+  },
+  {
+    "id": "series-019",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "Which number should come next? $1, -2, 4, -8, 16, \\ ?$",
+    "choices": [
+      "$32$",
+      "$-16$",
+      "$-24$",
+      "$-32$"
+    ],
+    "answer": 3,
+    "solution": "Each term is multiplied by $-2$: $16 \\times (-2) = -32$.",
+    "speedTip": "Alternating signs mean a negative multiplier. The size doubles and the sign flips each time.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        1,
+        -2,
+        4,
+        -8,
+        16
+      ]
+    }
+  },
+  {
+    "id": "series-020",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "What number comes next? $100, 90, 81, 73, 66, \\ ?$",
+    "choices": [
+      "$59$",
+      "$61$",
+      "$60$",
+      "$56$"
+    ],
+    "answer": 2,
+    "solution": "The differences are $-10, -9, -8, -7$. Next difference is $-6$: $66 - 6 = 60$.",
+    "speedTip": "Shrinking gaps: each subtraction is one less than the last.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        100,
+        90,
+        81,
+        73,
+        66
+      ]
+    }
+  },
+  {
+    "id": "series-021",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "Find the next number in the series: $2, 5, 10, 17, 26, \\ ?$",
+    "choices": [
+      "$37$",
+      "$35$",
+      "$36$",
+      "$50$"
+    ],
+    "answer": 0,
+    "solution": "Each term is one more than a perfect square: $1+1, 4+1, 9+1, 16+1, 25+1$. Next: $36 + 1 = 37$.",
+    "speedTip": "Differences $3, 5, 7, 9$ also work: the next difference is $11$, and $26 + 11 = 37$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        2,
+        5,
+        10,
+        17,
+        26
+      ]
+    }
+  },
+  {
+    "id": "series-022",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 3,
+    "prompt": "Which number should come next? $2, 6, 5, 15, 14, 42, \\ ?$",
+    "choices": [
+      "$126$",
+      "$45$",
+      "$41$",
+      "$43$"
+    ],
+    "answer": 2,
+    "solution": "The operations alternate: $\\times 3$, $-1$, $\\times 3$, $-1$, $\\times 3$. Next is $-1$: $42 - 1 = 41$.",
+    "speedTip": "Look at consecutive steps: $2\\to6$ ($\\times3$), $6\\to5$ ($-1$). Then just continue the cycle.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        2,
+        6,
+        5,
+        15,
+        14,
+        42
+      ]
+    }
+  },
+  {
+    "id": "series-023",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 3,
+    "prompt": "What number comes next? $1, 10, 2, 20, 4, 30, \\ ?$",
+    "choices": [
+      "$40$",
+      "$8$",
+      "$6$",
+      "$5$"
+    ],
+    "answer": 1,
+    "solution": "Two interleaved series. Odd positions: $1, 2, 4$ (doubling). Even positions: $10, 20, 30$ (add $10$). The 7th term is in the odd strand: $4 \\times 2 = 8$.",
+    "speedTip": "$40$ continues the wrong strand; $6$ assumes the odd strand adds $2$ — but $1 \\to 2 \\to 4$ is doubling.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        1,
+        10,
+        2,
+        20,
+        4,
+        30
+      ]
+    }
+  },
+  {
+    "id": "series-024",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 3,
+    "prompt": "Find the next number in the series: $2, 3, 5, 9, 17, \\ ?$",
+    "choices": [
+      "$33$",
+      "$25$",
+      "$26$",
+      "$34$"
+    ],
+    "answer": 0,
+    "solution": "Each term is double the previous minus $1$: $17 \\times 2 - 1 = 33$.",
+    "speedTip": "Differences are $1, 2, 4, 8$, so the next difference is $16$: $17 + 16 = 33$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        2,
+        3,
+        5,
+        9,
+        17
+      ]
+    }
+  },
+  {
+    "id": "series-025",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 3,
+    "prompt": "Which number should come next? $2, 10, 30, 68, 130, \\ ?$",
+    "choices": [
+      "$222$",
+      "$192$",
+      "$216$",
+      "$200$"
+    ],
+    "answer": 0,
+    "solution": "Each term is $n^3 + n$: $1+1=2$, $8+2=10$, $27+3=30$, $64+4=68$, $125+5=130$. Next: $216 + 6 = 222$.",
+    "speedTip": "If the differences ($8, 20, 38, 62$) don't settle, compare each term to a cube: each term is a little above $n^3$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        2,
+        10,
+        30,
+        68,
+        130
+      ]
+    }
+  },
+  {
+    "id": "series-026",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 3,
+    "prompt": "What number comes next? $3, 4, 8, 9, 18, 19, \\ ?$",
+    "choices": [
+      "$20$",
+      "$38$",
+      "$36$",
+      "$24$"
+    ],
+    "answer": 1,
+    "solution": "The operations alternate: $+1$, $\\times 2$, $+1$, $\\times 2$, $+1$. The next step is $\\times 2$: $19 \\times 2 = 38$.",
+    "speedTip": "$20$ is the trap of adding $1$ twice in a row — the operations must take turns.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        3,
+        4,
+        8,
+        9,
+        18,
+        19
+      ]
+    }
+  },
+  {
+    "id": "series-027",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "Find the next number in the series: $2, 6, 12, 20, 30, \\ ?$",
+    "choices": [
+      "$40$",
+      "$44$",
+      "$42$",
+      "$36$"
+    ],
+    "answer": 2,
+    "solution": "The differences are $4, 6, 8, 10$. Next difference is $12$: $30 + 12 = 42$. (Each term is $n(n+1)$.)",
+    "speedTip": "Products of consecutive numbers: $1\\cdot2, 2\\cdot3, 3\\cdot4, \\ldots$ — next is $6 \\cdot 7 = 42$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        2,
+        6,
+        12,
+        20,
+        30
+      ]
+    }
+  },
+  {
+    "id": "series-028",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 1,
+    "prompt": "Which number should come next? $729, 243, 81, 27, 9, \\ ?$",
+    "choices": [
+      "$1$",
+      "$3$",
+      "$0$",
+      "$6$"
+    ],
+    "answer": 1,
+    "solution": "Each term is divided by $3$: $9 \\div 3 = 3$.",
+    "speedTip": "These are powers of $3$ counting down: $3^6, 3^5, 3^4, 3^3, 3^2$, so next is $3^1$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        729,
+        243,
+        81,
+        27,
+        9
+      ]
+    }
+  },
+  {
+    "id": "series-029",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 3,
+    "prompt": "What number comes next? $1, 2, 5, 14, 41, \\ ?$",
+    "choices": [
+      "$68$",
+      "$123$",
+      "$95$",
+      "$122$"
+    ],
+    "answer": 3,
+    "solution": "Each term is three times the previous minus $1$: $41 \\times 3 - 1 = 122$.",
+    "speedTip": "Differences $1, 3, 9, 27$ triple, so the next difference is $81$: $41 + 81 = 122$.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        1,
+        2,
+        5,
+        14,
+        41
+      ]
+    }
+  },
+  {
+    "id": "series-030",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 3,
+    "prompt": "Find the next number in the series: $30, 1, 27, 2, 24, 4, \\ ?$",
+    "choices": [
+      "$8$",
+      "$6$",
+      "$21$",
+      "$18$"
+    ],
+    "answer": 2,
+    "solution": "Two interleaved series. Odd positions: $30, 27, 24$ (subtract $3$). Even positions: $1, 2, 4$ (doubling). The 7th term is in the odd strand: $24 - 3 = 21$.",
+    "speedTip": "Number the positions. The missing term is 7th — odd — so only the $30, 27, 24$ strand matters.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        30,
+        1,
+        27,
+        2,
+        24,
+        4
+      ]
+    }
+  },
+  {
+    "id": "series-031",
+    "section": "math",
+    "topic": "series",
+    "difficulty": 2,
+    "prompt": "Which number should come next? $2, 3, 5, 7, 11, 13, \\ ?$",
+    "choices": [
+      "$15$",
+      "$19$",
+      "$16$",
+      "$17$"
+    ],
+    "answer": 3,
+    "solution": "These are the prime numbers in order. The next prime after $13$ is $17$ ($15 = 3 \\times 5$ and $16$ are not prime).",
+    "speedTip": "If the gaps are small and irregular ($1, 2, 2, 4, 2$), check for primes.",
+    "verify": {
+      "kind": "series",
+      "terms": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ]
+    }
+  }
+]

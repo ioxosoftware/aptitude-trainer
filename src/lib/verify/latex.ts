@@ -36,6 +36,7 @@ function replaceBraced(src: string, cmd: string, args: number, build: (a: string
 
 export function latexToAscii(input: string): string {
   let s = input.trim();
+  s = s.replace(/(\d)\{,\}(\d{3})/g, '$1$2'); // KaTeX thousands separator 1{,}600
   s = s.replace(/\$/g, ' ');
   s = s.replace(/\\\$/g, '');
   s = s.replace(/\\(left|right|displaystyle|,|;|!|quad)/g, '');
