@@ -1,0 +1,98 @@
+{
+  "id": "p21",
+  "title": "Charging Electric Buses Along the Route",
+  "text": "Many cities are replacing diesel buses with buses that run on large batteries. Electric buses are quiet, produce no exhaust on the street, and can cost less to fuel. They also present a planning problem. A battery large enough to power a bus for an entire day is heavy and expensive, and it takes up space that could otherwise carry passengers.\n\nTransit agencies have found two main ways to handle this problem. The first is depot charging. Buses carry large batteries, run their routes during the day, and return to the garage at night, where they are plugged in for several hours. This approach is simple, but buses on long or hilly routes may run low before their shift ends, especially in cold weather, when heating the cabin uses extra energy.\n\nThe second approach is often called opportunity charging. Instead of carrying a full day's energy, the bus tops up its battery several times during the day. Charging stations are placed at the ends of routes or at busy stops where buses already pause. When a bus pulls in, an arm on an overhead mast lowers onto contacts on the roof, or the bus raises its own arm to meet the charger. In a few minutes, while the driver takes a short break or passengers board, the bus gains enough energy for another trip.\n\nOpportunity charging allows buses to carry smaller, lighter batteries, which can leave more room for riders. However, it requires the agency to build and maintain chargers along its routes, and a broken charger can disrupt service for every bus that depends on it. Schedules must also include enough time at each charging stop.\n\nIn practice, many cities combine the two methods. Buses charge fully overnight at the depot and receive short boosts during the day on the routes that need them most. Choosing the right mix depends on route length, terrain, climate, and how often buses stop. As battery technology improves, these trade-offs will continue to shift.",
+  "wordCount": 331,
+  "questions": [
+    {
+      "id": "p21-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, why may buses that use only depot charging run low before their shift ends?",
+      "choices": [
+        "The depot chargers are often broken.",
+        "Long or hilly routes and cabin heating in cold weather use extra energy.",
+        "Drivers forget to plug the buses in at night.",
+        "The batteries are too small to hold a charge."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 says buses on long or hilly routes may run low, especially in cold weather when heating uses extra energy. Broken chargers are a risk of opportunity charging, discussed in paragraph 4.",
+      "evidence": "buses on long or hilly routes may run low before their shift ends, especially in cold weather"
+    },
+    {
+      "id": "p21-q2",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "How is the information in paragraphs 2 and 3 organized?",
+      "choices": [
+        "Events are listed in the order they happened.",
+        "A cause is followed by several of its effects.",
+        "An opinion is stated and then argued against.",
+        "Two different solutions to the same problem are described in turn."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 begins with \"two main ways\" and describes depot charging; paragraph 3 describes \"the second approach.\" This is a description of two solutions, not a history.",
+      "evidence": "Transit agencies have found two main ways to handle this problem."
+    },
+    {
+      "id": "p21-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, where are opportunity-charging stations placed?",
+      "choices": [
+        "At the ends of routes or at busy stops where buses already pause",
+        "Only inside the bus garage",
+        "At the homes of bus drivers",
+        "Along highways between cities"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 says stations are placed at the ends of routes or at busy stops. The garage is where depot charging happens.",
+      "evidence": "Charging stations are placed at the ends of routes or at busy stops where buses already pause."
+    },
+    {
+      "id": "p21-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 3, the phrase \"tops up\" most nearly means",
+      "choices": [
+        "empties out",
+        "reaches the highest point of",
+        "adds more to",
+        "covers the roof of"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 3 says the bus gains energy several times a day instead of carrying a full day's supply, so \"tops up\" means adds more to. \"Covers the roof of\" plays on the roof contacts, but does not fit the meaning.",
+      "evidence": "the bus tops up its battery several times during the day"
+    },
+    {
+      "id": "p21-q5",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the passage, which situation would cause the biggest problem for a system that relies on opportunity charging?",
+      "choices": [
+        "A bus returns to the depot late at night.",
+        "Passengers board slowly at a stop without a charger.",
+        "The weather is mild and the route is flat.",
+        "A charger at a busy end-of-route stop stops working."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 4 says a broken charger can disrupt service for every bus that depends on it. Mild weather and flat routes would reduce energy use, not cause problems.",
+      "evidence": "a broken charger can disrupt service for every bus that depends on it"
+    },
+    {
+      "id": "p21-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which title best fits the passage?",
+      "choices": [
+        "Why Diesel Buses Are Better Than Electric Buses",
+        "Keeping Electric Buses Charged: Depot and On-Route Methods",
+        "How Bus Drivers Plan Their Breaks",
+        "The Chemistry of Modern Batteries"
+      ],
+      "answer": 1,
+      "explanation": "The passage describes depot charging, opportunity charging, and how cities combine them. Driver breaks are a minor detail, and battery chemistry is never discussed.",
+      "evidence": "In practice, many cities combine the two methods."
+    }
+  ]
+}

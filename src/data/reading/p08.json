@@ -1,0 +1,98 @@
+{
+  "id": "p08",
+  "title": "Keeping a Solar Farm Clean and Working",
+  "text": "A large solar farm can cover hundreds of acres with rows of panels tilted toward the sky. Once built, it has no moving fuel supply and few moving parts, so it may seem as if it could run untouched for decades. In practice, a solar farm needs regular attention to produce the power it was designed to deliver.\n\nOne of the biggest concerns is soiling, the buildup of dust, pollen, bird droppings, and other material on the surface of the panels. Even a thin film can block part of the sunlight from reaching the cells beneath the glass. In dry, dusty regions, where many large solar farms are built because sunshine is plentiful, soiling can reduce output noticeably within a few weeks if no one cleans the panels. Rain removes some dirt, but in deserts it may not fall for months.\n\nOperators choose a cleaning method based on cost, climate, and the availability of water. Some use crews with soft brushes and purified water, since minerals in ordinary tap water can leave spots that also block light. Others use tractors fitted with rotating brushes that move down the long rows. A growing number of farms rely on robots that travel along each row on their own, often at night, sweeping dust away with microfiber brushes and using little or no water. Because water can be scarce in sunny regions, these dry-cleaning robots have become attractive.\n\nCleaning is only part of maintenance. Technicians also inspect panels for cracked glass, loose wiring, and damaged mounting hardware. Some farms use drones equipped with thermal cameras to fly over the arrays. A panel with a problem often shows up as a hot spot, an area that runs warmer than its neighbors, which helps crews find faults quickly across a large site.\n\nVegetation must be managed as well. Weeds and grasses that grow too tall can shade the lower edge of panels and create a fire risk. Some operators mow regularly, while others let sheep graze between the rows, an approach that keeps plants short without fuel-powered equipment.\n\nTogether, these routine tasks help a solar farm produce as much electricity as possible over its long service life.",
+  "wordCount": 362,
+  "questions": [
+    {
+      "id": "p08-q1",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "Solar farms need regular cleaning and maintenance to produce the power they were designed for.",
+        "Solar farms are usually built in deserts because land is cheap.",
+        "Robots have replaced all human workers on solar farms.",
+        "Sheep are the best way to control weeds on solar farms."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 1 states that a solar farm needs regular attention, and the rest of the passage describes cleaning, inspection, and vegetation control. Sheep and robots are only details, and the passage says sunshine, not cheap land, draws farms to dry regions.",
+      "evidence": "In practice, a solar farm needs regular attention to produce the power it was designed to deliver."
+    },
+    {
+      "id": "p08-q2",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 2, the word \"soiling\" most nearly means",
+      "choices": [
+        "the process of tilling farm soil",
+        "the staining of clothing",
+        "the buildup of dirt and debris on a surface",
+        "the damage caused by heavy rain"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 2 defines soiling as \"the buildup of dust, pollen, bird droppings, and other material on the surface of the panels.\" Tilling soil relates to farming in general, not to solar panels.",
+      "evidence": "soiling, the buildup of dust, pollen, bird droppings, and other material on the surface of the panels"
+    },
+    {
+      "id": "p08-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, why do some cleaning crews use purified water instead of tap water?",
+      "choices": [
+        "Tap water is too cold to remove dust.",
+        "Minerals in tap water can leave spots that block light.",
+        "Purified water makes the panels produce more heat.",
+        "Tap water damages the soft brushes."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 3 explains that \"minerals in ordinary tap water can leave spots that also block light.\" Nothing is said about water temperature or brush damage.",
+      "evidence": "minerals in ordinary tap water can leave spots that also block light"
+    },
+    {
+      "id": "p08-q4",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the passage, why have dry-cleaning robots become attractive for many solar farms?",
+      "choices": [
+        "They are the only method that works during the day.",
+        "They can repair cracked glass while cleaning.",
+        "They make it unnecessary to inspect the panels.",
+        "Many solar farms are in sunny, dry regions where water is scarce."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 3 links the appeal of the robots to the fact that \"water can be scarce in sunny regions,\" and paragraph 2 notes that many farms are in dry areas. The robots often work at night, and inspection is still described as necessary.",
+      "evidence": "Because water can be scarce in sunny regions, these dry-cleaning robots have become attractive."
+    },
+    {
+      "id": "p08-q5",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, how do thermal cameras help crews find problem panels?",
+      "choices": [
+        "A faulty panel often shows up as a spot warmer than its neighbors.",
+        "They measure how much dust is on each panel.",
+        "They count the sheep grazing between rows.",
+        "They show which panels are not tilted toward the sky."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 4 explains that a panel with a problem \"often shows up as a hot spot, an area that runs warmer than its neighbors.\" Measuring dust is not mentioned as a camera function.",
+      "evidence": "A panel with a problem often shows up as a hot spot, an area that runs warmer than its neighbors"
+    },
+    {
+      "id": "p08-q6",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "What is the main purpose of paragraph 5?",
+      "choices": [
+        "To describe how panels are cleaned with brushes",
+        "To explain why plants around the panels must be controlled and how it is done",
+        "To argue that mowing is better than grazing",
+        "To explain how drones inspect the arrays"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 5 explains that tall plants can shade panels and create a fire risk, then gives mowing and grazing as solutions. It presents both methods without arguing that one is better.",
+      "evidence": "Vegetation must be managed as well."
+    }
+  ]
+}

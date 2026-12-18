@@ -1,0 +1,98 @@
+{
+  "id": "p16",
+  "title": "Setting Up and Inspecting a Ladder",
+  "text": "Ladders are among the most common tools on any job site, and they are also among the most common sources of injury. Most ladder accidents do not happen because a ladder is poorly made. They happen because the ladder was set up incorrectly, used for the wrong task, or put into service with damage that no one noticed. A few minutes of attention before climbing prevents the majority of these falls.\n\nInspection comes first. Before each use, a worker should look over the side rails for cracks, bends, or splits and make sure every rung or step is tight. The feet should have their rubber pads in place, and any locks or spreader bars should move freely and latch firmly. A ladder that fails this check should be tagged \"Do Not Use\" and removed from the work area so that another person does not pick it up by mistake. Attempting a quick repair with tape or wire is never acceptable.\n\nChoosing the right ladder matters as much as inspecting it. Every ladder carries a label showing its duty rating, the maximum weight it is designed to hold. That number must cover the worker plus any tools and materials carried up. Near overhead power lines, a ladder with fiberglass rails is preferred over one made of aluminum, because metal conducts electricity.\n\nPlacement is the next concern. An extension ladder should lean at an angle that puts the base one foot away from the wall for every four feet of height to the point where the ladder rests. If the ladder is used to reach a roof, it should extend at least three feet above the edge so the climber has something to hold while stepping off. The base must sit on firm, level ground, and the top should be secured whenever possible.\n\nFinally, safe habits complete the routine. Climbers should face the ladder and keep three points of contact, such as two feet and one hand, at all times. They should never stand on the top step of a stepladder or lean so far to one side that their belt buckle moves outside the rails. Moving the ladder a few feet takes time, but it is far quicker than recovering from a fall.",
+  "wordCount": 372,
+  "questions": [
+    {
+      "id": "p16-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what should be done with a ladder that fails inspection?",
+      "choices": [
+        "It should be tagged \"Do Not Use\" and removed from the work area.",
+        "It should be repaired on site with tape or wire.",
+        "It should be used only for light tasks.",
+        "It should be returned to the manufacturer for testing."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 2 says a failed ladder should be tagged and removed so no one picks it up by mistake. The passage specifically says tape or wire repairs are never acceptable.",
+      "evidence": "A ladder that fails this check should be tagged \"Do Not Use\" and removed from the work area"
+    },
+    {
+      "id": "p16-q2",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, a ladder's duty rating tells the user",
+      "choices": [
+        "how tall the ladder can safely extend",
+        "the maximum weight the ladder is designed to hold",
+        "the angle at which the ladder should lean",
+        "whether the ladder conducts electricity"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 3 defines the duty rating as \"the maximum weight it is designed to hold.\" The angle and conductivity are discussed, but not as part of the rating.",
+      "evidence": "the maximum weight it is designed to hold"
+    },
+    {
+      "id": "p16-q3",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the passage, how far from the wall should the base be placed if the ladder rests against the wall 16 feet up?",
+      "choices": [
+        "1 foot",
+        "3 feet",
+        "4 feet",
+        "16 feet"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 4 gives the rule of one foot out for every four feet of height, so 16 feet of height calls for a base 4 feet out. Three feet is the roof extension, a different measurement.",
+      "evidence": "one foot away from the wall for every four feet of height"
+    },
+    {
+      "id": "p16-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 4, the word \"secured\" most nearly means",
+      "choices": [
+        "made safe from theft",
+        "obtained",
+        "promised",
+        "fastened in place"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 4 is about keeping the ladder from moving, so \"secured\" means fastened in place. \"Obtained\" and \"safe from theft\" are other meanings that do not fit.",
+      "evidence": "the top should be secured whenever possible"
+    },
+    {
+      "id": "p16-q5",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author mention that metal conducts electricity?",
+      "choices": [
+        "To explain why fiberglass ladders are preferred near power lines",
+        "To show that aluminum ladders are poorly made",
+        "To explain how the duty rating is calculated",
+        "To warn that ladders should not be used outdoors"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 gives the fact as the reason fiberglass is preferred near overhead power lines. The passage does not say aluminum ladders are poorly made.",
+      "evidence": "because metal conducts electricity"
+    },
+    {
+      "id": "p16-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "Fiberglass ladders are safer than aluminum ladders in every situation.",
+        "Most ladder falls can be prevented by careful inspection, selection, placement, and use.",
+        "Ladder manufacturers are responsible for most job-site injuries.",
+        "Workers should avoid using ladders whenever another option exists."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 1 states that a few minutes of attention prevents most falls, and the rest of the passage covers inspection, choice, placement, and habits. The passage says accidents are usually not due to poor manufacturing.",
+      "evidence": "A few minutes of attention before climbing prevents the majority of these falls."
+    }
+  ]
+}

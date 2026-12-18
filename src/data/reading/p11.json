@@ -1,0 +1,98 @@
+{
+  "id": "p11",
+  "title": "Working Safely in the Heat",
+  "text": "Roofers, road crews, farmworkers, and others who work outdoors in summer face a hazard that is easy to underestimate: heat. The human body works best within a narrow range of internal temperatures, and hard physical labor on a hot day can push it beyond that range surprisingly quickly.\n\nThe body's main way of shedding extra heat is sweating. As sweat evaporates from the skin, it carries heat away. This system has limits, however. In humid weather, the air already holds so much moisture that sweat evaporates slowly, and much of its cooling effect is lost. A worker may be soaked with sweat yet still be growing hotter. Every drop of sweat also removes water and salt from the body, and if these are not replaced, the cooling system begins to fail.\n\nHeat illness usually develops in stages. In heat exhaustion, a worker may sweat heavily and feel weak, dizzy, or nauseated, and may develop a headache. Moving to a cool, shaded area, resting, and drinking water usually bring improvement. Heat stroke is far more serious. The body's temperature rises to dangerous levels, and the person may become confused, collapse, or have a seizure. Heat stroke is a medical emergency: someone should call for emergency help at once and begin cooling the worker with water, ice, or fans while waiting.\n\nPrevention centers on three simple ideas: water, rest, and shade. Safety agencies commonly advise drinking about one cup of water every 15 to 20 minutes during hot work, even if the worker does not feel thirsty. Thirst is a late signal, appearing only after the body has already lost a significant amount of fluid. Regular breaks in the shade give the body a chance to recover before heat builds up further.\n\nNew workers deserve special attention. The body gradually adapts to heat over a week or two, a process called acclimatization, during which it begins sweating sooner and losing less salt. Workers who have not yet adapted are at much higher risk, which is why many heat illnesses occur during a worker's first few days on the job. Employers can protect these workers by starting them with shorter shifts in the heat and increasing their time outdoors little by little.",
+  "wordCount": 369,
+  "questions": [
+    {
+      "id": "p11-q1",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author mention roofers, road crews, and farmworkers in paragraph 1?",
+      "choices": [
+        "To compare the pay of different outdoor jobs",
+        "To argue that these jobs should be done only at night",
+        "To show which workers are most likely to have heat stroke",
+        "To give examples of people who face the hazard the passage discusses"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 1 lists these jobs as examples of outdoor workers who face heat. The passage never ranks which workers are most likely to suffer heat stroke.",
+      "evidence": "Roofers, road crews, farmworkers, and others who work outdoors in summer face a hazard that is easy to underestimate: heat."
+    },
+    {
+      "id": "p11-q2",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, why does humid weather make heat more dangerous?",
+      "choices": [
+        "Workers sweat less when the air is humid.",
+        "Sweat evaporates slowly, so it cools the body less.",
+        "Humid air contains less oxygen for the body.",
+        "Humidity causes workers to drink less water."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 explains that in humid weather \"sweat evaporates slowly, and much of its cooling effect is lost.\" The passage says a worker may be soaked with sweat, so sweating less is not the reason.",
+      "evidence": "In humid weather, the air already holds so much moisture that sweat evaporates slowly, and much of its cooling effect is lost."
+    },
+    {
+      "id": "p11-q3",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on paragraph 3, a worker who is confused and has collapsed on a hot job site most likely needs",
+      "choices": [
+        "a few minutes of rest before returning to work",
+        "a cup of water and nothing more",
+        "emergency help right away while others begin cooling the worker",
+        "to finish the shift and see a doctor the next day"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 3 lists confusion and collapse as signs of heat stroke, which it calls a medical emergency requiring a call for help and immediate cooling. Resting and drinking water are the steps given for the milder condition, heat exhaustion.",
+      "evidence": "Heat stroke is a medical emergency: someone should call for emergency help at once and begin cooling the worker with water, ice, or fans while waiting."
+    },
+    {
+      "id": "p11-q4",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, how often do safety agencies advise drinking about one cup of water during hot work?",
+      "choices": [
+        "Every 15 to 20 minutes",
+        "Only when the worker feels thirsty",
+        "Once every hour",
+        "At the start and end of each shift"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 4 states the advice is \"about one cup of water every 15 to 20 minutes.\" The passage specifically says to drink even when not thirsty.",
+      "evidence": "Safety agencies commonly advise drinking about one cup of water every 15 to 20 minutes during hot work, even if the worker does not feel thirsty."
+    },
+    {
+      "id": "p11-q5",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 4, the word \"significant\" most nearly means",
+      "choices": [
+        "meaningful or symbolic",
+        "official",
+        "dangerous",
+        "large or noticeable"
+      ],
+      "answer": 3,
+      "explanation": "Thirst appears only after the body \"has already lost a significant amount of fluid,\" meaning a large amount. \"Meaningful or symbolic\" is another meaning of significant that does not fit an amount of fluid.",
+      "evidence": "Thirst is a late signal, appearing only after the body has already lost a significant amount of fluid."
+    },
+    {
+      "id": "p11-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "Heat can seriously harm outdoor workers, but water, rest, shade, and gradual adjustment help prevent illness.",
+        "Heat stroke is more serious than heat exhaustion.",
+        "Sweating is the body's main way to cool itself.",
+        "Employers should give new workers shorter shifts."
+      ],
+      "answer": 0,
+      "explanation": "The passage explains the danger of heat, the stages of heat illness, and several prevention steps. The other choices are true details from single paragraphs but do not cover the whole passage.",
+      "evidence": "Prevention centers on three simple ideas: water, rest, and shade."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "p02",
+  "title": "Why Concrete Keeps Getting Stronger",
+  "text": "Many people assume that concrete hardens the way mud does, by drying out in the sun. In fact, the opposite is closer to the truth. Concrete gains its strength through a chemical reaction called hydration, and that reaction needs water. If fresh concrete dries too quickly, it can end up weaker than it was designed to be.\n\nConcrete is a mixture of cement, water, sand, and gravel. When water meets the cement, the two react to form tiny crystals that grow and interlock, binding the sand and gravel into a solid mass. This process begins within minutes of mixing, which is why crews must place and finish concrete before it stiffens. However, hydration does not stop when the surface feels hard. It continues for weeks, and in a smaller way for years, as long as moisture remains inside the material.\n\nBecause of this slow growth, engineers usually judge concrete by its strength at 28 days. By that point a typical mix has reached most of its intended strength, though it will keep improving slightly afterward. Test cylinders are cast from the same batch used on the job, cured under controlled conditions, and then crushed in a press to confirm that the mix meets the project's requirements.\n\nThe period during which concrete is kept moist and at a suitable temperature is known as curing. Crews use several methods to slow the loss of water. They may spray the surface with water, cover it with wet burlap or plastic sheeting, or apply a liquid compound that forms a thin seal. Each method has the same goal: to keep enough water in the slab for hydration to continue.\n\nTemperature matters as well. In cold weather the reaction slows sharply, and if the water in fresh concrete freezes, the expanding ice can damage the young material. Contractors may use insulated blankets or heated enclosures to protect a pour. In very hot weather the danger is reversed, since rapid evaporation can leave the surface dry and prone to cracking. Some crews pour at night or add chilled water to the mix.\n\nProper curing adds time and effort to a project, but skipping it can be costly. Poorly cured concrete is more likely to crack, wear away, and let in water and salt, problems that may not appear until years later.",
+  "wordCount": 385,
+  "questions": [
+    {
+      "id": "p02-q1",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "Concrete is stronger in hot weather than in cold weather.",
+        "Concrete gains strength through a water-dependent reaction, so it must be cured carefully.",
+        "Engineers test concrete by crushing cylinders in a press.",
+        "Concrete should be allowed to dry quickly in the sun."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 1 states the thesis that concrete strengthens through hydration, which needs water, and the rest of the passage explains how curing protects that reaction. The cylinder test is only one detail, and quick drying is the mistake the passage warns against.",
+      "evidence": "Concrete gains its strength through a chemical reaction called hydration, and that reaction needs water."
+    },
+    {
+      "id": "p02-q2",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what forms when water reacts with cement?",
+      "choices": [
+        "A thin seal that blocks evaporation",
+        "Small pockets of trapped air",
+        "A layer of wet sand on the surface",
+        "Tiny crystals that grow and interlock"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 states that water and cement \"react to form tiny crystals that grow and interlock.\" The thin seal is made by a curing compound, not by hydration.",
+      "evidence": "the two react to form tiny crystals that grow and interlock"
+    },
+    {
+      "id": "p02-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, at what age do engineers usually judge the strength of concrete?",
+      "choices": [
+        "28 days",
+        "A few minutes after mixing",
+        "7 days",
+        "Several years"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 states that engineers \"usually judge concrete by its strength at 28 days.\" Hydration does continue for years, but that is not when strength is usually judged.",
+      "evidence": "engineers usually judge concrete by its strength at 28 days"
+    },
+    {
+      "id": "p02-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 5, the word \"young\" most nearly means",
+      "choices": [
+        "youthful in spirit",
+        "small in size",
+        "recently placed",
+        "weak in design"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 5 uses \"young material\" to refer to concrete that has just been poured and is still hardening. \"Youthful in spirit\" is the common meaning for people and does not fit a building material.",
+      "evidence": "the expanding ice can damage the young material"
+    },
+    {
+      "id": "p02-q5",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the passage, why might a crew add chilled water to a mix on a very hot day?",
+      "choices": [
+        "To slow evaporation and the drying that leads to cracking",
+        "To make the concrete freeze before it is finished",
+        "To speed up hydration so the slab is ready sooner",
+        "To replace the need for test cylinders"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 5 says the danger in hot weather is rapid evaporation that leaves the surface dry and prone to cracking, and chilled water is listed as a response to that danger. Freezing is described as a cold-weather problem.",
+      "evidence": "In very hot weather the danger is reversed, since rapid evaporation can leave the surface dry and prone to cracking."
+    },
+    {
+      "id": "p02-q6",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author begin the passage by describing how mud dries?",
+      "choices": [
+        "To compare the cost of mud and concrete",
+        "To explain how concrete was invented",
+        "To correct a common belief about how concrete hardens",
+        "To show that concrete and mud have the same ingredients"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 1 says many people assume concrete hardens like mud and then states that \"the opposite is closer to the truth,\" so the comparison sets up a misconception to be corrected.",
+      "evidence": "In fact, the opposite is closer to the truth."
+    }
+  ]
+}

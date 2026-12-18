@@ -1,0 +1,98 @@
+{
+  "id": "p15",
+  "title": "How a GPS Receiver Finds Its Place",
+  "text": "A phone, a car's navigation screen, and a surveyor's instrument can all display their location within a few feet, often without any connection to a cell tower. They do so by listening to the Global Positioning System, or GPS, a network of satellites operated by the United States. Understanding how a receiver turns faint radio signals into a position reveals a clever use of timing.\n\nThe system relies on a constellation of at least 24 working satellites orbiting about 12,500 miles above Earth. They are arranged so that several are above the horizon from almost any place on the planet at any moment. Each satellite carries extremely precise atomic clocks and continuously broadcasts a signal that includes the exact time the signal was sent and information about the satellite's position.\n\nA receiver on the ground compares the time stamped on the signal with the time the signal arrives. Because radio waves travel at the speed of light, the delay reveals how far away the satellite is. Knowing the distance to one satellite places the receiver somewhere on an imaginary sphere centered on that satellite. A second distance narrows the possibilities to a circle where two spheres intersect, and a third narrows them to just two points, one of which is usually far out in space and can be ignored. This method of finding a position from distances is called trilateration.\n\nIn practice, receivers need signals from at least four satellites. The extra signal is needed because the clock inside an ordinary receiver is far less accurate than a satellite's atomic clocks. Since light travels about 186,000 miles per second, an error of just one millionth of a second would throw off a distance by roughly 1,000 feet. By solving for its own clock error along with its position, a receiver using four satellites avoids this problem.\n\nSome errors remain. Signals slow down slightly as they pass through the upper atmosphere, and in cities they can bounce off tall buildings before reaching the receiver, making a satellite seem farther away than it is. Modern receivers use mathematical corrections and additional signals to reduce these effects.\n\nOne feature of GPS often surprises people: the receiver only listens. It sends nothing back to the satellites, so the satellites have no idea who is using them or where those users are.",
+  "wordCount": 387,
+  "questions": [
+    {
+      "id": "p15-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what information does each satellite's signal include?",
+      "choices": [
+        "The receiver's location and the current weather",
+        "The distance between the satellite and every receiver",
+        "A list of the users who received the signal",
+        "The time the signal was sent and the satellite's position"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 states that the signal \"includes the exact time the signal was sent and information about the satellite's position.\" The receiver figures out distance itself; the satellite does not send it.",
+      "evidence": "continuously broadcasts a signal that includes the exact time the signal was sent and information about the satellite's position"
+    },
+    {
+      "id": "p15-q2",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 2, the word \"constellation\" most nearly means",
+      "choices": [
+        "an organized group",
+        "a pattern of stars in the night sky",
+        "a single bright object",
+        "a famous gathering of people"
+      ],
+      "answer": 0,
+      "explanation": "Here \"constellation\" refers to a group of at least 24 satellites arranged around Earth. The pattern-of-stars meaning is the common one but does not describe man-made satellites.",
+      "evidence": "The system relies on a constellation of at least 24 working satellites orbiting about 12,500 miles above Earth."
+    },
+    {
+      "id": "p15-q3",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "What is the main purpose of paragraph 3?",
+      "choices": [
+        "To describe how the satellites are launched into orbit",
+        "To explain why receivers need a fourth satellite",
+        "To explain how distances to satellites are used to find a position",
+        "To list the sources of error in GPS readings"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 3 explains how signal delay gives distance and how three distances narrow the location, a method called trilateration. The need for a fourth satellite is the subject of paragraph 4.",
+      "evidence": "This method of finding a position from distances is called trilateration."
+    },
+    {
+      "id": "p15-q4",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, why does a receiver need a signal from a fourth satellite?",
+      "choices": [
+        "Its own clock is much less accurate than the satellites' clocks.",
+        "Three satellites can never be above the horizon at once.",
+        "The fourth satellite sends the receiver's address.",
+        "Signals bounce off tall buildings in cities."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 4 says the extra signal is needed \"because the clock inside an ordinary receiver is far less accurate than a satellite's atomic clocks.\" Signal bouncing is an error discussed in paragraph 5, not the reason for a fourth satellite.",
+      "evidence": "The extra signal is needed because the clock inside an ordinary receiver is far less accurate than a satellite's atomic clocks."
+    },
+    {
+      "id": "p15-q5",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the last paragraph, which conclusion is best supported?",
+      "choices": [
+        "GPS receivers work only when connected to a cell tower.",
+        "Satellites must receive a signal from a phone before sending its location.",
+        "GPS satellites cannot by themselves track the location of a person using a receiver.",
+        "People should turn off GPS to keep their location private from the satellites."
+      ],
+      "answer": 2,
+      "explanation": "The last paragraph says the receiver sends nothing back, so the satellites have no idea who is using them or where. Paragraph 1 says devices often work without any connection to a cell tower.",
+      "evidence": "It sends nothing back to the satellites, so the satellites have no idea who is using them or where those users are."
+    },
+    {
+      "id": "p15-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which title best fits the passage?",
+      "choices": [
+        "The History of Satellite Launches",
+        "Timing Signals: How GPS Determines Location",
+        "Why Phones Lose Their Signal in Cities",
+        "Atomic Clocks and How They Work"
+      ],
+      "answer": 1,
+      "explanation": "The passage explains how receivers use the timing of satellite signals to calculate their position. Atomic clocks and signal problems in cities are only details within that explanation.",
+      "evidence": "Understanding how a receiver turns faint radio signals into a position reveals a clever use of timing."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "p14",
+  "title": "Building the Hoover Dam",
+  "text": "When construction began on the Hoover Dam in 1931, no one had ever built a concrete dam of its size. The project, located in Black Canyon on the Colorado River between Nevada and Arizona, was meant to control destructive floods, store water for farms and cities, and generate hydroelectric power. Achieving those goals required solving a series of problems that engineers had never faced on such a scale.\n\nThe first challenge was the river itself. Workers could not build a dam in the middle of a flowing river, so they had to send the water somewhere else. Crews blasted four huge tunnels through the rock walls of the canyon, two on each side, each about 50 feet across. Once the tunnels were finished, temporary barriers called cofferdams forced the river into them, leaving a dry section of riverbed where the dam could rise.\n\nBefore concrete could be placed, the canyon walls had to be cleared of loose rock that might fall on the crews below. This dangerous task fell to men known as high scalers, who hung from ropes hundreds of feet above the canyon floor and used drills, crowbars, and dynamite to strip away unstable stone. The work demanded strength, nerve, and careful attention to safety equipment.\n\nThe setting added hardships of its own. Summer temperatures in the canyon often climbed above 120 degrees Fahrenheit, and the nearest towns offered little housing. The government built a new community, Boulder City, to house workers and their families in more tolerable conditions than the crowded camps of the project's first months.\n\nPerhaps the most clever solution involved the concrete. As concrete hardens, chemical reactions release heat. Engineers estimated that if the dam were poured as one solid mass, it would take more than a century to cool, and it would crack as it shrank. Instead, the concrete was placed in a series of separate blocks, like columns stacked side by side. Steel pipes ran through each block, and chilled water pumped through the pipes carried the heat away. Once a section cooled, the pipes were filled with grout, and the gaps between blocks were sealed.\n\nThe dam was completed in 1936, about two years ahead of schedule. More than eighty years later, it still controls the river and supplies power to millions of people.",
+  "wordCount": 383,
+  "questions": [
+    {
+      "id": "p14-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, how did workers create a dry place to build the dam?",
+      "choices": [
+        "They waited for a dry season when the river stopped flowing.",
+        "They pumped the river water into a nearby lake.",
+        "They diverted the river through tunnels using temporary barriers.",
+        "They built the dam in sections downstream and floated it into place."
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 2 explains that crews blasted four tunnels and that cofferdams forced the river into them, leaving a dry riverbed. The other choices are not mentioned.",
+      "evidence": "Once the tunnels were finished, temporary barriers called cofferdams forced the river into them, leaving a dry section of riverbed where the dam could rise."
+    },
+    {
+      "id": "p14-q2",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on paragraph 3, why was the high scalers' work necessary before concrete was placed?",
+      "choices": [
+        "Loose rock falling from the canyon walls could injure workers below.",
+        "The concrete would not stick to smooth rock.",
+        "The rock was needed as material for the concrete.",
+        "The tunnels could not be dug until the walls were cleared."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 says the walls had to be cleared of loose rock \"that might fall on the crews below.\" The tunnels were described as a separate, earlier step in paragraph 2.",
+      "evidence": "the canyon walls had to be cleared of loose rock that might fall on the crews below"
+    },
+    {
+      "id": "p14-q3",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 4, the word \"tolerable\" most nearly means",
+      "choices": [
+        "forgiving",
+        "excellent",
+        "temporary",
+        "bearable"
+      ],
+      "answer": 3,
+      "explanation": "Boulder City offered \"more tolerable conditions\" than the crowded camps, meaning conditions that were easier to bear. \"Forgiving\" relates to tolerance of others, a meaning that does not fit housing conditions.",
+      "evidence": "in more tolerable conditions than the crowded camps of the project's first months"
+    },
+    {
+      "id": "p14-q4",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what was pumped through steel pipes in the concrete blocks?",
+      "choices": [
+        "Grout",
+        "Chilled water",
+        "River water from the tunnels",
+        "Hot steam"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 5 states that \"chilled water pumped through the pipes carried the heat away.\" Grout was used afterward to fill the pipes, not to cool the concrete.",
+      "evidence": "Steel pipes ran through each block, and chilled water pumped through the pipes carried the heat away."
+    },
+    {
+      "id": "p14-q5",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author include the estimate that a single solid mass would take more than a century to cool?",
+      "choices": [
+        "To prove that the dam took a century to build",
+        "To show why the engineers needed a different way to place the concrete",
+        "To explain why the dam was finished ahead of schedule",
+        "To argue that concrete is a poor building material"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 5 gives the estimate and then says \"Instead, the concrete was placed in a series of separate blocks,\" so the detail explains the need for that solution. The dam was completed in about five years, not a century.",
+      "evidence": "Engineers estimated that if the dam were poured as one solid mass, it would take more than a century to cool, and it would crack as it shrank."
+    },
+    {
+      "id": "p14-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "The Hoover Dam was built to provide power to millions of people.",
+        "High scalers did the most dangerous work on the Hoover Dam.",
+        "Boulder City was built to house the families of dam workers.",
+        "Building the Hoover Dam required creative solutions to a series of difficult engineering and working problems."
+      ],
+      "answer": 3,
+      "explanation": "The passage presents one challenge after another, including the river, loose rock, heat and housing, and cooling the concrete, along with how each was solved. The other choices are single details.",
+      "evidence": "Achieving those goals required solving a series of problems that engineers had never faced on such a scale."
+    }
+  ]
+}

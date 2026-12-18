@@ -1,0 +1,98 @@
+{
+  "id": "p12",
+  "title": "From Bonfires to Automated Beacons",
+  "text": "For as long as ships have sailed near dangerous coasts, people have tried to warn them with light. The earliest lighthouses were little more than towers with open fires burning on top. Keepers fed the flames with wood or, later, coal through the night. These fires were smoky and dim, and in bad weather, exactly when sailors needed them most, they could be hard to see or keep burning.\n\nOil lamps brought a major improvement. In the 1780s, a Swiss inventor named Aime Argand designed a lamp with a hollow, circular wick and a glass chimney. The design drew air through the center of the flame, so it burned far brighter and with much less smoke than earlier lamps. Lighthouse builders soon placed polished metal reflectors behind such lamps to gather the light and send it out to sea in a stronger beam.\n\nThe greatest leap came in the 1820s, when French physicist Augustin Fresnel introduced a new kind of lens. A conventional lens large enough for a lighthouse would have been enormously thick and heavy. Fresnel instead arranged rings of glass prisms around a central lens, bending light that would otherwise have escaped upward or downward into a single concentrated beam. A lighthouse fitted with a Fresnel lens could be seen many miles farther away than one using reflectors alone.\n\nEach lighthouse also needed a way to be identified. Some lenses were turned by clockwork machinery so that the beam swept across the water, producing a pattern of flashes. Because every station along a coast was given its own pattern, a sailor could time the flashes and know exactly which light he was seeing.\n\nFor most of this history, the work depended on resident keepers. They trimmed wicks, refilled oil, polished the lenses, and wound the clockwork, often several times a night. In the twentieth century, electric lamps, automatic bulb changers, and sensors that switch lights on at dusk gradually made these tasks unnecessary. By the end of the century, nearly every lighthouse in the United States had been automated, and the last keepers had left their posts. Many of the old towers still guide ships today, though modern satellite navigation means sailors rely on them less than they once did.",
+  "wordCount": 372,
+  "questions": [
+    {
+      "id": "p12-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what was one problem with the earliest lighthouse fires?",
+      "choices": [
+        "They were hard to see in bad weather.",
+        "They required a glass chimney to burn.",
+        "They could be seen only by ships close to shore during the day.",
+        "They were turned by clockwork machinery."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 1 says the fires were smoky and dim and that in bad weather \"they could be hard to see or keep burning.\" Glass chimneys and clockwork belong to later developments.",
+      "evidence": "These fires were smoky and dim, and in bad weather, exactly when sailors needed them most, they could be hard to see or keep burning."
+    },
+    {
+      "id": "p12-q2",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, why did the Argand lamp burn brighter than earlier lamps?",
+      "choices": [
+        "It burned coal instead of oil.",
+        "It used rings of glass prisms.",
+        "It drew air through the center of the flame.",
+        "It was placed behind a polished reflector."
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 2 states that the design \"drew air through the center of the flame, so it burned far brighter.\" Reflectors were added afterward to aim the light, and prisms belong to the Fresnel lens.",
+      "evidence": "The design drew air through the center of the flame, so it burned far brighter and with much less smoke than earlier lamps."
+    },
+    {
+      "id": "p12-q3",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on paragraph 3, what is the most likely reason Fresnel did not simply use one very large conventional lens?",
+      "choices": [
+        "Glass prisms had not yet been invented.",
+        "Such a lens would have been too thick and heavy to be practical.",
+        "Large lenses could not be turned by clockwork.",
+        "Conventional lenses produced too many colors of light."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 3 says a conventional lens large enough for a lighthouse \"would have been enormously thick and heavy,\" which suggests why Fresnel chose a different design. The passage says nothing about colors or clockwork limits.",
+      "evidence": "A conventional lens large enough for a lighthouse would have been enormously thick and heavy."
+    },
+    {
+      "id": "p12-q4",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "What is the main purpose of paragraph 4?",
+      "choices": [
+        "To describe how Fresnel's lens was manufactured",
+        "To explain why keepers had to stay awake all night",
+        "To compare lighthouses in different countries",
+        "To explain how sailors could tell one lighthouse from another"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 4 opens by saying each lighthouse needed a way to be identified and then explains flash patterns. Winding the clockwork is mentioned as a keeper's task in paragraph 5, not the point of paragraph 4.",
+      "evidence": "Each lighthouse also needed a way to be identified."
+    },
+    {
+      "id": "p12-q5",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 3, the word \"concentrated\" most nearly means",
+      "choices": [
+        "thinking hard",
+        "made thicker by removing water",
+        "focused into a narrow area",
+        "weakened"
+      ],
+      "answer": 2,
+      "explanation": "Fresnel's prisms bent stray light \"into a single concentrated beam,\" meaning light focused together. \"Thinking hard\" and \"made thicker\" are other meanings of the word that do not fit a beam of light.",
+      "evidence": "bending light that would otherwise have escaped upward or downward into a single concentrated beam"
+    },
+    {
+      "id": "p12-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which title best fits the passage?",
+      "choices": [
+        "The Life of a Lighthouse Keeper",
+        "How Lighthouse Lights Changed Over Time",
+        "Augustin Fresnel and the Science of Lenses",
+        "Why Ships No Longer Need Lighthouses"
+      ],
+      "answer": 1,
+      "explanation": "The passage moves from fires to oil lamps, the Fresnel lens, flash patterns, and automation. Fresnel and keepers are each only one part of that history, and the passage says many towers still guide ships.",
+      "evidence": "For as long as ships have sailed near dangerous coasts, people have tried to warn them with light."
+    }
+  ]
+}

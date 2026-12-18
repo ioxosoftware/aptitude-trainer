@@ -1,0 +1,98 @@
+{
+  "id": "p13",
+  "title": "Inside a Recycling Sorting Plant",
+  "text": "In many cities, households toss paper, cans, bottles, and cardboard into a single recycling bin. This approach, called single-stream recycling, is convenient for residents, but it leaves a difficult job for someone else. Before any of the material can be sold and made into new products, it must be separated by type. That work happens at a facility often called a materials recovery facility, where machines and workers sort a jumbled mix into clean, uniform bales.\n\nTrucks first dump their loads onto a large tipping floor, and loaders push the material onto conveyor belts. The first stop is usually a presort station, where workers pull out items that could damage equipment or jam the line. Plastic bags, garden hoses, and strings of holiday lights are especially troublesome because they wrap around rotating machine parts, forcing the line to shut down so crews can cut them free.\n\nNext, the stream passes over disc screens, which are rows of spinning, star-shaped wheels. Flat items such as cardboard and paper ride across the top of the wheels, while round or heavy items such as bottles and cans tumble through the gaps. Glass usually breaks along the way and falls out through smaller screens.\n\nMetals are separated with the help of magnetism. A strong magnet above the belt lifts steel cans away from everything else. Aluminum is not attracted to an ordinary magnet, so plants use a device called an eddy current separator, in which a rapidly spinning magnetic field causes aluminum cans to be pushed off the end of the belt as if they were being thrown.\n\nPlastics are the most varied material in the stream. Many plants use optical sorters that shine light on each passing item and read how it reflects. A computer identifies the type of plastic in a fraction of a second and fires a precise puff of air to blow the item into the correct bin. Human workers at the end of the line catch whatever the machines miss.\n\nEven the best equipment struggles with contamination. Food residue, liquids, and items that do not belong in the bin can lower the value of an entire bale. For this reason, the simple act of rinsing containers and following local recycling rules makes the whole system work better.",
+  "wordCount": 378,
+  "questions": [
+    {
+      "id": "p13-q1",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 1, the word \"uniform\" most nearly means",
+      "choices": [
+        "a set of work clothes",
+        "all of the same kind",
+        "neatly folded",
+        "officially approved"
+      ],
+      "answer": 1,
+      "explanation": "The plant turns a \"jumbled mix into clean, uniform bales,\" meaning bales that each contain one type of material. \"A set of work clothes\" is the noun meaning, which does not fit here.",
+      "evidence": "where machines and workers sort a jumbled mix into clean, uniform bales"
+    },
+    {
+      "id": "p13-q2",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, why do workers remove plastic bags and garden hoses at the presort station?",
+      "choices": [
+        "They are the most valuable items in the stream.",
+        "They contain food residue that ruins bales.",
+        "They cannot be identified by optical sorters.",
+        "They wrap around rotating machine parts and stop the line."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 says these items \"wrap around rotating machine parts, forcing the line to shut down.\" Food residue is a contamination problem discussed in paragraph 6, not the reason for presorting.",
+      "evidence": "Plastic bags, garden hoses, and strings of holiday lights are especially troublesome because they wrap around rotating machine parts, forcing the line to shut down so crews can cut them free."
+    },
+    {
+      "id": "p13-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what happens to cardboard on the disc screens?",
+      "choices": [
+        "It rides across the top of the spinning wheels.",
+        "It falls through the gaps between the wheels.",
+        "It is lifted away by a strong magnet.",
+        "It is blown into a bin by a puff of air."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 states that flat items such as cardboard and paper \"ride across the top of the wheels.\" Falling through the gaps is what happens to bottles and cans.",
+      "evidence": "Flat items such as cardboard and paper ride across the top of the wheels, while round or heavy items such as bottles and cans tumble through the gaps."
+    },
+    {
+      "id": "p13-q4",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on paragraph 4, why would a plant that uses only an ordinary magnet fail to recover aluminum cans?",
+      "choices": [
+        "Aluminum cans are too heavy for a magnet to lift.",
+        "Aluminum cans are removed at the presort station.",
+        "Aluminum is not attracted to an ordinary magnet.",
+        "Aluminum cans break apart on the disc screens."
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 4 explains that aluminum \"is not attracted to an ordinary magnet,\" which is why a separate eddy current separator is needed. Weight is not mentioned as the problem.",
+      "evidence": "Aluminum is not attracted to an ordinary magnet, so plants use a device called an eddy current separator"
+    },
+    {
+      "id": "p13-q5",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "How is the passage mainly organized?",
+      "choices": [
+        "It follows material step by step through the sorting process.",
+        "It compares single-stream recycling with other methods.",
+        "It lists recycling problems in order of importance.",
+        "It tells the history of recycling from past to present."
+      ],
+      "answer": 0,
+      "explanation": "The passage moves from the tipping floor to presorting, disc screens, metal separation, plastic sorting, and final checks, in the order material travels. It never compares single-stream recycling with other systems.",
+      "evidence": "Trucks first dump their loads onto a large tipping floor, and loaders push the material onto conveyor belts."
+    },
+    {
+      "id": "p13-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "Optical sorters are the most important machines in a recycling plant.",
+        "Single-stream recycling is more convenient than other recycling methods.",
+        "Households should rinse containers before recycling them.",
+        "Mixed recyclables must pass through a series of machines and workers that separate them by type."
+      ],
+      "answer": 3,
+      "explanation": "The passage as a whole describes how a sorting plant separates a mixed stream by type. Rinsing containers and optical sorters are details from single paragraphs.",
+      "evidence": "Before any of the material can be sold and made into new products, it must be separated by type."
+    }
+  ]
+}

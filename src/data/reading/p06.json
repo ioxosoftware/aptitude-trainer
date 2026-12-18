@@ -1,0 +1,98 @@
+{
+  "id": "p06",
+  "title": "The Dance Language of Honeybees",
+  "text": "When a honeybee finds a rich patch of flowers, it does not keep the discovery to itself. It returns to the hive and, within minutes, other bees are flying straight to the same flowers, sometimes more than a mile away. For many years, scientists wondered how this information was shared. The answer turned out to be a series of movements known as the waggle dance.\n\nThe Austrian scientist Karl von Frisch studied this behavior for decades and received a Nobel Prize in 1973 for his work. He placed dishes of sugar water at measured distances from glass-walled hives and watched closely as returning foragers moved across the honeycomb. He found that their movements were not random. Instead, they followed a pattern that carried specific information.\n\nIn the waggle dance, the bee runs forward in a straight line while shaking its body from side to side. It then circles back to the starting point, alternating between the right and the left, and repeats the straight run. The direction of the straight run shows the direction of the food. Because the dance usually takes place on a vertical surface in the dark hive, the bee uses straight up to represent the direction of the sun. A run pointed straight up means fly toward the sun; a run angled to the right of vertical means fly at that same angle to the right of the sun.\n\nDistance is shown by the length of the waggle run. The longer the bee waggles, the farther away the food is. Bees that follow the dancer closely pick up this information, along with the scent of the flowers clinging to the dancer's body.\n\nFor food that is very close to the hive, bees perform a simpler movement called the round dance, which tells others that food is nearby without giving a precise direction. The scent then helps recruits locate the flowers.\n\nLater researchers confirmed von Frisch's findings using small robotic bees and radar tracking. The dance remains one of the most remarkable examples of communication among animals, showing that even a tiny insect can share abstract information about places it has visited.",
+  "wordCount": 355,
+  "questions": [
+    {
+      "id": "p06-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what did Karl von Frisch place at measured distances from the hives?",
+      "choices": [
+        "Small robotic bees",
+        "Dishes of sugar water",
+        "Patches of flowers",
+        "Radar tracking devices"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 states that von Frisch \"placed dishes of sugar water at measured distances from glass-walled hives.\" Robotic bees and radar were used by later researchers.",
+      "evidence": "He placed dishes of sugar water at measured distances from glass-walled hives"
+    },
+    {
+      "id": "p06-q2",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Why did von Frisch most likely use hives with glass walls?",
+      "choices": [
+        "So he could watch the bees' movements inside the hive",
+        "So the bees could see the sun while dancing",
+        "So the hive would stay warmer in winter",
+        "So the bees could not leave the hive"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 2 says he \"watched closely as returning foragers moved across the honeycomb,\" which requires seeing inside. Paragraph 3 says the dance happens in the dark hive, so the bees are not watching the sun.",
+      "evidence": "watched closely as returning foragers moved across the honeycomb"
+    },
+    {
+      "id": "p06-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, how does a dancing bee show the direction of the sun?",
+      "choices": [
+        "By pointing its run toward the hive entrance",
+        "By shaking its body faster when facing the sun",
+        "By performing a round dance before each waggle run",
+        "By using straight up on the honeycomb to stand for the sun"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 3 states that \"the bee uses straight up to represent the direction of the sun.\" Shaking speed and the round dance are not described as showing direction.",
+      "evidence": "the bee uses straight up to represent the direction of the sun"
+    },
+    {
+      "id": "p06-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 5, the word \"recruits\" most nearly means",
+      "choices": [
+        "soldiers in training",
+        "students in a class",
+        "newly enlisted helpers",
+        "visitors to a hive"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 5 uses \"recruits\" for the bees that have been called to join the search for food. \"Soldiers in training\" is the common meaning, but nothing military is described.",
+      "evidence": "The scent then helps recruits locate the flowers."
+    },
+    {
+      "id": "p06-q5",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "How is the information in paragraphs 3 through 5 mainly organized?",
+      "choices": [
+        "By explaining what different parts of the dances communicate",
+        "By listing events in the order of von Frisch's life",
+        "By comparing honeybees with other insects",
+        "By presenting a problem and then several failed solutions"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 explains how direction is shown, paragraph 4 how distance is shown, and paragraph 5 what the round dance signals. The passage never compares honeybees with other insects.",
+      "evidence": "Distance is shown by the length of the waggle run."
+    },
+    {
+      "id": "p06-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "Karl von Frisch won a Nobel Prize in 1973.",
+        "Honeybees use specific dance movements to tell other bees where food is located.",
+        "Bees rely only on scent to find flowers.",
+        "Robotic bees are now used to guide real bees to food."
+      ],
+      "answer": 1,
+      "explanation": "The passage explains how the waggle and round dances communicate the direction and distance of food. The Nobel Prize is a detail, and the passage says scent is only one part of the information.",
+      "evidence": "The answer turned out to be a series of movements known as the waggle dance."
+    }
+  ]
+}

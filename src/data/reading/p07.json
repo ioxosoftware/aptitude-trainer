@@ -1,0 +1,98 @@
+{
+  "id": "p07",
+  "title": "How the Railroads Set the Clock",
+  "text": "Today, people rarely think about what time it is in the next town over. Before the 1880s, however, the answer was often different. Each community set its clocks by the sun, declaring noon to be the moment the sun stood highest in the sky. Because the sun appears highest at slightly different moments as one travels east or west, towns only a short distance apart could keep times that differed by several minutes.\n\nFor most of history this local system caused few problems. People rarely traveled far or fast, and a few minutes' difference between towns hardly mattered. The spread of railroads changed that. A train crossing the country passed through dozens of local times, and each railroad company often kept its own standard, usually based on the time in its headquarters city. Large stations sometimes displayed several clocks, each showing a different railroad's time. Passengers found the schedules confusing, and the danger of two trains being on the same track at the wrong moment was real.\n\nSeveral people proposed a solution. The idea was to divide the country into broad bands, or zones, each about fifteen degrees of longitude wide, since the earth turns fifteen degrees every hour. Everyone within a zone would keep the same time, and the time would change by exactly one hour when crossing into the next zone.\n\nThe railroads themselves put the plan into action. On November 18, 1883, a date some called \"the day of two noons,\" railroads across the United States and Canada reset their clocks to the new standard time. In many cities, clocks in the eastern part of a zone were turned back a few minutes, so noon struck twice. Most towns soon adopted railroad time for daily life, though some resisted for years.\n\nThe following year, delegates from about two dozen nations met in Washington, D.C., and chose the meridian passing through Greenwich, England, as the starting line for measuring longitude around the world. That decision helped make time zones a global system.\n\nInterestingly, standard time in the United States did not become federal law until 1918. For thirty-five years, a private industry's timetable had effectively set the nation's clocks.",
+  "wordCount": 361,
+  "questions": [
+    {
+      "id": "p07-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, how did communities set their clocks before the 1880s?",
+      "choices": [
+        "By following the time at the nearest railroad headquarters",
+        "By using a time set by the national government",
+        "By declaring noon when the sun was highest in the sky",
+        "By measuring from the meridian through Greenwich"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 1 states that each community declared noon \"to be the moment the sun stood highest in the sky.\" Railroad headquarters time was used by the railroads, not by towns, and Greenwich was chosen later.",
+      "evidence": "Each community set its clocks by the sun, declaring noon to be the moment the sun stood highest in the sky."
+    },
+    {
+      "id": "p07-q2",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author mention that large stations displayed several clocks?",
+      "choices": [
+        "To show how wealthy the railroad companies were",
+        "To explain how the earth's rotation was measured",
+        "To describe the design of nineteenth-century stations",
+        "To illustrate how confusing the many railroad times had become"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 uses the multiple clocks as an example of the confusion caused by each railroad keeping its own standard, followed by the statement that passengers found schedules confusing. Wealth and station design are not the point.",
+      "evidence": "Large stations sometimes displayed several clocks, each showing a different railroad's time."
+    },
+    {
+      "id": "p07-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, why were time zones made about fifteen degrees of longitude wide?",
+      "choices": [
+        "Because there were fifteen major railroads",
+        "Because the earth turns fifteen degrees every hour",
+        "Because towns were usually fifteen miles apart",
+        "Because the delegates in Washington voted for that width"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 3 explains that zones were about fifteen degrees wide \"since the earth turns fifteen degrees every hour.\" The Washington meeting chose a starting meridian, not the zone width.",
+      "evidence": "since the earth turns fifteen degrees every hour"
+    },
+    {
+      "id": "p07-q4",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Why was November 18, 1883, called \"the day of two noons\" in many cities?",
+      "choices": [
+        "Clocks were set back a few minutes after noon, so noon came again.",
+        "Trains ran on two different schedules that day.",
+        "Cities celebrated noon twice to mark the new law.",
+        "The sun appeared highest in the sky at two different times."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 4 says clocks in the eastern part of a zone were turned back a few minutes, \"so noon struck twice.\" The sun did not change, and the passage says the federal law came in 1918, not that day.",
+      "evidence": "In many cities, clocks in the eastern part of a zone were turned back a few minutes, so noon struck twice."
+    },
+    {
+      "id": "p07-q5",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 5, the word \"delegates\" most nearly means",
+      "choices": [
+        "railroad workers",
+        "assigned tasks",
+        "foreign travelers",
+        "official representatives"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 5 describes delegates from about two dozen nations meeting to make a decision, so they are official representatives. \"Assigned tasks\" is a meaning of the verb \"delegate,\" not the noun used here.",
+      "evidence": "delegates from about two dozen nations met in Washington, D.C."
+    },
+    {
+      "id": "p07-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which title best fits the passage?",
+      "choices": [
+        "The Founding of Greenwich, England",
+        "Why Train Travel Was Dangerous in the 1800s",
+        "How Railroads Led the Shift From Local Time to Standard Time Zones",
+        "How to Read a Sundial"
+      ],
+      "answer": 2,
+      "explanation": "The passage traces the change from sun-based local time to standard zones, which the railroads put into action. Train danger is only one detail, and Greenwich is mentioned only as a starting meridian.",
+      "evidence": "The railroads themselves put the plan into action."
+    }
+  ]
+}

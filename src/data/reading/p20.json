@@ -1,0 +1,98 @@
+{
+  "id": "p20",
+  "title": "Planting Trees to Cool City Streets",
+  "text": "On a hot summer afternoon, the center of a large city is often several degrees warmer than the surrounding countryside. This effect, known as an urban heat island, occurs because pavement, roofs, and brick walls absorb sunlight during the day and release the stored heat slowly, even after sunset. Many cities are now turning to a simple tool to reduce the problem: trees.\n\nTrees cool their surroundings in two main ways. First, their leaves block sunlight before it reaches the ground. A sidewalk in full shade can be much cooler to the touch than one in direct sun, and the air beneath the canopy is cooler as well. Second, trees release water vapor through tiny openings in their leaves. As this water evaporates, it draws heat from the air, much as sweat cools the skin.\n\nThe benefits reach beyond comfort. Shade on a building's walls and windows lowers the amount of air conditioning needed inside, which can reduce energy bills. Cooler streets can also lower the risk of heat-related illness, a particular concern for older adults and people who work outdoors. In addition, tree roots help absorb rainwater that would otherwise run off pavement into storm drains.\n\nPlanting trees in a city is not as easy as it sounds, however. Roots need loose soil and room to spread, but urban soil is often packed hard and crowded with pipes and cables. Young trees need regular watering for their first few years, and many die when that care stops. Planners must also choose species that tolerate heat, drought, and pollution, and that will not grow into overhead lines.\n\nBecause of these challenges, successful programs plan for the long term. Some cities map neighborhoods to find the hottest blocks with the fewest trees and plant there first. Others train volunteers to water and inspect young trees. A tree may take ten years or more to provide much shade, so the decisions a city makes today will shape how its streets feel for decades.",
+  "wordCount": 331,
+  "questions": [
+    {
+      "id": "p20-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what causes an urban heat island?",
+      "choices": [
+        "Pavement, roofs, and walls absorb sunlight and release the heat slowly.",
+        "Trees release too much water vapor into the city air.",
+        "Air conditioners blow hot air onto city streets.",
+        "Cities are usually built in warmer regions than the countryside."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 1 says pavement, roofs, and brick walls absorb sunlight and release the stored heat slowly. Air conditioners are mentioned later, but not as the cause.",
+      "evidence": "pavement, roofs, and brick walls absorb sunlight during the day and release the stored heat slowly"
+    },
+    {
+      "id": "p20-q2",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author compare evaporation from leaves to sweat cooling the skin?",
+      "choices": [
+        "To show that trees and people need the same amount of water",
+        "To warn that heat can cause illness in outdoor workers",
+        "To help the reader understand a cooling process through a familiar example",
+        "To argue that trees cool cities better than shade does"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 2 uses the sweat comparison to explain how evaporating water draws heat from the air. The passage never compares how much water trees and people need.",
+      "evidence": "much as sweat cools the skin"
+    },
+    {
+      "id": "p20-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "Which benefit of trees is mentioned in paragraph 3?",
+      "choices": [
+        "Trees increase the value of nearby homes.",
+        "Roots help absorb rainwater that would run into storm drains.",
+        "Leaves filter noise from traffic.",
+        "Trees provide homes for birds and insects."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 3 says tree roots help absorb rainwater that would otherwise run off into storm drains. The other benefits may be true but are not in the passage.",
+      "evidence": "tree roots help absorb rainwater that would otherwise run off pavement into storm drains"
+    },
+    {
+      "id": "p20-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 4, the word \"tolerate\" most nearly means",
+      "choices": [
+        "allow politely",
+        "prefer",
+        "cause",
+        "survive without harm"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 4 says planners need species that can handle heat, drought, and pollution, so \"tolerate\" means survive without harm. \"Allow politely\" is the social meaning, which does not fit trees.",
+      "evidence": "choose species that tolerate heat, drought, and pollution"
+    },
+    {
+      "id": "p20-q5",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the passage, why do some cities train volunteers to water young trees?",
+      "choices": [
+        "Mature trees need more water than young ones.",
+        "Volunteers can choose which species to plant.",
+        "Many young trees die when regular watering stops.",
+        "City soil holds too much water for young trees."
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 4 states that young trees need regular watering for their first few years and many die when care stops, which explains the volunteer programs in paragraph 5. The passage says urban soil is packed hard, not too wet.",
+      "evidence": "Young trees need regular watering for their first few years, and many die when that care stops."
+    },
+    {
+      "id": "p20-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "Trees can help cool hot cities, but planting them successfully requires long-term planning.",
+        "Air conditioning is the best way to reduce urban heat.",
+        "Urban heat islands are mostly caused by a lack of trees.",
+        "Cities should stop building roads and sidewalks."
+      ],
+      "answer": 0,
+      "explanation": "The passage explains how trees cool cities, then describes the challenges and concludes that successful programs plan for the long term. Paragraph 1 says heat islands are caused by pavement and roofs, not by a lack of trees.",
+      "evidence": "Many cities are now turning to a simple tool to reduce the problem: trees."
+    }
+  ]
+}

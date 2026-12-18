@@ -1,0 +1,98 @@
+{
+  "id": "p09",
+  "title": "Learning a Trade in the Medieval Guild",
+  "text": "Long before trade schools and union training centers existed, young people in medieval European towns learned skilled crafts through apprenticeship. The system was organized by guilds, which were associations of craftsmen who practiced the same trade, such as weaving, baking, carpentry, or metalworking. Guilds set rules for how their members worked, what they charged, and, most importantly, how new members were trained.\n\nAn apprenticeship usually began when a boy was in his early teens. His family and a master craftsman signed a contract, often called an indenture, that bound the young person to the master for a fixed number of years. Seven years was a common term, although the length varied by trade and by town. During that time the apprentice lived in the master's household. Instead of wages, he received food, lodging, clothing, and instruction in every step of the craft. In return, he was expected to work hard, obey the master, and keep the secrets of the trade.\n\nWhen the term ended, the apprentice became a journeyman. The word comes from the French journee, meaning a day, because journeymen were paid for each day of work. Many journeymen traveled from town to town, working for different masters and picking up new methods along the way. This period of travel gave them a broader range of skills than any single workshop could provide.\n\nTo rise to the rank of master, a journeyman usually had to prove his ability to the guild. In many trades he produced a sample piece of work, called a masterpiece, which senior members examined closely. If the piece met the guild's standards, he could open his own shop, hire workers, and take on apprentices of his own. The guild therefore acted as a gatekeeper, limiting the number of masters and protecting the reputation of the trade.\n\nThe guild system eventually declined as factories and new economic ideas spread. Yet its basic pattern of learning on the job under an experienced worker, advancing through clear stages, and demonstrating skill before gaining full status still shapes many apprenticeship programs today.",
+  "wordCount": 343,
+  "questions": [
+    {
+      "id": "p09-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what did an apprentice receive instead of wages?",
+      "choices": [
+        "A share of the master's profits",
+        "Food, lodging, clothing, and instruction",
+        "Payment for each day of work",
+        "Membership in the guild at once"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 states that \"Instead of wages, he received food, lodging, clothing, and instruction in every step of the craft.\" Payment by the day describes journeymen, not apprentices.",
+      "evidence": "Instead of wages, he received food, lodging, clothing, and instruction in every step of the craft."
+    },
+    {
+      "id": "p09-q2",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 2, the word \"bound\" most nearly means",
+      "choices": [
+        "jumped forward",
+        "headed toward a place",
+        "wrapped with rope",
+        "tied by an agreement"
+      ],
+      "answer": 3,
+      "explanation": "The contract \"bound the young person to the master for a fixed number of years,\" so bound means tied by an agreement. \"Wrapped with rope\" is a common meaning but does not fit a contract.",
+      "evidence": "bound the young person to the master for a fixed number of years"
+    },
+    {
+      "id": "p09-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, why were journeymen given that name?",
+      "choices": [
+        "They were paid for each day of work.",
+        "They traveled long distances on foot.",
+        "They kept a journal of their training.",
+        "They had completed a journey to the guild hall."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 explains that the word comes from the French word for a day \"because journeymen were paid for each day of work.\" Traveling is true of many journeymen but is not why they were named.",
+      "evidence": "because journeymen were paid for each day of work"
+    },
+    {
+      "id": "p09-q4",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the passage, what was the most likely benefit of a journeyman's years of travel?",
+      "choices": [
+        "He avoided paying fees to his home guild.",
+        "He was able to skip the masterpiece requirement.",
+        "He gained skills from several masters instead of only one.",
+        "He earned higher wages than masters did."
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 3 says traveling journeymen picked up new methods and gained a broader range of skills than one workshop could provide. Nothing suggests travel replaced the masterpiece or paid more than mastery.",
+      "evidence": "This period of travel gave them a broader range of skills than any single workshop could provide."
+    },
+    {
+      "id": "p09-q5",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author describe the guild as a \"gatekeeper\" in paragraph 4?",
+      "choices": [
+        "To show that the guild controlled who could become a master",
+        "To explain that guild members guarded the town gates",
+        "To suggest that the guild charged a toll to enter the town",
+        "To show that masters refused to train apprentices"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 4 says the guild examined masterpieces and limited the number of masters, so the comparison shows its control over entry into the top rank. The guarding of actual gates is a literal reading the passage does not support.",
+      "evidence": "The guild therefore acted as a gatekeeper, limiting the number of masters and protecting the reputation of the trade."
+    },
+    {
+      "id": "p09-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "Medieval guilds mainly existed to set the prices of goods in European towns.",
+        "Journeymen were the most skilled workers in medieval Europe because they traveled widely.",
+        "The guild system declined because factories could produce goods more cheaply.",
+        "Medieval guilds trained craftsmen through stages from apprentice to master, a pattern still used today."
+      ],
+      "answer": 3,
+      "explanation": "The passage traces the stages of apprentice, journeyman, and master and ends by linking that pattern to modern apprenticeships. The other choices focus on single details or add claims the passage does not make.",
+      "evidence": "Yet its basic pattern of learning on the job under an experienced worker, advancing through clear stages, and demonstrating skill before gaining full status still shapes many apprenticeship programs today."
+    }
+  ]
+}

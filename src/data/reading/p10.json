@@ -1,0 +1,98 @@
+{
+  "id": "p10",
+  "title": "Why Bridges Need Room to Move",
+  "text": "Drivers crossing a long bridge sometimes feel a slight bump and hear a dull clunk as their tires roll over a strip of metal teeth or a rubber-filled gap in the road. That strip is an expansion joint, and without it many bridges would damage themselves within a few years.\n\nThe need for expansion joints comes from a basic property of materials. Steel and concrete expand when they warm up and contract when they cool down. The change is small for a short piece of material, but it adds up over a long distance. A bridge deck hundreds of feet long can grow and shrink by several inches between a cold winter night and a hot summer afternoon. If the ends of the deck were locked firmly in place, this movement would have nowhere to go. The resulting forces could crack the concrete, bend steel members, or push against the supports at each end of the bridge.\n\nAn expansion joint solves the problem by leaving a planned gap in the deck and bridging that gap with a device that lets the two sides move toward and away from each other. On short bridges with little movement, the joint may simply be a strip of rubber or a flexible seal squeezed into the gap. Longer bridges often use finger joints, in which two steel plates with interlocking teeth slide past one another like the fingers of folded hands. The largest bridges may use modular joints made of several parallel steel beams separated by rubber seals, allowing a total movement of several feet.\n\nTemperature is not the only reason a bridge moves. Concrete shrinks slightly as it dries and cures, and it can slowly sag under its own weight over many years. Traffic loads and wind also cause small shifts. A well-designed joint accommodates all of these changes at once.\n\nBecause they move constantly and are pounded by traffic, expansion joints are among the parts of a bridge that need the most maintenance. Dirt and stones can pack into the gap and keep it from closing. Worn seals can let water and road salt drip onto the steel bearings and beams below, where it causes rust. Inspectors therefore check joints regularly, and road crews replace them long before the bridge itself wears out.",
+  "wordCount": 381,
+  "questions": [
+    {
+      "id": "p10-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, how much can a bridge deck hundreds of feet long change in length?",
+      "choices": [
+        "Several feet",
+        "A fraction of an inch",
+        "Several inches",
+        "Hundreds of feet"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 2 states that such a deck \"can grow and shrink by several inches.\" Several feet is the movement allowed by the largest modular joints in paragraph 3, not the deck described here.",
+      "evidence": "A bridge deck hundreds of feet long can grow and shrink by several inches between a cold winter night and a hot summer afternoon."
+    },
+    {
+      "id": "p10-q2",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on paragraph 2, what would most likely happen to a long bridge built with no expansion joints?",
+      "choices": [
+        "Its concrete or steel could be damaged as the deck tried to expand.",
+        "It would stay the same length in every season.",
+        "Drivers would hear a louder clunk when crossing it.",
+        "It would need fewer inspections than other bridges."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 2 explains that if the deck's ends were locked in place, the forces could crack concrete, bend steel, or push on the supports. The passage says the length changes with temperature regardless of joints.",
+      "evidence": "The resulting forces could crack the concrete, bend steel members, or push against the supports at each end of the bridge."
+    },
+    {
+      "id": "p10-q3",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author compare a finger joint to \"the fingers of folded hands\"?",
+      "choices": [
+        "To show that finger joints are installed by hand",
+        "To explain why finger joints are used only on short bridges",
+        "To argue that finger joints are weaker than modular joints",
+        "To help the reader picture how the interlocking steel teeth fit together and slide"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 3 uses the comparison to describe plates with interlocking teeth that slide past one another. The passage says finger joints are used on longer bridges, not short ones.",
+      "evidence": "two steel plates with interlocking teeth slide past one another like the fingers of folded hands"
+    },
+    {
+      "id": "p10-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 4, the word \"accommodates\" most nearly means",
+      "choices": [
+        "provides housing for",
+        "allows for",
+        "agrees with",
+        "speeds up"
+      ],
+      "answer": 1,
+      "explanation": "The joint \"accommodates all of these changes,\" meaning it allows for shrinking, sagging, and shifting. \"Provides housing for\" is a common meaning of the word that does not fit here.",
+      "evidence": "A well-designed joint accommodates all of these changes at once."
+    },
+    {
+      "id": "p10-q5",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what can happen when an expansion joint's seals wear out?",
+      "choices": [
+        "The deck stops expanding in hot weather.",
+        "Water and road salt can drip onto steel parts below and cause rust.",
+        "Dirt and stones are pushed out of the gap.",
+        "The bridge sags under its own weight."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 5 states that worn seals \"can let water and road salt drip onto the steel bearings and beams below, where it causes rust.\" Sagging under its own weight is a slow change in concrete described in paragraph 4, not a result of worn seals.",
+      "evidence": "Worn seals can let water and road salt drip onto the steel bearings and beams below, where it causes rust."
+    },
+    {
+      "id": "p10-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which title best fits the passage?",
+      "choices": [
+        "How Concrete Shrinks as It Cures",
+        "The History of the World's Longest Bridges",
+        "Expansion Joints: Letting Bridges Move Safely",
+        "Why Drivers Should Slow Down on Bridges"
+      ],
+      "answer": 2,
+      "explanation": "The whole passage explains why bridges move, how expansion joints allow that movement, and how the joints are maintained. Concrete shrinkage is only one detail in paragraph 4.",
+      "evidence": "That strip is an expansion joint, and without it many bridges would damage themselves within a few years."
+    }
+  ]
+}

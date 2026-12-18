@@ -1,0 +1,98 @@
+{
+  "id": "p03",
+  "title": "Wiring a Continent: The Transcontinental Telegraph",
+  "text": "In 1860, a message sent from the eastern United States to California could take weeks to arrive. Even the famous Pony Express, with riders changing horses at stations across the West, needed about ten days to carry mail from Missouri to Sacramento. For a growing nation with a distant western coast, this delay was a serious problem for business, government, and families alike.\n\nThe solution was the electric telegraph, which sent coded pulses along a wire almost instantly. By the late 1850s, telegraph lines already linked many eastern cities, and California had its own local network. The gap lay between them: a stretch of plains, deserts, and mountains more than a thousand miles wide. In 1860 Congress passed a law offering a yearly payment to a company that would close that gap, and Western Union organized the effort the following year.\n\nTwo crews began work in the summer of 1861. One built westward from Omaha, Nebraska, while the other built eastward from Carson City, Nevada, with both aiming for Salt Lake City. The work was punishing. In many treeless areas, poles had to be hauled long distances by wagon. Crews strung wire across rivers and over rough terrain, and they depended on supply trains for food, wire, and glass insulators.\n\nDespite these obstacles, the project moved far faster than planners had expected. The two lines met in Salt Lake City in October 1861, only about four months after construction began. Soon afterward, a message traveled from California to Washington, D.C., in a matter of hours rather than weeks.\n\nThe effects were immediate. The Pony Express, which had operated for only about eighteen months, shut down two days after the line was completed. Newspapers could print news from the other coast the same day it happened, and merchants could check prices and place orders far more quickly. Government officials in Washington could also stay in close contact with western states during a period of national crisis.\n\nThe transcontinental telegraph did not last forever in its original form; lines were rebuilt and later joined by telephone networks. Still, it marked the first time the two coasts were linked by near-instant communication.",
+  "wordCount": 359,
+  "questions": [
+    {
+      "id": "p03-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, about how long did the Pony Express take to carry mail from Missouri to Sacramento?",
+      "choices": [
+        "A few hours",
+        "About four months",
+        "About ten days",
+        "About eighteen months"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 1 states that the Pony Express \"needed about ten days to carry mail from Missouri to Sacramento.\" Four months was the construction time, and eighteen months was how long the Pony Express operated.",
+      "evidence": "needed about ten days to carry mail from Missouri to Sacramento"
+    },
+    {
+      "id": "p03-q2",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 2, the word \"gap\" most nearly means",
+      "choices": [
+        "an unconnected stretch",
+        "a narrow mountain pass",
+        "a difference in opinion",
+        "a break in time"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 2 explains that eastern and California lines existed but were not joined; \"the gap\" is the unconnected stretch of land between them. A mountain pass is a physical meaning that does not fit the whole thousand-mile region.",
+      "evidence": "The gap lay between them: a stretch of plains, deserts, and mountains more than a thousand miles wide."
+    },
+    {
+      "id": "p03-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "Where did the two construction crews plan to meet?",
+      "choices": [
+        "Omaha, Nebraska",
+        "Carson City, Nevada",
+        "Sacramento, California",
+        "Salt Lake City"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 3 states that the crews started from Omaha and Carson City \"with both aiming for Salt Lake City.\" Omaha and Carson City were starting points, not the meeting place.",
+      "evidence": "with both aiming for Salt Lake City"
+    },
+    {
+      "id": "p03-q4",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "What can most reasonably be inferred about the Pony Express from the passage?",
+      "choices": [
+        "It helped build the telegraph line across the plains.",
+        "It lost its main purpose once messages could travel by telegraph.",
+        "It was faster than the telegraph over short distances.",
+        "It continued carrying mail for many years after 1861."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 5 says the Pony Express shut down two days after the line was completed, suggesting the telegraph made it unnecessary. The passage never says it helped build the line, and it did not continue for years.",
+      "evidence": "The Pony Express, which had operated for only about eighteen months, shut down two days after the line was completed."
+    },
+    {
+      "id": "p03-q5",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "What is the main purpose of paragraph 5?",
+      "choices": [
+        "To explain how crews hauled poles across treeless land",
+        "To describe how Congress paid for the project",
+        "To argue that newspapers were more important than merchants",
+        "To describe the results of completing the telegraph line"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 5 begins \"The effects were immediate\" and lists changes for the Pony Express, newspapers, merchants, and government. Hauling poles is from paragraph 3 and funding from paragraph 2.",
+      "evidence": "The effects were immediate."
+    },
+    {
+      "id": "p03-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which title best fits the passage?",
+      "choices": [
+        "The Riders of the Pony Express",
+        "Closing the Gap: How the Telegraph First Linked the Two Coasts",
+        "How Telegraph Codes Are Written",
+        "The Founding of Salt Lake City"
+      ],
+      "answer": 1,
+      "explanation": "The passage describes the problem of slow communication, the building of the line, and its effects, ending with the point that it first linked the two coasts. The other titles focus on a single detail or a topic not discussed.",
+      "evidence": "it marked the first time the two coasts were linked by near-instant communication"
+    }
+  ]
+}

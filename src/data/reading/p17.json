@@ -1,0 +1,98 @@
+{
+  "id": "p17",
+  "title": "Copper Mining in the American West",
+  "text": "In the second half of the 1800s, the American West drew prospectors searching for gold and silver. Many of the mines they opened, however, became famous for a less glamorous metal: copper. As cities installed telegraph lines, telephone networks, and later electric power systems, demand for copper wire rose sharply, and the mountains of Montana, Arizona, and Utah held some of the richest deposits in the world.\n\nButte, Montana, offers a clear example. The town began as a gold and silver camp, but by the 1880s miners had discovered thick veins of copper beneath it. Underground shafts eventually reached thousands of feet below the surface, and for a time Butte produced a large share of the nation's copper. The town grew quickly, attracting workers from Ireland, Cornwall, Italy, and many other places.\n\nEarly mines followed rich veins, but much of the West's copper was spread thinly through enormous bodies of rock. Around 1900, engineers began to treat this low-grade ore differently. At Bingham Canyon in Utah, operators started removing rock in huge open pits instead of tunneling. Steam shovels and railroads moved the ore to mills, where it was crushed and the copper separated. Although each ton of rock held only a small amount of metal, the sheer volume made the work profitable.\n\nThe open-pit method spread across the region and remains common today. Bingham Canyon is now one of the largest human-made excavations on Earth, more than half a mile deep. Its success showed that a deposit once considered worthless could be valuable if it was mined on a large enough scale.\n\nCopper mining also left lasting costs. Smelters released smoke that damaged crops and forests, and water flowing through old workings often became acidic and carried metals into streams. In recent decades, mining companies and government agencies have spent large sums treating this water and restoring damaged land. The story of western copper is therefore one of both industrial achievement and environmental challenge.",
+  "wordCount": 325,
+  "questions": [
+    {
+      "id": "p17-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what caused demand for copper wire to rise sharply?",
+      "choices": [
+        "The search for gold and silver in the West",
+        "The growth of railroads to carry ore",
+        "The spread of telegraph, telephone, and electric power systems",
+        "The arrival of immigrant workers in Butte"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 1 links rising demand to telegraph lines, telephone networks, and electric power systems. Gold and silver drew prospectors, but they did not create demand for wire.",
+      "evidence": "As cities installed telegraph lines, telephone networks, and later electric power systems, demand for copper wire rose sharply"
+    },
+    {
+      "id": "p17-q2",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author include the example of Butte, Montana?",
+      "choices": [
+        "To argue that underground mining is safer than open-pit mining",
+        "To explain how copper is separated from crushed rock",
+        "To show that gold was more valuable than copper",
+        "To illustrate how a western mining camp became a major copper producer"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 opens by calling Butte \"a clear example\" and traces it from a gold and silver camp to a large copper producer. The passage never compares the safety of mining methods.",
+      "evidence": "Butte, Montana, offers a clear example."
+    },
+    {
+      "id": "p17-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, how was ore removed at Bingham Canyon?",
+      "choices": [
+        "By digging huge open pits instead of tunneling",
+        "By following thick veins through underground shafts",
+        "By washing it out of streams with water",
+        "By blasting tunnels thousands of feet deep"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 says operators at Bingham Canyon removed rock in huge open pits instead of tunneling. Deep shafts describe Butte, not Bingham Canyon.",
+      "evidence": "operators started removing rock in huge open pits instead of tunneling"
+    },
+    {
+      "id": "p17-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 3, the word \"volume\" most nearly means",
+      "choices": [
+        "loudness",
+        "quantity",
+        "book",
+        "speed"
+      ],
+      "answer": 1,
+      "explanation": "The sentence contrasts the small amount of metal per ton with the huge amount of rock mined, so \"volume\" means quantity. \"Loudness\" is a common meaning that does not fit.",
+      "evidence": "the sheer volume made the work profitable"
+    },
+    {
+      "id": "p17-q5",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Which conclusion is best supported by paragraphs 3 and 4?",
+      "choices": [
+        "Open-pit mining produces purer copper than underground mining.",
+        "Bingham Canyon contained the richest copper veins in the West.",
+        "Low-grade copper deposits became worth mining because of large-scale methods.",
+        "Open-pit mining was abandoned soon after 1900."
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 4 says a deposit once considered worthless could be valuable if mined on a large enough scale. Bingham Canyon's copper was low-grade, not rich veins, and the method \"remains common today.\"",
+      "evidence": "a deposit once considered worthless could be valuable if it was mined on a large enough scale"
+    },
+    {
+      "id": "p17-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which title best fits the passage?",
+      "choices": [
+        "The Life of an Irish Miner in Butte",
+        "How Telephone Networks Were Built",
+        "Gold Rush Towns of the 1800s",
+        "Western Copper: Growth, New Methods, and Lasting Costs"
+      ],
+      "answer": 3,
+      "explanation": "The passage covers the rise of copper mining, the open-pit method, and environmental costs, as summed up in the last sentence. The other titles cover only a minor detail.",
+      "evidence": "The story of western copper is therefore one of both industrial achievement and environmental challenge."
+    }
+  ]
+}

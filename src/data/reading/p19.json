@@ -1,0 +1,98 @@
+{
+  "id": "p19",
+  "title": "How the Eye Adjusts to Darkness",
+  "text": "Anyone who has walked from a sunny street into a dark movie theater knows the feeling of being nearly blind for a few moments. Gradually, seats and faces appear out of the gloom. This process, called dark adaptation, involves several changes in the eye that happen at very different speeds.\n\nThe fastest change takes place in the pupil, the opening at the center of the colored iris. In bright light, small muscles in the iris shrink the pupil to limit how much light enters. In darkness, the pupil widens within a few seconds. However, this change alone can increase the light reaching the back of the eye only by a limited amount, which is not nearly enough to explain how well people eventually see at night.\n\nThe larger change happens in the retina, the thin layer of light-sensitive cells lining the back of the eye. The retina contains two main types of cells. Cones work in bright light and allow us to see color and fine detail. Rods are far more sensitive and handle vision in dim light, but they do not detect color. Rods depend on a pigment called rhodopsin. Bright light breaks this pigment down, and in darkness the body slowly rebuilds it.\n\nBecause rebuilding rhodopsin takes time, full dark adaptation is slow. The cones adjust first and reach their best sensitivity in about ten minutes. The rods continue improving for twenty to thirty minutes or longer. By the end of this period, the eye may be many thousands of times more sensitive than it was in daylight.\n\nThis knowledge has practical uses. Pilots flying at night and astronomers using telescopes often avoid bright white light, and some use dim red lights to read instruments. Rods are relatively insensitive to deep red light, so a red lamp lets a person see nearby objects without undoing much of the adaptation. Even a brief flash of bright light, by contrast, can force the eyes to start much of the process over again.",
+  "wordCount": 332,
+  "questions": [
+    {
+      "id": "p19-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what is the fastest change during dark adaptation?",
+      "choices": [
+        "The rebuilding of rhodopsin",
+        "The adjustment of the cones",
+        "The improvement of the rods",
+        "The widening of the pupil"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 says the fastest change takes place in the pupil, which widens within a few seconds. Rhodopsin rebuilding is described as slow.",
+      "evidence": "The fastest change takes place in the pupil"
+    },
+    {
+      "id": "p19-q2",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author state that the pupil's change \"is not nearly enough to explain how well people eventually see at night\"?",
+      "choices": [
+        "To show that the iris muscles are weak",
+        "To argue that people cannot truly see in the dark",
+        "To introduce the larger changes that take place in the retina",
+        "To explain why movie theaters are kept dark"
+      ],
+      "answer": 2,
+      "explanation": "The statement ends paragraph 2, and paragraph 3 opens with \"The larger change happens in the retina,\" so the sentence sets up that discussion. The passage never calls the iris muscles weak.",
+      "evidence": "which is not nearly enough to explain how well people eventually see at night"
+    },
+    {
+      "id": "p19-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "Which statement about rods is supported by the passage?",
+      "choices": [
+        "They allow us to see fine detail in bright light.",
+        "They are very sensitive but do not detect color.",
+        "They reach full sensitivity within a few seconds.",
+        "They are most sensitive to deep red light."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 3 says rods are far more sensitive and handle dim light but do not detect color. Fine detail in bright light describes cones, and paragraph 5 says rods are relatively insensitive to red.",
+      "evidence": "Rods are far more sensitive and handle vision in dim light, but they do not detect color."
+    },
+    {
+      "id": "p19-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 4, the word \"full\" most nearly means",
+      "choices": [
+        "complete",
+        "crowded",
+        "satisfied after eating",
+        "wide"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 4 contrasts the early cone adjustment with the longer rod process, so \"full\" adaptation means complete adaptation. \"Satisfied after eating\" is a common meaning that does not fit.",
+      "evidence": "full dark adaptation is slow"
+    },
+    {
+      "id": "p19-q5",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the passage, why might an astronomer use a red light instead of a white flashlight at night?",
+      "choices": [
+        "Red light makes the stars appear brighter in color.",
+        "Red light helps the pupils shrink more quickly.",
+        "Red light speeds up the rebuilding of rhodopsin.",
+        "A red light keeps most of the eyes' adaptation to darkness."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 5 says rods are relatively insensitive to deep red light, so a red lamp does not undo much of the adaptation, while bright light can force the process to start over. Nothing says red light speeds rebuilding.",
+      "evidence": "a red lamp lets a person see nearby objects without undoing much of the adaptation"
+    },
+    {
+      "id": "p19-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which title best fits the passage?",
+      "choices": [
+        "Why Movie Theaters Are Kept Dark",
+        "The Difference Between Color and Black-and-White Vision",
+        "Dark Adaptation: How and Why the Eye Adjusts to Low Light",
+        "Safety Rules for Night Pilots"
+      ],
+      "answer": 2,
+      "explanation": "The passage explains dark adaptation from the pupil to the retina and its practical uses. The movie theater and pilots are only examples.",
+      "evidence": "This process, called dark adaptation, involves several changes in the eye that happen at very different speeds."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "p05",
+  "title": "Protecting Hearing on a Noisy Job Site",
+  "text": "On a busy construction site, noise is so constant that many workers stop noticing it. Saws, jackhammers, generators, and heavy equipment can all produce sound levels high enough to damage the inner ear. Unlike a cut or a broken bone, this kind of injury is painless and gradual, so a worker may not realize it is happening until the damage is permanent.\n\nSound level is measured in decibels. The scale is not like an ordinary ruler: each increase of about ten decibels represents a sound roughly ten times as intense. A normal conversation is around 60 decibels, while a circular saw or jackhammer can exceed 100. Safety guidelines generally treat about 85 decibels, averaged over a work shift, as the point at which hearing protection becomes necessary. As the level rises, the safe exposure time drops quickly.\n\nLoud noise harms hearing by wearing out tiny hair cells inside the inner ear. These cells convert vibrations into signals the brain can understand. Once destroyed, they do not grow back. Early warning signs include ringing in the ears or muffled hearing after a shift. Over time, a worker may find it hard to follow conversations, especially in crowded or noisy places.\n\nThe most effective protection is to reduce noise at its source, for example by choosing quieter equipment or placing a generator farther from the work area. When noise cannot be controlled this way, workers rely on personal protection. Foam earplugs are inexpensive and effective, but only if they are rolled tightly and inserted deep enough to seal the ear canal. Earmuffs are easier to put on correctly and work well for short, repeated exposures. In very loud settings, some workers wear both together.\n\nA simple rule helps workers judge when protection is needed. If a person must raise their voice to be heard by someone an arm's length away, the noise is probably loud enough to cause harm. Many employers also measure noise levels with meters and offer regular hearing tests so that early losses can be caught.\n\nHearing protection works only when it is worn. Removing earplugs for even a short time in a very loud area can undo much of their benefit, because damage builds up with every unprotected minute.",
+  "wordCount": 371,
+  "questions": [
+    {
+      "id": "p05-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, why might a worker not notice hearing damage as it happens?",
+      "choices": [
+        "Hearing tests are only given once a year.",
+        "Earplugs make the damage hard to detect.",
+        "The damage affects only one ear at a time.",
+        "The injury is painless and develops gradually."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 1 states that this injury \"is painless and gradual,\" so workers may not realize it is happening. The other choices are never stated in the passage.",
+      "evidence": "this kind of injury is painless and gradual"
+    },
+    {
+      "id": "p05-q2",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the passage, a sound measured at 80 decibels is",
+      "choices": [
+        "twice as intense as a normal conversation",
+        "about ten times as intense as a sound at 70 decibels",
+        "too quiet to have any effect on hearing",
+        "exactly as loud as a jackhammer"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 says each increase of about ten decibels is roughly ten times as intense, so 80 is about ten times 70. The passage does not say 80 decibels is harmless, and a jackhammer can exceed 100.",
+      "evidence": "each increase of about ten decibels represents a sound roughly ten times as intense"
+    },
+    {
+      "id": "p05-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what happens to the hair cells in the inner ear once they are destroyed?",
+      "choices": [
+        "They heal within a few weeks.",
+        "They are replaced by new cells after rest.",
+        "They do not grow back.",
+        "They begin to produce a ringing sound permanently."
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 3 states directly: \"Once destroyed, they do not grow back.\" Ringing is described as an early warning sign, not as what the cells do.",
+      "evidence": "Once destroyed, they do not grow back."
+    },
+    {
+      "id": "p05-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 4, the word \"source\" most nearly means",
+      "choices": [
+        "the place where something comes from",
+        "a person who gives information",
+        "a written reference",
+        "a supply of money"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 4 means reducing noise where it is produced, such as at the equipment itself. The other choices are common meanings of \"source\" that do not fit noise control.",
+      "evidence": "The most effective protection is to reduce noise at its source"
+    },
+    {
+      "id": "p05-q5",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author include the \"arm's length\" rule in paragraph 5?",
+      "choices": [
+        "To explain how decibels are calculated",
+        "To show that conversations on job sites are not important",
+        "To give workers a quick way to judge noise without a meter",
+        "To argue that employers should stop measuring noise"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 5 introduces it as \"a simple rule\" that helps workers judge when protection is needed. The paragraph actually says employers also use meters, so it does not argue against measuring.",
+      "evidence": "A simple rule helps workers judge when protection is needed."
+    },
+    {
+      "id": "p05-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which title best fits the passage?",
+      "choices": [
+        "The History of the Decibel Scale",
+        "Choosing Between Foam Earplugs and Earmuffs",
+        "Why Jackhammers Are the Loudest Tools",
+        "Noise on the Job: How Hearing Loss Happens and How to Prevent It"
+      ],
+      "answer": 3,
+      "explanation": "The passage explains how noise damages hearing and the steps that protect against it. The earplug and earmuff comparison covers only part of paragraph 4, and the passage gives no history of the decibel scale.",
+      "evidence": "Saws, jackhammers, generators, and heavy equipment can all produce sound levels high enough to damage the inner ear."
+    }
+  ]
+}

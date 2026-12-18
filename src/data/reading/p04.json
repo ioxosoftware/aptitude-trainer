@@ -1,0 +1,98 @@
+{
+  "id": "p04",
+  "title": "How a Heat Pump Moves Heat",
+  "text": "A furnace makes heat by burning fuel or by running current through a heating element. A heat pump works differently. Instead of creating heat, it moves heat that already exists from one place to another. This difference explains why heat pumps can deliver more heating energy than the electrical energy they consume.\n\nIt may seem strange that cold outdoor air contains any heat at all. However, air at freezing temperatures still holds a great deal of thermal energy compared with air at much lower temperatures. A heat pump collects some of this energy outdoors and releases it indoors, much as a refrigerator removes heat from food and releases it into the kitchen through coils on its back.\n\nThe key to the process is a fluid called a refrigerant, which circulates through a closed loop of tubing. Outdoors, the refrigerant passes through a coil at a very low temperature and pressure. Because it is colder than the outside air, it absorbs heat and turns from a liquid into a gas. A compressor then squeezes the gas, which raises its temperature sharply. The hot gas flows to an indoor coil, where a fan blows room air across it. The refrigerant gives up its heat to the room, cools, and condenses back into a liquid. Finally, it passes through an expansion valve that lowers its pressure, and the cycle begins again.\n\nIn summer, a valve reverses the direction of flow. The indoor coil now absorbs heat from the house, and the outdoor coil releases it. The same machine therefore serves as both a heater and an air conditioner.\n\nHeat pumps do have limits. As outdoor temperatures fall, there is less heat to collect, and the system must work harder. Older models often needed backup electric heaters on the coldest days. Newer designs use improved compressors and refrigerants that allow them to operate efficiently in much colder climates than before.\n\nBecause a heat pump moves heat rather than producing it, the amount of energy it delivers is often two to four times the electricity it uses. This efficiency is a major reason the technology has become more common in homes and businesses.",
+  "wordCount": 358,
+  "questions": [
+    {
+      "id": "p04-q1",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "A heat pump heats and cools efficiently by moving existing heat rather than creating it.",
+        "Heat pumps need backup heaters on the coldest days.",
+        "Furnaces are less reliable than heat pumps in all climates.",
+        "Refrigerators and heat pumps use the same kind of fan."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 1 states that a heat pump moves heat instead of creating it, and the passage explains how that process works and why it is efficient. Backup heaters are a single detail, and the passage never calls furnaces unreliable.",
+      "evidence": "Instead of creating heat, it moves heat that already exists from one place to another."
+    },
+    {
+      "id": "p04-q2",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "Why does the author mention a refrigerator in paragraph 2?",
+      "choices": [
+        "To explain why refrigerators use more energy than furnaces",
+        "To warn readers not to place a heat pump in the kitchen",
+        "To compare the heat pump to a familiar machine that moves heat",
+        "To show that refrigerators were invented before heat pumps"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 2 says a heat pump works \"much as a refrigerator removes heat from food,\" using a familiar appliance to help readers understand the idea. The passage makes no claims about energy use, placement, or invention dates.",
+      "evidence": "much as a refrigerator removes heat from food and releases it into the kitchen"
+    },
+    {
+      "id": "p04-q3",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what happens to the refrigerant when the compressor squeezes it?",
+      "choices": [
+        "It turns from a gas into a liquid.",
+        "Its temperature rises sharply.",
+        "Its pressure is lowered.",
+        "It absorbs heat from the outside air."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 3 states that a compressor squeezes the gas, \"which raises its temperature sharply.\" Lowering pressure is the job of the expansion valve, and condensing happens at the indoor coil.",
+      "evidence": "A compressor then squeezes the gas, which raises its temperature sharply."
+    },
+    {
+      "id": "p04-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 3, the word \"gives up\" most nearly means",
+      "choices": [
+        "quits",
+        "surrenders in defeat",
+        "loses interest in",
+        "transfers"
+      ],
+      "answer": 3,
+      "explanation": "In paragraph 3, the refrigerant \"gives up its heat to the room,\" meaning it passes or transfers that heat. \"Quits\" and \"surrenders\" are common meanings of the phrase that do not fit here.",
+      "evidence": "The refrigerant gives up its heat to the room, cools, and condenses back into a liquid."
+    },
+    {
+      "id": "p04-q5",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, how does a heat pump cool a house in summer?",
+      "choices": [
+        "A separate air conditioner turns on beside it.",
+        "A valve reverses the flow so the indoor coil absorbs heat.",
+        "The compressor shuts off and only the fan runs.",
+        "Cold refrigerant is added to the system each spring."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 4 states that \"a valve reverses the direction of flow\" so the indoor coil absorbs heat. The point of the paragraph is that the same machine does both jobs, not that a separate unit is needed.",
+      "evidence": "In summer, a valve reverses the direction of flow. The indoor coil now absorbs heat from the house"
+    },
+    {
+      "id": "p04-q6",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the passage, why did older heat pumps need backup heaters on the coldest days?",
+      "choices": [
+        "There was less outdoor heat to collect, and they could not keep up.",
+        "Their refrigerant leaked out whenever it froze.",
+        "Their fans could not run in cold weather.",
+        "They could only be used as air conditioners in winter."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 5 explains that as temperatures fall there is less heat to collect and the system must work harder, which implies older units could not supply enough heat alone. Leaks and fan failures are never mentioned.",
+      "evidence": "As outdoor temperatures fall, there is less heat to collect, and the system must work harder."
+    }
+  ]
+}

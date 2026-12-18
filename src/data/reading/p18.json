@@ -1,0 +1,98 @@
+{
+  "id": "p18",
+  "title": "How Wind Turbines Face the Wind",
+  "text": "A large wind turbine works best when its blades point directly into the wind. If the wind strikes the rotor at an angle, the blades capture less energy, and uneven forces can strain the machine. Because the wind rarely blows from the same direction for long, a modern turbine must be able to turn its entire top section to follow it. This turning motion is called yaw.\n\nThe top section of a turbine, known as the nacelle, sits on a large ring-shaped bearing at the top of the tower. The nacelle holds the gearbox, the generator, and the controls, and the rotor with its blades is attached to the front. Around the bearing is a ring of gear teeth. Several electric motors mounted in the nacelle drive small gears that mesh with this ring, slowly rotating the nacelle and rotor together.\n\nTo know which way to turn, the turbine relies on instruments mounted on the back of the nacelle. A wind vane measures direction, and an anemometer measures speed. A computer compares the wind direction with the direction the rotor is facing. When the difference stays large for a set period, often several seconds or more, the computer starts the yaw motors. It does not react to every brief gust, because constant small movements would wear out the gears and motors.\n\nYaw movements are slow. A large turbine may take a minute or more to turn half a circle. When the nacelle reaches the new position, brakes clamp onto the ring to hold it steady against the force of the wind.\n\nThe yaw system also has a protective role. In extremely high winds, a turbine stops its blades and may turn its rotor to a position that reduces the load on the structure. The controls also keep count of how many times the nacelle has turned in one direction, because the cables that run down the tower become twisted. After a certain number of turns, the turbine unwinds them by rotating back the other way. In this way, a feature designed mainly to gather more energy also helps the machine last longer.",
+  "wordCount": 352,
+  "questions": [
+    {
+      "id": "p18-q1",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "According to the passage, what is held inside the nacelle?",
+      "choices": [
+        "The ring-shaped bearing and the tower",
+        "The gearbox, the generator, and the controls",
+        "The cables that run down the tower",
+        "The blades and the wind vane"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 states that the nacelle holds the gearbox, the generator, and the controls. The bearing is at the top of the tower, and the blades are attached to the front.",
+      "evidence": "The nacelle holds the gearbox, the generator, and the controls"
+    },
+    {
+      "id": "p18-q2",
+      "section": "reading",
+      "skill": "detail",
+      "prompt": "What does the anemometer measure?",
+      "choices": [
+        "Wind speed",
+        "Wind direction",
+        "The angle of the blades",
+        "The number of turns the nacelle has made"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 says the anemometer measures speed. Direction is measured by the wind vane, a tempting choice from the same sentence.",
+      "evidence": "an anemometer measures speed"
+    },
+    {
+      "id": "p18-q3",
+      "section": "reading",
+      "skill": "inference",
+      "prompt": "Based on the passage, what would most likely happen if the yaw motors started for every brief gust?",
+      "choices": [
+        "The turbine would capture much more energy.",
+        "The brakes would no longer be needed.",
+        "The cables would never become twisted.",
+        "The gears and motors would wear out sooner."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 3 explains that the computer ignores brief gusts because constant small movements would wear out the gears and motors. Frequent turning would twist cables more, not less.",
+      "evidence": "constant small movements would wear out the gears and motors"
+    },
+    {
+      "id": "p18-q4",
+      "section": "reading",
+      "skill": "vocab",
+      "prompt": "As used in paragraph 2, the word \"mesh\" most nearly means",
+      "choices": [
+        "a net or screen",
+        "tangle",
+        "fit together",
+        "slide apart"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 2 describes small gears engaging the ring of gear teeth, so \"mesh\" means fit together. \"A net or screen\" is the common noun meaning, which does not fit a verb about gears.",
+      "evidence": "drive small gears that mesh with this ring"
+    },
+    {
+      "id": "p18-q5",
+      "section": "reading",
+      "skill": "purpose",
+      "prompt": "What is the main purpose of the last paragraph?",
+      "choices": [
+        "To explain how the wind vane measures direction",
+        "To describe how the yaw system also protects the turbine",
+        "To compare turbines with other energy sources",
+        "To describe how the nacelle is built"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 5 begins \"The yaw system also has a protective role\" and gives examples about high winds and twisted cables. Construction of the nacelle is covered in paragraph 2.",
+      "evidence": "The yaw system also has a protective role."
+    },
+    {
+      "id": "p18-q6",
+      "section": "reading",
+      "skill": "main-idea",
+      "prompt": "Which statement best expresses the main idea of the passage?",
+      "choices": [
+        "Wind turbines use a yaw system to turn their rotors to face the changing wind.",
+        "Wind turbines produce the most energy in extremely high winds.",
+        "The gearbox is the most important part of a wind turbine.",
+        "Wind turbines must be shut down whenever the wind changes direction."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 1 explains that a turbine must turn to follow the wind and names this yaw; the rest of the passage describes how yaw works. In high winds the blades are actually stopped.",
+      "evidence": "a modern turbine must be able to turn its entire top section to follow it"
+    }
+  ]
+}
