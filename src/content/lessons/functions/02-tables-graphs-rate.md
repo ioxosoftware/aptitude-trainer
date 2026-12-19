@@ -3,7 +3,7 @@ id: functions-2
 title: Tables, graphs, and rate of change
 unit: functions
 order: 2
-minutes: 14
+minutes: 21
 practice: functions
 ---
 A function does not have to be given as a formula. The test often shows it as a table of inputs and outputs, or describes its graph. This lesson shows how to read both and how to find the rule behind them.
@@ -69,6 +69,20 @@ verify: {"kind":"evaluate","expr":"(10-4)/(3-1)"}
 $\frac{10 - 4}{3 - 1} = \frac{6}{2} = 3$.
 :::
 
+The same division works for a function that is **not** a straight line. There it is called the **average rate of change** between two inputs: the slope of the straight line joining those two points of the graph. For a curve the answer depends on which two inputs you pick.
+
+:::example Find the average rate of change of $f(x) = x^2$ from $x = 1$ to $x = 3$
+Find both outputs:
+
+$$f(1) = 1, \quad f(3) = 9$$
+
+Change in output over change in input:
+
+$$\frac{9 - 1}{3 - 1} = \frac{8}{2} = 4$$
+
+On average, the output rises 4 for each 1-unit step between $x = 1$ and $x = 3$. (Between $x = 0$ and $x = 1$ it would be $\frac{1 - 0}{1 - 0} = 1$, a different answer, because a curve is not equally steep everywhere.)
+:::
+
 ## Finding a linear rule from a table
 A **linear** function has the form
 
@@ -97,16 +111,34 @@ So the rule is $y = 3x + 2$.
 Check another row: $3(5) + 2 = 17$. Correct.
 :::
 
+The harder case is a table with a negative slope whose inputs jump by more than 1.
+
+:::example Find the rule for this table
+$$\begin{array}{c|c} x & y \\ \hline -2 & 13 \\ 1 & 7 \\ 4 & 1 \end{array}$$
+
+The inputs go up by 3 each row, and the outputs go down by 6. Slope:
+
+$$m = \frac{7 - 13}{1 - (-2)} = \frac{-6}{3} = -2$$
+
+So each 1-unit step in $x$ lowers $y$ by 2. Step back from $x = 1$ to $x = 0$: going **down** 1 in $x$ means doing the opposite of the slope, so $y$ goes **up** 2.
+
+$$b = f(0) = 7 + 2 = 9$$
+
+The rule is $y = -2x + 9$.
+
+Check the other rows: $-2(-2) + 9 = 4 + 9 = 13$, and $-2(4) + 9 = -8 + 9 = 1$. Both correct.
+:::
+
 :::try Which equation fits every row of this table? $\begin{array}{c|c} x & y \\ \hline 0 & 7 \\ 1 & 11 \\ 2 & 15 \\ 3 & 19 \end{array}$
 answer: $y = 4x + 7$
 verify: {"kind":"equivalent","expr":"4x+7"}
 The output goes up by 4 each time $x$ goes up by 1, so $m = 4$. The $x = 0$ row gives $b = 7$.
 :::
 
-:::try A linear function has $f(1) = 7$ and $f(4) = -2$. What is $f(0)$?
-answer: $10$
-verify: {"kind":"evaluate","expr":"7+3"}
-Slope: $\frac{-2 - 7}{4 - 1} = \frac{-9}{3} = -3$. Going from $x = 1$ back to $x = 0$ is one step down, so the output goes the opposite way of the slope: $7 - (-3) = 10$.
+:::try A linear function has $f(2) = 9$ and $f(5) = 0$. What is $f(0)$?
+answer: $15$
+verify: {"kind":"evaluate","expr":"9-2*(-3)"}
+Slope: $\frac{0 - 9}{5 - 2} = \frac{-9}{3} = -3$. Going from $x = 2$ back to $x = 0$ is two steps down in $x$, so the output moves the opposite way of the slope twice: $9 - 2(-3) = 9 + 6 = 15$. Check: the rule is $f(x) = -3x + 15$, and $f(5) = -15 + 15 = 0$.
 :::
 
 Not every table is linear. If the outputs do not change by a constant amount, the rule is something else, such as $x^2 + c$.
@@ -154,9 +186,67 @@ verify: {"kind":"solveLinear","equation":"5x+10=0"}
 Set $5x + 10 = 0$. Subtract 10: $5x = -10$. Divide by 5: $x = -2$.
 :::
 
+## Common mistakes
+- **Dividing the wrong way.** Through $(1, 4)$ and $(3, 10)$: wrong: $\frac{3 - 1}{10 - 4} = \frac{1}{3}$. Right: change in $y$ goes on top, $\frac{10 - 4}{3 - 1} = 3$.
+- **Subtracting in different orders.** Through $(1, 2)$ and $(3, 8)$: wrong: $\frac{8 - 2}{1 - 3} = -3$. Right: $\frac{8 - 2}{3 - 1} = 3$.
+- **Stepping backward the wrong way.** Slope 3 and $f(1) = 5$: wrong: $f(0) = 5 + 3 = 8$. Right: going left one step undoes one rise, so $f(0) = 5 - 3 = 2$.
+- **Using the row-to-row change as the slope when $x$ jumps by more than 1.** In a table with $x = 0, 2, 4$ and $y = 1, 7, 13$, the outputs rise 6 per row, but each row is 2 steps of $x$. Wrong: slope 6. Right: slope $\frac{6}{2} = 3$.
+- **Accepting a rule after checking one row.** $y = 2x + 3$ and $y = x^2 + 3$ both give 3 at $x = 0$. Check at least two or three rows before choosing.
+
+## Test-level practice
+:::try The table shows values of a linear function $f$. What is $f(12)$? $\begin{array}{c|c} x & f(x) \\ \hline 1 & -1 \\ 4 & 8 \\ 7 & 17 \end{array}$
+- **A.** $26$
+- **B.** $32$
+- **C.** $35$
+- **D.** $62$
+answer: $32$
+verify: {"kind":"evaluate","expr":"3*12-4"}
+The outputs rise 9 while $x$ rises 3, so the slope is $\frac{9}{3} = 3$. From $x = 7$ to $x = 12$ is 5 more steps: $f(12) = 17 + 5 \cdot 3 = 32$. (The rule is $f(x) = 3x - 4$.)
+
+If you chose A, you added one more row's change (9) instead of going all the way to 12. If you chose C, you used $f(1) = -1$ as the starting value and wrote $3x - 1$, but the starting value is $f(0) = -4$. If you chose D, you used 9 per step instead of 9 per 3 steps.
+:::
+
+:::try Which rule fits every pair in the table? $\begin{array}{c|c} x & y \\ \hline 1 & 3 \\ 2 & 9 \\ 3 & 19 \\ 4 & 33 \end{array}$
+- **A.** $y = 6x - 3$
+- **B.** $y = 2x^2 + 1$
+- **C.** $y = 3^x$
+- **D.** $y = x^2 + 2x$
+answer: $y = 2x^2 + 1$
+verify: {"kind":"equivalent","expr":"2x^2+1"}
+Test B on every row: $2(1) + 1 = 3$, $2(4) + 1 = 9$, $2(9) + 1 = 19$, $2(16) + 1 = 33$. All four match.
+
+A fits the first two rows ($3$ and $9$) but gives $15$ at $x = 3$. C fits the first two rows but gives $27$ at $x = 3$. D gives $8$ at $x = 2$. This is why you check more than two rows.
+:::
+
+:::try A linear function has $f(-2) = 11$ and $f(3) = -4$. At what value of $x$ does its graph cross the $x$-axis?
+- **A.** $5$
+- **B.** $\frac{5}{3}$
+- **C.** $-\frac{5}{3}$
+- **D.** $3$
+answer: $\frac{5}{3}$
+verify: {"kind":"solveLinear","equation":"-3x+5=0"}
+Slope: $\frac{-4 - 11}{3 - (-2)} = \frac{-15}{5} = -3$. From $x = -2$ to $x = 0$ is 2 steps right, so the output drops $2 \cdot 3 = 6$: $f(0) = 11 - 6 = 5$. The rule is $f(x) = -3x + 5$.
+
+The graph crosses the $x$-axis where $f(x) = 0$: $-3x + 5 = 0$, so $3x = 5$ and $x = \frac{5}{3}$.
+
+If you chose A, you gave the $y$-intercept, not the $x$-intercept. If you chose C, you lost the sign when dividing by $-3$.
+:::
+
+:::try What is the average rate of change of $f(x) = x^2 - 2x$ from $x = 1$ to $x = 4$?
+- **A.** $3$
+- **B.** $\frac{7}{3}$
+- **C.** $9$
+- **D.** $2$
+answer: $3$
+verify: {"kind":"evaluate","expr":"((4^2-2*4)-(1^2-2*1))/(4-1)"}
+$f(4) = 16 - 8 = 8$ and $f(1) = 1 - 2 = -1$. Rate: $\frac{8 - (-1)}{4 - 1} = \frac{9}{3} = 3$.
+
+If you chose B, you subtracted $8 - 1$ instead of $8 - (-1)$. If you chose C, you forgot to divide by the change in $x$.
+:::
+
 ## Key takeaways
 - In a table, each row is one input and its output, and also one point $(x, f(x))$ on the graph.
-- Slope (rate of change) $= \frac{y_2 - y_1}{x_2 - x_1}$. Subtract in the same order on top and bottom.
+- Slope (rate of change) $= \frac{y_2 - y_1}{x_2 - x_1}$. Subtract in the same order on top and bottom. For a curve, the same division gives the average rate of change between two inputs.
 - A linear rule is $f(x) = mx + b$: $m$ is the slope, $b$ is the output at $x = 0$.
 - For "which rule fits", test the table rows in each choice.
 - $y$-intercept: plug in $x = 0$. $x$-intercept: solve $f(x) = 0$.

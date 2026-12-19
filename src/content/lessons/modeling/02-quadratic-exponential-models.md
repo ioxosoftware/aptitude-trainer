@@ -3,7 +3,7 @@ id: modeling-2
 title: Quadratic and exponential models
 unit: modeling
 order: 2
-minutes: 15
+minutes: 23
 practice: modeling
 ---
 Not everything grows in a straight line. Areas and thrown objects follow **quadratic** models (with a squared term), and things that double, halve or grow by a percent follow **exponential** models. This lesson covers the versions the test uses.
@@ -57,8 +57,8 @@ $$h(t) = -16t^2 + vt + s$$
 where $v$ is the starting upward speed and $s$ is the starting height. You never need to build this formula; the test gives it. You need three skills:
 
 1. **Height at a time**: plug in $t$.
-2. **When it hits the ground**: the height is 0, so solve $h(t) = 0$.
-3. **Maximum height**: the path is symmetric, so the top is reached halfway between the two times it is at ground level. Plug that time in.
+2. **When it hits the ground**: the height is 0, so solve $h(t) = 0$. Throw out a negative time.
+3. **Maximum height**: the path is symmetric, so the top is reached **halfway between any two times the object is at the same height**. If it starts on the ground, use the two times it is at height 0. If it starts at height $s$, use $t = 0$ and the other time it is back at height $s$. Plug the halfway time in. (This is the same as the vertex formula $t = -\frac{b}{2a}$ from the parabola lesson, which here works out to $t = \frac{v}{32}$.)
 
 :::example A ball is kicked from the ground with $h(t) = -16t^2 + 64t$. When does it land, and how high does it go?
 Lands when $h(t) = 0$:
@@ -76,6 +76,28 @@ The top is halfway between 0 and 4, at $t = 2$:
 $$h(2) = -16(4) + 64(2) = -64 + 128 = 64$$
 
 The maximum height is 64 feet.
+:::
+
+When the object starts **above** the ground, the times when $h = 0$ are often messy. Use the starting height instead: it is at height $s$ at $t = 0$, and once more on the way down.
+
+:::example A ball is thrown from a ledge with $h(t) = -16t^2 + 48t + 8$. What is its maximum height?
+At $t = 0$ the height is 8. Find the other time it is at 8 feet:
+
+$$-16t^2 + 48t + 8 = 8$$
+
+Subtract 8 from both sides:
+
+$$-16t^2 + 48t = 0$$
+
+Factor out $-16t$:
+
+$$-16t(t - 3) = 0, \text{ so } t = 0 \text{ or } t = 3$$
+
+The top is halfway between 0 and 3, at $t = 1.5$. Square first: $1.5^2 = 2.25$.
+
+$$h(1.5) = -16(2.25) + 48(1.5) + 8 = -36 + 72 + 8 = 44$$
+
+The maximum height is 44 feet. (Check with the formula: $t = \frac{v}{32} = \frac{48}{32} = 1.5$.)
 :::
 
 > **Trap:** In $-16t^2$, only $t$ is squared. At $t = 2$, square first to get 4, then multiply: $-16 \times 4 = -64$. Multiplying first and then squaring gives $(-32)^2 = 1024$, which is wrong.
@@ -149,6 +171,8 @@ Growth by a percent each period is also exponential. Adding 10% to an amount is 
 
 The percent is taken of the **new** amount each time, so the growth speeds up.
 
+As a formula, a starting amount $P$ that changes by $r\%$ per period is $P\left(1 + \frac{r}{100}\right)^t$ after $t$ periods for growth, or $P\left(1 - \frac{r}{100}\right)^t$ for decay. You can also read a formula backward. In $V = 8000(0.85)^t$, the base 0.85 is less than 1, so the value shrinks: it keeps 85% each period, which means it **loses 15%** each period. A base of 1.04 means it **grows 4%** each period.
+
 :::example \$1,000 earns 10% interest per year, added yearly. What is the balance after 2 years?
 Year 1: multiply by 1.1.
 
@@ -207,9 +231,73 @@ verify: {"kind":"equivalent","expr":"5*3^x"}
 Each output is 3 times the one before, and the start (at $x = 0$) is 5.
 :::
 
+## Common mistakes
+- **Multiplying by the total time instead of counting periods.** 30 bacteria doubling every 2 hours, after 6 hours: wrong: $30 \times 2^6 = 1920$ or $30 \times 2 \times 6 = 360$. Right: $6 \div 2 = 3$ doublings, $30 \times 2^3 = 240$.
+- **Treating compound growth as simple growth.** \$1,000 at 10% for 2 years: wrong: $1000 + 100 + 100 = 1200$. Right: $1000 \times 1.1 \times 1.1 = 1210$.
+- **Multiplying by the percent lost instead of the percent kept.** Losing 20% per year: wrong: multiply by 0.2. Right: multiply by $1 - 0.2 = 0.8$.
+- **Multiplying before squaring.** $h(t) = -16t^2 + 64t$ at $t = 3$: wrong: $(-16 \cdot 3)^2 = 2304$. Right: $-16(9) + 192 = 48$.
+- **Keeping a negative length or time.** $w(w + 2) = 48$ gives $w = 6$ or $w = -8$. Wrong: $-8$. Right: a width must be positive, so $w = 6$.
+
+## Test-level practice
+:::try A rectangular panel is 5 inches narrower than it is long, and its area is 84 square inches. What is its length in inches?
+- **A.** $7$
+- **B.** $12$
+- **C.** $17$
+- **D.** $-7$
+answer: $12$
+verify: {"kind":"evaluate","expr":"(5+sqrt(25+4*84))/2"}
+Let the length be $L$. The width is $L - 5$, so $L(L - 5) = 84$. Distribute and move 84 over: $L^2 - 5L - 84 = 0$.
+
+Factor: two numbers that multiply to $-84$ and add to $-5$ are $-12$ and $7$. So $(L - 12)(L + 7) = 0$, giving $L = 12$ or $L = -7$. A length must be positive, so $L = 12$. Check: $12 \times 7 = 84$.
+
+If you chose A, you gave the width, not the length. If you chose C, you added 5 to the length, but the length is already the longer side. If you chose D, you kept the negative solution.
+:::
+
+:::try A ball is thrown upward from a rooftop. Its height in feet after $t$ seconds is $h(t) = -16t^2 + 32t + 48$. After how many seconds does it hit the ground?
+- **A.** $1$
+- **B.** $2$
+- **C.** $3$
+- **D.** $-1$
+answer: $3$
+verify: {"kind":"evaluate","expr":"(2+sqrt(4+12))/2"}
+At the ground $h(t) = 0$: $-16t^2 + 32t + 48 = 0$. Divide every term by $-16$: $t^2 - 2t - 3 = 0$. Factor: $(t - 3)(t + 1) = 0$, so $t = 3$ or $t = -1$. Time cannot be negative, so $t = 3$.
+
+Check: $h(3) = -16(9) + 96 + 48 = -144 + 144 = 0$. Correct.
+
+If you chose A, you found the time of the **maximum** height (halfway between $-1$ and 3), not the landing time. If you chose B, you found when it is back at its starting height of 48 feet. If you chose D, you kept the negative root.
+:::
+
+:::try A machine bought for \$12,000 loses 25% of its value each year. What is it worth after 2 years?
+- **A.** \$6,000
+- **B.** \$6,750
+- **C.** \$750
+- **D.** \$9,000
+answer: \$6,750
+verify: {"kind":"evaluate","expr":"12000*0.75^2"}
+Losing 25% means keeping 75%, so multiply by 0.75 each year.
+
+Year 1: 25% of 12,000 is 3,000, leaving 9,000. Year 2: 25% of 9,000 is 2,250, leaving 6,750.
+
+If you chose A, you took 25% of the **original** price both years (simple, not compound). If you chose C, you multiplied by 0.25 (the part lost) instead of 0.75. If you chose D, you stopped after one year.
+:::
+
+:::try A culture of 250 cells doubles every 20 minutes. How many cells are there after 2 hours?
+- **A.** $1{,}000$
+- **B.** $3{,}000$
+- **C.** $8{,}000$
+- **D.** $16{,}000$
+answer: $16{,}000$
+verify: {"kind":"evaluate","expr":"250*2^6"}
+Put the times in the same unit first: 2 hours is 120 minutes. Number of doublings: $120 \div 20 = 6$.
+
+$250 \times 2^6 = 250 \times 64 = 16{,}000$. (Doubling step by step: 500, 1,000, 2,000, 4,000, 8,000, 16,000.)
+
+If you chose A, you used 2 doublings (one per hour). If you chose B, you multiplied $250 \times 2 \times 6$, which is linear thinking. If you chose C, you counted only 5 doublings.
+:::
+
 ## Key takeaways
 - Area models: write length and width in terms of one variable, multiply, set equal to the area, and factor. Discard negative lengths.
-- Projectiles: plug in for height, solve $h(t) = 0$ for landing, and find the top halfway between the zeros.
+- Projectiles: plug in for height, solve $h(t) = 0$ for landing, and find the top halfway between two times with the same height (or at $t = \frac{v}{32}$).
 - Doubling or halving: first count the periods (total time $\div$ period), then multiply or divide by 2 that many times.
 - Percent growth: multiply by $1 + \frac{r}{100}$ each period. Percent loss: multiply by $1 - \frac{r}{100}$.
 - Table test: same amount added means linear. Same number multiplied means exponential.

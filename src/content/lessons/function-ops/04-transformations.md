@@ -3,7 +3,7 @@ id: function-ops-4
 title: Transformations
 unit: function-ops
 order: 4
-minutes: 13
+minutes: 20
 practice: function-ops
 ---
 A **transformation** moves or reshapes a graph: slides it up, down, left or right, stretches it, or flips it over. Each move matches a small change to the formula, and the test asks you to match the two.
@@ -51,6 +51,22 @@ The lowest point moves from $(0, 0)$ to $(3, -2)$.
 :::
 
 > **Trap:** $(x + 3)^2$ moves the graph **left**, not right. A plus sign inside the parentheses means left. This is the most-missed transformation fact.
+
+A sideways shift replaces **every** $x$ in the rule, not just the one in a square. With a line, that means distributing.
+
+:::example The graph of $f(x) = 2x + 1$ is shifted 3 units right. What is the new equation?
+"Right 3" means replace $x$ with $(x - 3)$:
+
+$$y = 2(x - 3) + 1$$
+
+Distribute the 2 to both terms inside:
+
+$$y = 2x - 6 + 1 = 2x - 5$$
+
+Check with a point. The old line passes through $(0, 1)$. Moved right 3, that point becomes $(3, 1)$. The new rule gives $2(3) - 5 = 1$. Correct.
+
+Notice $2x - 5$ is also the old line moved **down** 6. For a straight line, a sideways shift and an up-or-down shift can give the same new line, so trust the algebra, not a picture.
+:::
 
 :::try The graph of $y = x^2$ is shifted 4 units left and 1 unit up. Which equation describes the new graph?
 answer: $y = (x + 4)^2 + 1$
@@ -111,10 +127,13 @@ $-(2x - 5) = -2x + 5$. Both signs flip.
 | $a \cdot f(x)$, $a$ more than 1 | stretches vertically by $a$ |
 | $a \cdot f(x)$, $a$ between 0 and 1 | shrinks vertically |
 | $-f(x)$ | flips across the $x$-axis |
+| $f(-x)$ | flips across the $y$-axis (left and right swap) |
 
 A simple memory rule: changes **outside** the function act on outputs (up, down, stretch, flip) and do what they look like. Changes **inside**, next to $x$, act on inputs (left, right) and do the opposite of what they look like.
 
-When several moves are combined, just build the formula piece by piece: the inside change goes on $x$, and the outside changes wrap around the result.
+Careful: $-f(x)$ and $f(-x)$ are different. For $f(x) = x + 3$: $-f(x) = -x - 3$ (every output changes sign), but $f(-x) = -x + 3$ (only the input changes sign).
+
+When several moves are combined, just build the formula piece by piece: the inside change goes on $x$, and the outside changes wrap around the result. Do the stretch or flip **before** the up-or-down shift: $-2f(x) + 3$ means flip and stretch first, then add 3. Adding 3 first and then flipping would give $-(2f(x) + 3)$, which ends up 3 units **down** instead.
 
 :::example If $f(x) = x^2$, describe and write $g(x) = -2f(x + 1) + 3$
 Read each piece:
@@ -132,13 +151,86 @@ Put $(x + 1)$ in place of $x$ in $x^2$:
 $$g(x) = -2(x + 1)^2 + 3$$
 :::
 
+This form tells you the turning point at a glance. In $y = a(x - h)^2 + k$, the parabola's **vertex** (its lowest or highest point) is $(h, k)$, because $x^2$ has its vertex at $(0, 0)$ and that point moves right $h$ and up $k$. If $a$ is positive the U opens up and the vertex is the lowest point; if $a$ is negative it opens down and the vertex is the highest point.
+
+:::example Find the vertex of $y = 2(x + 5)^2 - 4$
+Write the inside as $x - h$: $x + 5 = x - (-5)$, so $h = -5$. The number outside is $k = -4$.
+
+The vertex is $(-5, -4)$. Since $a = 2$ is positive, it is the lowest point.
+
+Check: at $x = -5$ the square is 0, so $y = 2(0) - 4 = -4$. Any other $x$ makes the square positive, so $y$ is larger.
+:::
+
 :::try If $f(x) = x^2$, which equation describes $g(x) = 3f(x - 2) - 1$?
 answer: $g(x) = 3(x - 2)^2 - 1$
 verify: {"kind":"equivalent","expr":"3(x-2)^2-1"}
 Replace $x$ in $x^2$ with $(x - 2)$, multiply by 3, then subtract 1. This graph is shifted right 2, stretched by 3 and moved down 1.
 :::
 
+## Common mistakes
+- **Shifting the wrong way.** "Right 2" for $y = x^2$: wrong: $y = (x + 2)^2$. Right: $y = (x - 2)^2$.
+- **Replacing only one $x$ in a sideways shift.** $f(x) = x^2 + 4x$ shifted right 1: wrong: $(x - 1)^2 + 4x$. Right: $(x - 1)^2 + 4(x - 1)$.
+- **Stretching only the first term.** $f(x) = x^2 - 3$ stretched by 2: wrong: $2x^2 - 3$. Right: $2(x^2 - 3) = 2x^2 - 6$.
+- **Flipping only the first sign.** $f(x) = x^2 - 5x + 2$ reflected across the $x$-axis: wrong: $-x^2 - 5x + 2$. Right: $-x^2 + 5x - 2$.
+- **Reading the vertex sign straight off.** $y = (x + 4)^2 - 1$: wrong: vertex $(4, -1)$. Right: $x + 4 = x - (-4)$, so the vertex is $(-4, -1)$.
+
+## Test-level practice
+:::try The graph of $y = x^2$ is shifted 2 units left, then reflected across the $x$-axis, then shifted 5 units up. Which equation describes the result?
+- **A.** $y = -(x - 2)^2 + 5$
+- **B.** $y = -(x + 2)^2 + 5$
+- **C.** $y = -(x + 2)^2 - 5$
+- **D.** $y = (x + 2)^2 + 5$
+answer: $y = -(x + 2)^2 + 5$
+verify: {"kind":"equivalent","expr":"-(x+2)^2+5"}
+Left 2: $(x + 2)^2$. Reflect across the $x$-axis: $-(x + 2)^2$. Up 5: $-(x + 2)^2 + 5$. The vertex ends at $(-2, 5)$, the highest point.
+
+If you chose A, you shifted right instead of left. If you chose C, you added 5 before flipping, so the flip carried the 5 below the axis. If you chose D, you skipped the reflection.
+:::
+
+:::try The graph of $f(x) = x^2 - 3x$ is shifted 1 unit right. Which equation describes the new graph?
+- **A.** $y = x^2 - 5x + 4$
+- **B.** $y = x^2 - 3x - 1$
+- **C.** $y = x^2 - 5x + 1$
+- **D.** $y = x^2 - x - 2$
+answer: $y = x^2 - 5x + 4$
+verify: {"kind":"equivalent","expr":"(x-1)^2-3(x-1)"}
+Replace **every** $x$ with $(x - 1)$: $(x - 1)^2 - 3(x - 1)$.
+
+Expand: $(x - 1)^2 = x^2 - 2x + 1$, and $-3(x - 1) = -3x + 3$. Add: $x^2 - 5x + 4$.
+
+If you chose B, you moved the graph down 1 instead of right 1. If you chose C, you replaced only the $x$ inside the square and left $-3x$ alone. If you chose D, you shifted left: $(x + 1)^2 - 3(x + 1)$.
+:::
+
+:::try What is the highest point on the graph of $y = -3(x - 4)^2 - 7$?
+- **A.** $(-4, -7)$
+- **B.** $(4, -7)$
+- **C.** $(4, 7)$
+- **D.** $(-3, -7)$
+answer: $(4, -7)$
+verify: {"kind":"system","eqs":["x=4","y=-7"],"ask":"pair"}
+This is $a(x - h)^2 + k$ with $a = -3$, $h = 4$, $k = -7$. The vertex is $(h, k) = (4, -7)$. Since $a$ is negative the graph opens down, so the vertex is the highest point.
+
+Check: at $x = 4$, $y = -3(0) - 7 = -7$. Any other $x$ subtracts a positive amount, so $y$ is lower.
+
+If you chose A, you flipped the sign of $h$; $(x - 4)$ means right 4. If you chose C, you flipped the sign of $k$. If you chose D, you used $a$ in place of $h$.
+:::
+
+:::try If $f(x) = 2x - 1$, which expression equals $g(x) = -f(x + 3) + 4$?
+- **A.** $-2x - 1$
+- **B.** $-2x + 9$
+- **C.** $-2x + 11$
+- **D.** $2x + 9$
+answer: $-2x - 1$
+verify: {"kind":"equivalent","expr":"-(2(x+3)-1)+4"}
+Inside first: $f(x + 3) = 2(x + 3) - 1 = 2x + 5$.
+
+Flip every sign: $-(2x + 5) = -2x - 5$. Add 4: $-2x - 1$.
+
+If you chose B, you flipped only the first sign ($-2x + 5 + 4$). If you chose C, you used $f(x - 3)$, a shift the wrong way. If you chose D, you skipped the reflection.
+:::
+
 ## Key takeaways
 - Outside changes act on outputs: $+k$ up, $-k$ down, $a \cdot$ stretch, $-$ flip across the $x$-axis.
 - Inside changes act on inputs and go the opposite way: $x - h$ moves right, $x + h$ moves left.
 - A stretch or flip multiplies **every** term of $f(x)$. Use parentheses and distribute.
+- In $y = a(x - h)^2 + k$ the vertex is $(h, k)$: lowest point if $a > 0$, highest if $a < 0$.

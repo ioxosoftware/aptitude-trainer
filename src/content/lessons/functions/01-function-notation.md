@@ -3,7 +3,7 @@ id: functions-1
 title: Function notation and evaluating
 unit: functions
 order: 1
-minutes: 12
+minutes: 19
 practice: functions
 ---
 Many test questions start with "If $f(x) = \dots$". The notation looks fancy, but it is only a short way of saying "here is a rule, now use it."
@@ -89,6 +89,28 @@ $$= 4a + 7$$
 
 > **Trap:** Writing $4a + 2 - 1 = 4a + 1$ forgets to multiply the 2 by 4. The parentheses mean the **whole** input gets multiplied.
 
+When the rule has $x$ in more than one place, **every** $x$ gets the whole input. Squared inputs need the most care.
+
+:::example If $f(x) = x^2 - 3x$, find $f(a - 1)$
+Replace both $x$'s with $(a - 1)$:
+
+$$f(a - 1) = (a - 1)^2 - 3(a - 1)$$
+
+Square the first group. $(a - 1)^2$ means $(a - 1)(a - 1)$:
+
+$$(a - 1)^2 = a^2 - a - a + 1 = a^2 - 2a + 1$$
+
+Distribute the $-3$. Both signs inside change:
+
+$$-3(a - 1) = -3a + 3$$
+
+Put the pieces together and combine like terms:
+
+$$f(a - 1) = a^2 - 2a + 1 - 3a + 3 = a^2 - 5a + 4$$
+
+Check with a number. Let $a = 2$: then $a - 1 = 1$ and $f(1) = 1 - 3 = -2$. The answer gives $4 - 10 + 4 = -2$. They match.
+:::
+
 :::try If $f(x) = 2x + 5$, which expression equals $f(x - 3)$?
 answer: $2x - 1$
 verify: {"kind":"equivalent","expr":"2x-1"}
@@ -138,6 +160,68 @@ $$f(5) = 3(5) + 5 = 20$$
 answer: $k = 4$
 verify: {"kind":"solveLinear","equation":"3k-2=10","variable":"k"}
 The point says $f(k) = 10$, so $3k - 2 = 10$. Add 2: $3k = 12$. Divide by 3: $k = 4$.
+:::
+
+## Common mistakes
+- **Squaring a negative without parentheses.** For $f(x) = x^2$: wrong: $f(-3) = -3^2 = -9$. Right: $f(-3) = (-3)^2 = 9$.
+- **Not distributing over an expression input.** For $f(x) = 5x - 2$: wrong: $f(x + 1) = 5x + 1 - 2 = 5x - 1$. Right: $f(x + 1) = 5(x + 1) - 2 = 5x + 3$.
+- **Replacing only some of the $x$'s.** For $f(x) = x^2 + x$: wrong: $f(3) = 9 + x$. Right: $f(3) = 9 + 3 = 12$.
+- **Mixing up "$f(4)$" and "$f(x) = 4$".** For $f(x) = 2x + 6$: $f(4) = 14$ (plug in), but $f(x) = 4$ means $2x + 6 = 4$, so $x = -1$ (solve).
+- **Confusing $f(a) + 2$ with $f(a + 2)$.** For $f(x) = 3x$: $f(a) + 2 = 3a + 2$ (add after), but $f(a + 2) = 3a + 6$ (add before).
+
+## Test-level practice
+:::try If $f(x) = 2x^2 - 3x + 1$, what is $f(-2)$?
+- **A.** $-1$
+- **B.** $3$
+- **C.** $15$
+- **D.** $23$
+answer: $15$
+verify: {"kind":"evaluate","expr":"2x^2-3x+1","vars":{"x":-2}}
+$f(-2) = 2(-2)^2 - 3(-2) + 1$. Square first: $(-2)^2 = 4$, so the first term is $2 \cdot 4 = 8$. The middle term is $-3 \cdot (-2) = +6$. Total: $8 + 6 + 1 = 15$.
+
+If you chose A, you squared without parentheses ($-2^2 = -4$, giving $-8 + 6 + 1$). If you chose B, you treated $-3(-2)$ as $-6$. If you chose D, you squared the 2 as well: $(2x)^2$ is not $2x^2$.
+:::
+
+:::try For the function $f(x) = ax + 4$, $f(3) = 19$. What is $f(-2)$?
+- **A.** $-6$
+- **B.** $14$
+- **C.** $-14$
+- **D.** $6$
+answer: $-6$
+verify: {"kind":"evaluate","expr":"5*(-2)+4"}
+First find $a$: $3a + 4 = 19$, so $3a = 15$ and $a = 5$. Now $f(x) = 5x + 4$, and $f(-2) = 5(-2) + 4 = -10 + 4 = -6$.
+
+If you chose B, you lost the minus sign on the $-2$. If you chose C, you subtracted the 4 instead of adding it. If you chose D, you got $10 - 4$ by flipping both signs.
+:::
+
+:::try If $f(x) = 3x - 1$, for what value of $x$ is $f(x + 2) = 2f(x)$?
+- **A.** $1$
+- **B.** $2$
+- **C.** $\frac{7}{3}$
+- **D.** $3$
+answer: $\frac{7}{3}$
+verify: {"kind":"solveLinear","equation":"3(x+2)-1=2(3x-1)"}
+Left side: $f(x + 2) = 3(x + 2) - 1 = 3x + 6 - 1 = 3x + 5$.
+
+Right side: $2f(x)$ means 2 times the **whole** output: $2(3x - 1) = 6x - 2$.
+
+Solve $3x + 5 = 6x - 2$. Subtract $3x$: $5 = 3x - 2$. Add 2: $7 = 3x$. So $x = \frac{7}{3}$.
+
+If you chose A, you wrote $f(x + 2)$ as $3x + 2 - 1$ without distributing. If you chose B, you doubled only the $3x$ and wrote $2f(x) = 6x - 1$.
+:::
+
+:::try The graph of $f(x) = x^2 + bx$ passes through the point $(2, 10)$. What is $f(-1)$?
+- **A.** $-4$
+- **B.** $-2$
+- **C.** $-3$
+- **D.** $4$
+answer: $-2$
+verify: {"kind":"evaluate","expr":"(-1)^2+3*(-1)"}
+The point means $f(2) = 10$: $2^2 + 2b = 10$, so $4 + 2b = 10$, $2b = 6$ and $b = 3$.
+
+Now $f(x) = x^2 + 3x$, and $f(-1) = (-1)^2 + 3(-1) = 1 - 3 = -2$.
+
+If you chose A, you wrote $(-1)^2$ as $-1$. If you chose C, you used $2$ instead of $2^2 = 4$ when finding $b$ (so $b = 4$). If you chose D, you dropped the minus sign on $3(-1)$.
 :::
 
 ## Key takeaways

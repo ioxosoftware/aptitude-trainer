@@ -3,7 +3,7 @@ id: function-ops-2
 title: Composition
 unit: function-ops
 order: 2
-minutes: 12
+minutes: 19
 practice: function-ops
 ---
 **Composition** means feeding the output of one function straight into another. It shows up on the test as $f(g(x))$ and is one of the most common function questions.
@@ -48,6 +48,22 @@ $$f(3) = \frac{12}{3} = 4$$
 answer: $-3$
 verify: {"kind":"compose","f":"2x+1","g":"x-6","at":4,"order":"f(g(x))"}
 $g(4) = 4 - 6 = -2$. Then $f(-2) = 2(-2) + 1 = -3$.
+:::
+
+Some questions hide a missing number in one of the rules. Work inside out as usual, then use the given result to find the missing number.
+
+:::example Let $f(x) = x + k$ and $g(x) = 3x$. If $f(g(2)) = 10$, what is $g(f(2))$?
+Inside first: $g(2) = 3(2) = 6$.
+
+So $f(g(2)) = f(6) = 6 + k$. The question says this equals 10:
+
+$$6 + k = 10, \text{ so } k = 4$$
+
+Now $f(x) = x + 4$. For $g(f(2))$, the inside is $f$:
+
+$$f(2) = 2 + 4 = 6, \quad g(6) = 3(6) = 18$$
+
+So $g(f(2)) = 18$.
 :::
 
 A function can be composed with itself. $f(f(4))$ means apply $f$ to 4, then apply $f$ again to the result.
@@ -122,6 +138,72 @@ Replace $x$ in $x^2 + 1$ with $(2x)$: $(2x)^2 + 1 = 4x^2 + 1$. The 2 gets square
 :::
 
 > **Tip:** To check an expression answer fast, pick $x = 1$ and compose with numbers. Above: $g(1) = 2$, $f(2) = 5$. And $4(1)^2 + 1 = 5$. They match.
+
+## Common mistakes
+- **Doing the outside function first.** For $f(x) = x^2$ and $g(x) = x + 4$: wrong: $g(f(3)) = f(7) = 49$. Right: $f$ is next to the 3, so $f(3) = 9$ and $g(9) = 13$.
+- **Multiplying instead of composing.** For $f(x) = x + 2$ and $g(x) = 3x$: wrong: $f(g(1)) = f(1) \cdot g(1) = 3 \cdot 3 = 9$. Right: $g(1) = 3$, then $f(3) = 5$.
+- **Squaring only part of a group.** For $f(x) = x^2$ and $g(x) = x + 3$: wrong: $f(g(x)) = x^2 + 9$. Right: $(x + 3)^2 = x^2 + 6x + 9$.
+- **Replacing only the first $x$.** For $f(x) = x^2 + x$ and $g(x) = x - 1$: wrong: $f(g(x)) = (x - 1)^2 + x$. Right: $(x - 1)^2 + (x - 1) = x^2 - 2x + 1 + x - 1 = x^2 - x$.
+- **Dropping the parentheses on a negative middle value.** For $f(x) = x^2$ and $g(x) = x - 5$: $g(3) = -2$. Wrong: $f(-2) = -2^2 = -4$. Right: $(-2)^2 = 4$.
+
+## Test-level practice
+:::try If $f(x) = x^2 - 3x$ and $g(x) = 1 - 2x$, what is $f(g(2))$?
+- **A.** $0$
+- **B.** $5$
+- **C.** $18$
+- **D.** $-18$
+answer: $18$
+verify: {"kind":"compose","f":"x^2-3x","g":"1-2x","at":2,"order":"f(g(x))"}
+Inside first: $g(2) = 1 - 4 = -3$. Then $f(-3) = (-3)^2 - 3(-3) = 9 + 9 = 18$.
+
+If you chose A, you made a sign slip in $f(-3)$: either $(-3)^2$ as $-9$, or $-3(-3)$ as $-9$. If you chose B, you did the order backwards: $f(2) = -2$ and $g(-2) = 5$ is $g(f(2))$.
+:::
+
+:::try If $f(x) = 3x - 2$ and $g(x) = x^2 + 1$, which expression equals $g(f(x))$?
+- **A.** $3x^2 + 1$
+- **B.** $9x^2 + 5$
+- **C.** $9x^2 - 12x + 5$
+- **D.** $9x^2 - 6x + 5$
+answer: $9x^2 - 12x + 5$
+verify: {"kind":"equivalent","expr":"(3x-2)^2+1"}
+The outside is $g$, which squares its input and adds 1. Its input is $(3x - 2)$:
+
+$g(f(x)) = (3x - 2)^2 + 1$.
+
+$(3x - 2)(3x - 2) = 9x^2 - 6x - 6x + 4 = 9x^2 - 12x + 4$. Add 1: $9x^2 - 12x + 5$.
+
+If you chose A, you found $f(g(x)) = 3(x^2 + 1) - 2$, the other order. If you chose B, you squared each term and lost the middle term. If you chose D, you counted the middle term only once.
+:::
+
+:::try Let $f(x) = 2x + k$ and $g(x) = x^2 - 1$, where $k > 0$. If $g(f(1)) = 24$, what is $f(g(2))$?
+- **A.** $-1$
+- **B.** $9$
+- **C.** $11$
+- **D.** $48$
+answer: $9$
+verify: {"kind":"compose","f":"2x+3","g":"x^2-1","at":2,"order":"f(g(x))"}
+Find $k$ first. $f(1) = 2 + k$, so $g(f(1)) = (2 + k)^2 - 1 = 24$. Add 1: $(2 + k)^2 = 25$, so $2 + k = 5$ or $2 + k = -5$. Since $k > 0$, $k = 3$.
+
+Now $g(2) = 4 - 1 = 3$ and $f(3) = 2(3) + 3 = 9$.
+
+If you chose A, you used $k = -7$, which the question rules out. If you chose C, you forgot the $-1$ in $g$ and used $g(2) = 4$. If you chose D, you computed $g(f(2)) = g(7) = 48$, the other order.
+:::
+
+:::try If $f(x) = 3x + 1$, which function $g$ makes $f(g(x)) = 6x - 8$?
+- **A.** $g(x) = 6x - 9$
+- **B.** $g(x) = 2x - 3$
+- **C.** $g(x) = 2x - \frac{7}{3}$
+- **D.** $g(x) = 18x - 23$
+answer: $g(x) = 2x - 3$
+verify: {"kind":"equivalent","expr":"2x-3"}
+$f$ multiplies its input by 3 and adds 1, so $f(g(x)) = 3 \cdot g(x) + 1$. Set that equal to $6x - 8$:
+
+$3 \cdot g(x) + 1 = 6x - 8$. Subtract 1: $3 \cdot g(x) = 6x - 9$. Divide by 3: $g(x) = 2x - 3$.
+
+Check: $f(2x - 3) = 3(2x - 3) + 1 = 6x - 9 + 1 = 6x - 8$. Correct.
+
+If you chose A, you forgot to divide by 3. If you chose C, you added 1 instead of subtracting it. If you chose D, you computed $f(6x - 8)$ instead of solving for $g$.
+:::
 
 ## Key takeaways
 - $f(g(x))$ means: put $x$ into $g$, then put that result into $f$.

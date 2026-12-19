@@ -3,7 +3,7 @@ id: modeling-1
 title: Linear models
 unit: modeling
 order: 1
-minutes: 14
+minutes: 21
 practice: modeling
 ---
 A **model** is an equation that describes a real situation, like the cost of a job or the wire left on a spool. Linear models are the most common word problems on the test, and almost all of them follow one pattern.
@@ -97,6 +97,24 @@ verify: {"kind":"evaluate","expr":"(40-30)/0.05"}
 $30 + 0.05t \le 40$, so $0.05t \le 10$. Dividing by 0.05 is the same as multiplying by 20: $t \le 200$.
 :::
 
+When the division does not come out even, the wording decides which way to round. "At most" (a limit you cannot go over) means round **down**. "At least" (a goal you must reach) means round **up**.
+
+:::example A crew costs \$25 to call out plus \$7 per hour. (a) With at most \$100, what is the greatest number of whole hours? (b) How many whole hours must the crew work so the bill is at least \$100?
+Both parts start from the same equation:
+
+$$25 + 7h = 100$$
+
+Subtract 25:
+
+$$7h = 75$$
+
+Divide by 7: $75 \div 7 = 10$ with 5 left over, so $h = 10\frac{5}{7}$, between 10 and 11.
+
+(a) At most \$100: 11 hours would cost $25 + 77 = 102$, which is too much. 10 hours costs $25 + 70 = 95$. Round **down**: 10 hours.
+
+(b) At least \$100: 10 hours gives only \$95, which falls short. 11 hours gives \$102. Round **up**: 11 hours.
+:::
+
 **Building a model from two data points.** If you are told two totals, find the rate from them, just like a slope.
 
 :::example A taxi fare is a linear function of distance. A 2-mile ride costs \$11 and a 5-mile ride costs \$20. What does a 10-mile ride cost?
@@ -180,9 +198,75 @@ $40 + 3c = 8c$. Subtract $3c$: $40 = 5c$. Divide by 5: $c = 8$.
 
 > **Tip:** After comparing plans, the plan with the **lower rate** wins for large amounts, and the plan with the **lower fixed fee** wins for small amounts.
 
+## Common mistakes
+- **Swapping the rate and the fixed fee.** "\$50 trip fee plus \$40 per hour": wrong: $C = 40 + 50h$. Right: the per-hour number multiplies $h$, so $C = 50 + 40h$.
+- **Forgetting the fixed fee when working backward.** A \$290 bill with that model: wrong: $290 \div 40 = 7.25$ hours. Right: take off the fee first, $(290 - 50) \div 40 = 6$ hours.
+- **Rounding the wrong way.** With at most \$100 and $h = 10\frac{5}{7}$: wrong: 11 hours (over budget). Right: 10 hours.
+- **Using revenue as profit.** 100 chairs at \$20 with \$500 fixed and \$12 per chair: wrong: profit is \$2,000. Right: $2000 - (500 + 1200) = 300$.
+- **Mixing time units.** \$0.50 per minute for 2 hours: wrong: $0.50 \times 2 = 1$ dollar. Right: 2 hours is 120 minutes, so $0.50 \times 120 = 60$ dollars.
+
+## Test-level practice
+:::try A plumber charges a fixed fee plus an hourly rate. A 2-hour job costs \$170 and a 5-hour job costs \$335. What is the fixed fee?
+- **A.** \$55
+- **B.** \$60
+- **C.** \$85
+- **D.** \$115
+answer: \$60
+verify: {"kind":"evaluate","expr":"170-2*(335-170)/(5-2)"}
+Rate: 3 extra hours cost $335 - 170 = 165$ dollars more, so the rate is $165 \div 3 = 55$ dollars per hour.
+
+Fixed fee: the 2-hour job includes $2 \times 55 = 110$ of hourly charges, so the fee is $170 - 110 = 60$.
+
+Check: $60 + 55 \times 5 = 60 + 275 = 335$. Correct.
+
+If you chose A, you gave the hourly rate. If you chose C, you divided \$170 by 2 hours as if there were no fee. If you chose D, you took off only one hour's charge.
+:::
+
+:::try Company A rents a lift for \$120 plus \$15 per day. Company B charges \$45 plus \$30 per day. What is the fewest whole number of days for which Company A costs less?
+- **A.** $3$
+- **B.** $5$
+- **C.** $6$
+- **D.** $11$
+answer: $6$
+verify: {"kind":"evaluate","expr":"(120-45)/(30-15)+1"}
+Find where they cost the same: $120 + 15d = 45 + 30d$. Subtract $15d$: $120 = 45 + 15d$. Subtract 45: $75 = 15d$, so $d = 5$. At 5 days both cost \$195.
+
+Company A has the lower daily rate, so it wins for more days than that. At 6 days: A is $120 + 90 = 210$, B is $45 + 180 = 225$. A is cheaper. The answer is 6.
+
+If you chose B, you gave the day they cost the **same**, not the day A is cheaper. If you chose D, you added the fees ($165 \div 15 = 11$) instead of subtracting them.
+:::
+
+:::try A shop has weekly fixed costs of \$480. Each item costs \$9 to make and sells for \$21. How many items must it sell in a week to make a profit of at least \$300?
+- **A.** $25$
+- **B.** $38$
+- **C.** $40$
+- **D.** $65$
+answer: $65$
+verify: {"kind":"solveLinear","equation":"21n-(480+9n)=300","variable":"n"}
+Profit $=$ revenue $-$ cost $= 21n - (480 + 9n) = 12n - 480$. Each item adds \$12 of profit.
+
+Set it equal to the goal: $12n - 480 = 300$. Add 480: $12n = 780$. Divide by 12: $n = 65$. (It divides evenly, so no rounding is needed.)
+
+If you chose C, you found break-even ($480 \div 12 = 40$), where profit is 0, not \$300. If you chose A, you ignored the fixed costs ($300 \div 12 = 25$). If you chose B, you ignored the \$9 cost per item ($780 \div 21$, rounded up).
+:::
+
+:::try The water level in a tank, in inches, is $L = 96 - 1.5t$, where $t$ is the number of minutes after a drain opens. After how many minutes is the level 30 inches?
+- **A.** $20$
+- **B.** $44$
+- **C.** $64$
+- **D.** $99$
+answer: $44$
+verify: {"kind":"solveLinear","equation":"96-1.5t=30","variable":"t"}
+Set the model equal to 30: $96 - 1.5t = 30$. Subtract 96: $-1.5t = -66$. Divide by $-1.5$: $t = 44$. (Dividing by 1.5 is the same as multiplying by $\frac{2}{3}$: $66 \times \frac{2}{3} = 44$.)
+
+Check: $96 - 1.5 \times 44 = 96 - 66 = 30$. Correct.
+
+If you chose A, you divided 30 by 1.5 and ignored the starting level. If you chose C, you found when the tank is **empty** ($96 \div 1.5$). If you chose D, you multiplied 66 by 1.5 instead of dividing.
+:::
+
 ## Key takeaways
 - Most linear word problems are total $=$ fixed $+$ rate $\times$ units, which is $y = mx + b$.
 - The number times the variable is the rate (slope). The number alone is the starting or fixed amount.
-- Given a total, set the model equal to it and solve.
+- Given a total, set the model equal to it and solve. "At most" rounds down; "at least" rounds up.
 - Break-even: revenue $=$ cost. Profit $=$ revenue $-$ cost.
 - Two plans cost the same where their models are equal.

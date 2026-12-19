@@ -3,7 +3,7 @@ id: function-ops-1
 title: Adding, subtracting, and multiplying functions
 unit: function-ops
 order: 1
-minutes: 11
+minutes: 18
 practice: function-ops
 ---
 Two functions can be combined into a new one by adding, subtracting, multiplying or dividing their outputs. The notation is new, but the work is plain algebra you already know.
@@ -120,12 +120,94 @@ Add them and combine the middle terms:
 $$x^2 - 2x + 5x - 10 = x^2 + 3x - 10$$
 :::
 
-> **Tip:** Check any expression answer by plugging in a small number. With $x = 1$: $f(1) \cdot g(1) = 6 \cdot (-1) = -6$, and $1 + 3 - 10 = -6$. They match.
+> **Tip:** Check any expression answer by plugging in a small number. With $x = 1$: $f(1) \cdot g(1) = 6 \cdot (-1) = -6$, and $1 + 3 - 10 = -6$. They match. If two answer choices both match at $x = 1$, test $x = 2$ to break the tie.
+
+When one function has three terms, the idea is the same: each term of the first group multiplies **each** term of the second. Two terms times three terms gives six products before combining.
+
+:::example If $f(x) = 2x - 3$ and $g(x) = x^2 + x - 1$, find $(f \cdot g)(x)$
+Multiply $2x$ by each term of $g$:
+
+$$2x \cdot x^2 + 2x \cdot x + 2x \cdot (-1) = 2x^3 + 2x^2 - 2x$$
+
+Multiply $-3$ by each term of $g$. Keep the minus sign with the 3:
+
+$$(-3) \cdot x^2 + (-3) \cdot x + (-3)(-1) = -3x^2 - 3x + 3$$
+
+Add the two rows and combine like terms ($2x^2 - 3x^2 = -x^2$ and $-2x - 3x = -5x$):
+
+$$(f \cdot g)(x) = 2x^3 - x^2 - 5x + 3$$
+
+Check with $x = 1$: $f(1) \cdot g(1) = (-1)(1) = -1$, and $2 - 1 - 5 + 3 = -1$. They match.
+:::
 
 :::try If $f(x) = 2x$ and $g(x) = x - 4$, which expression equals $(f \cdot g)(x)$?
 answer: $2x^2 - 8x$
 verify: {"kind":"equivalent","expr":"2x(x-4)"}
 $2x(x - 4) = 2x \cdot x - 2x \cdot 4 = 2x^2 - 8x$.
+:::
+
+## Common mistakes
+- **Flipping only the first sign of $g$.** For $f(x) = x^2 + 3x - 2$ and $g(x) = x^2 - x + 4$: wrong: $(f - g)(x) = x^2 + 3x - 2 - x^2 - x + 4 = 2x + 2$. Right: $x^2 + 3x - 2 - x^2 + x - 4 = 4x - 6$.
+- **Treating $(f \cdot g)$ as composition.** For $f(x) = x + 1$ and $g(x) = 2x$: $(f \cdot g)(3) = f(3) \cdot g(3) = 4 \cdot 6 = 24$. Putting one inside the other, $f(g(3)) = f(6) = 7$, answers a different question.
+- **Losing a negative output.** For $f(x) = x + 5$ and $g(x) = 3x$: $f(-2) = 3$ and $g(-2) = -6$. Wrong: $(f - g)(-2) = 3 - 6 = -3$. Right: $3 - (-6) = 9$.
+- **Dropping the middle terms when multiplying.** For $f(x) = x + 3$ and $g(x) = x + 5$: wrong: $(f \cdot g)(x) = x^2 + 15$. Right: $x^2 + 5x + 3x + 15 = x^2 + 8x + 15$.
+- **Calling a division by zero "0".** For $f(x) = x + 2$ and $g(x) = x - 1$: $\left(\frac{f}{g}\right)(1) = \frac{3}{0}$ is **undefined**, not 0. The input 1 is not allowed.
+
+## Test-level practice
+:::try If $f(x) = x^2 - 2x$ and $g(x) = 3 - x$, what is $(f - g)(-3)$?
+- **A.** $-3$
+- **B.** $9$
+- **C.** $15$
+- **D.** $21$
+answer: $9$
+verify: {"kind":"evaluate","expr":"((-3)^2-2*(-3))-(3-(-3))"}
+$f(-3) = (-3)^2 - 2(-3) = 9 + 6 = 15$. $g(-3) = 3 - (-3) = 6$. So $(f - g)(-3) = 15 - 6 = 9$.
+
+If you chose A, you treated $-2(-3)$ as $-6$, giving $f(-3) = 3$. If you chose C, you gave $f(-3)$ alone. If you chose D, you added $g$ instead of subtracting it.
+:::
+
+:::try If $f(x) = 3x^2 - x + 4$ and $g(x) = x^2 - 5x - 2$, which expression equals $(f - g)(x)$?
+- **A.** $2x^2 - 6x + 2$
+- **B.** $2x^2 + 4x + 6$
+- **C.** $4x^2 - 6x + 2$
+- **D.** $2x^2 + 4x + 2$
+answer: $2x^2 + 4x + 6$
+verify: {"kind":"equivalent","expr":"(3x^2-x+4)-(x^2-5x-2)"}
+Wrap $g$ in parentheses and flip every sign inside:
+
+$(3x^2 - x + 4) - (x^2 - 5x - 2) = 3x^2 - x + 4 - x^2 + 5x + 2$.
+
+Combine: $3x^2 - x^2 = 2x^2$, $-x + 5x = 4x$, $4 + 2 = 6$. Result: $2x^2 + 4x + 6$.
+
+If you chose A, you flipped only the $x^2$ sign. If you chose C, you added the functions. If you chose D, you flipped the $x$ term but not the constant.
+:::
+
+:::try If $f(x) = 2x - 1$ and $g(x) = x + 3$, which expression equals $(f \cdot g)(x)$?
+- **A.** $2x^2 - 3$
+- **B.** $2x^2 + 5x - 3$
+- **C.** $2x^2 + 7x - 3$
+- **D.** $3x + 2$
+answer: $2x^2 + 5x - 3$
+verify: {"kind":"equivalent","expr":"(2x-1)(x+3)"}
+FOIL $(2x - 1)(x + 3)$: First $2x^2$, Outer $6x$, Inner $-x$, Last $-3$. Middle terms: $6x - x = 5x$. Result: $2x^2 + 5x - 3$.
+
+Check with $x = 1$: $f(1) \cdot g(1) = 1 \cdot 4 = 4$, and $2 + 5 - 3 = 4$.
+
+If you chose A, you multiplied only first-by-first and last-by-last. If you chose C, you added the inner term instead of subtracting it. If you chose D, you found $(f + g)(x)$.
+:::
+
+:::try If $f(x) = x^2 - 9$ and $g(x) = x - 3$, for what values of $x$ is $(f + g)(x) = 0$?
+- **A.** $x = 3$ only
+- **B.** $x = -3$ and $x = 4$
+- **C.** $x = 3$ and $x = -4$
+- **D.** $x = -4$ only
+answer: $x = 3$ and $x = -4$
+verify: {"kind":"quadraticRoots","a":1,"b":1,"c":-12}
+$(f + g)(x) = x^2 - 9 + x - 3 = x^2 + x - 12$. Set it to 0 and factor: two numbers that multiply to $-12$ and add to $1$ are $4$ and $-3$, so $(x + 4)(x - 3) = 0$. Then $x = -4$ or $x = 3$.
+
+Check $x = 3$: $f(3) = 0$ and $g(3) = 0$, sum 0. Check $x = -4$: $f(-4) = 7$ and $g(-4) = -7$, sum 0.
+
+If you chose B, you mixed up the signs when reading the roots from the factors. If you chose A or D, you found only one of the two solutions.
 :::
 
 ## Key takeaways
