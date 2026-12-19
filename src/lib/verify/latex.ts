@@ -46,7 +46,13 @@ export function latexToAscii(input: string): string {
   // a whole number written right before a numeric fraction is a mixed number: 5\frac{7}{8} = 5 + 7/8
   s = s.replace(/(\d+)\s*\\frac\{(\d+)\}\{(\d+)\}/g, '(($1)+($2)/($3))');
   s = replaceBraced(s, '\\frac', 2, ([a, b]) => `((${a})/(${b}))`);
-  s = replaceBraced(s, '\\sqrt', 1, ([a]) => `sqrt(${a})`);
+  // nth roots: \sqrt[3]{x} -> nthRoot(x, 3); a leading space keeps "3x\sqrt{2}" from becoming one symbol "xsqrt"
+  s = s.replace(/\\sqrt\[(\d+)\]\s*\{/g, (_m, n: string) => ` \\nthroot${n}{`);
+  for (let k = 0; k < 20 && /\\nthroot\d+/.test(s); k++) {
+    const m = s.match(/\\nthroot(\d+)/)!;
+    s = replaceBraced(s, `\\nthroot${m[1]}`, 1, ([a]) => ` nthRoot(${a}, ${m[1]})`);
+  }
+  s = replaceBraced(s, '\\sqrt', 1, ([a]) => ` sqrt(${a})`);
   s = s.replace(/\^\{([^{}]*)\}/g, '^($1)');
   s = s.replace(/\\(cdot|times)/g, '*');
   s = s.replace(/\\div/g, '/');
@@ -64,7 +70,7 @@ export function latexToAscii(input: string): string {
 
 /** Insert explicit multiplication where mathjs would otherwise see a function call. */
 export function explicitMultiply(expr: string): string {
-  const FUNCS = new Set(['sqrt', 'abs', 'max', 'min', 'sign', 'round', 'floor', 'ceil']);
+  const FUNCS = new Set(['sqrt', 'nthRoot', 'abs', 'max', 'min', 'sign', 'round', 'floor', 'ceil']);
   return expr.replace(/([a-zA-Z]+|[0-9)])\s*\(/g, (m, tok: string) => {
     if (FUNCS.has(tok)) return m;
     return `${tok}*(`;

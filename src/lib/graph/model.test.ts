@@ -10,6 +10,10 @@ describe('graph model', () => {
     expect(curveFn(m, m.items[2])!(5)).toBe(5); // f(2) + 1
   });
 
+  it('parses vertical inequalities', () => {
+    const m = compile(['x >= 0', 'x < a', 'x < x + 1']);
+    expect(m.items.map((i) => i.kind)).toEqual(['xineq', 'xineq', 'error']);
+  });
   it('applies slider overrides', () => {
     const m = compile(['y = a x^2', 'a = 1'], { a: 3 });
     expect(curveFn(m, m.items[0])!(2)).toBe(12);

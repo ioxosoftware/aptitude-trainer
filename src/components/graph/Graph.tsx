@@ -21,7 +21,7 @@ export interface GraphProps {
 }
 
 const COLORS = ['var(--graph-1)', 'var(--graph-2)', 'var(--graph-3)'];
-const plotted = (it: Item) => it.kind === 'curve' || it.kind === 'ineq' || it.kind === 'vline' || it.kind === 'point';
+const plotted = (it: Item) => it.kind === 'curve' || it.kind === 'ineq' || it.kind === 'xineq' || it.kind === 'vline' || it.kind === 'point';
 
 /** Colour + dash for the n-th plotted item (validated hues 1–3, then ink with dashes). */
 function stroke(n: number): { color: string; dash?: string } {
@@ -297,6 +297,22 @@ export function Graph({ lines: initial, title, view: initialView, size = 'compac
               <g key={`in${it.id}`}>
                 <path d={`${d}L${lastX},${edge}L${firstX},${edge}Z`} fill={s.color} opacity={0.14} />
                 <path d={d} fill="none" stroke={s.color} strokeWidth={2.25} strokeDasharray={it.op.length === 1 ? '7 5' : undefined} />
+              </g>
+            );
+          })}
+
+          {/* shaded vertical half-planes: x < c, x >= c */}
+          {model.items.map((it) => {
+            if (it.kind !== 'xineq' || !visible(it)) return null;
+            const c = evaluate(it.node, scope, model.fns);
+            if (!Number.isFinite(c)) return null;
+            const s = stroke(slots.get(it.id) ?? 0);
+            const X = Math.min(Math.max(sx(c), -1), width + 1);
+            const right = it.op === '>' || it.op === '>=';
+            return (
+              <g key={`xi${it.id}`}>
+                <rect x={right ? X : 0} y={0} width={right ? Math.max(0, width - X) : Math.max(0, X)} height={height} fill={s.color} opacity={0.14} />
+                <line x1={X} x2={X} y1={0} y2={height} stroke={s.color} strokeWidth={2.25} strokeDasharray={it.op.length === 1 ? '7 5' : undefined} />
               </g>
             );
           })}

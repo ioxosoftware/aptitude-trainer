@@ -14,7 +14,7 @@ export function evalExpr(expr: string, scope: Record<string, number> = {}): numb
 /** Variables (free symbols) referenced in an expression. */
 export function symbolsOf(expr: string): string[] {
   const names = new Set<string>();
-  const fns = new Set(['sqrt', 'abs', 'pi', 'e']);
+  const fns = new Set(['sqrt', 'nthRoot', 'abs', 'pi', 'e']);
   parse(explicitMultiply(expr)).traverse((node: MathNode) => {
     if (node.type === 'SymbolNode') {
       const name = (node as unknown as { name: string }).name;
@@ -39,9 +39,28 @@ export function choiceNumbers(choice: string): number[] | null {
   let s = latexToAscii(choice);
   const pair = s.match(/^\(\s*([^,]+),\s*([^,]+)\)$/);
   if (pair) s = `${pair[1]} , ${pair[2]}`;
-  const pieces = s.split(/\s*(?:,|;|\band\b|\bor\b)\s*/).filter((p) => p.trim().length > 0);
+  // split on separators that are not inside parentheses (so nthRoot(27, 3) stays whole)
+  const pieces: string[] = [];
+  let depth = 0;
+  let cur = '';
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (c === '(') depth++;
+    if (c === ')') depth--;
+    const word = depth === 0 ? s.slice(i).match(/^\s+(and|or)\s+/) : null;
+    if (depth === 0 && (c === ',' || c === ';')) {
+      pieces.push(cur);
+      cur = '';
+    } else if (word) {
+      pieces.push(cur);
+      cur = '';
+      i += word[0].length - 1;
+    } else cur += c;
+  }
+  pieces.push(cur);
+  const kept = pieces.map((p) => p.trim()).filter((p) => p.length > 0);
   const out: number[] = [];
-  for (const raw of pieces) {
+  for (const raw of kept) {
     const piece = stripAssignment(raw).trim();
     if (piece.includes('±')) {
       const [a, b] = piece.split('±');

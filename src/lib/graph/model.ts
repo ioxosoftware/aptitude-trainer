@@ -3,6 +3,7 @@
  *   y = 2x + 1            curve            f(x) = x^2           named function (plotted)
  *   2x + 1                curve (y = …)    x = 3                vertical line
  *   y < 2x + 1            shaded region    (3, 7)               point
+ *   x >= 0                shaded vertical half-plane
  *   a = 2; range=-5..5; step=0.5          slider
  * Options after ";" : hidden, label=Text, dashed.  Unknown letters become sliders automatically.
  */
@@ -20,6 +21,7 @@ export type Item =
   | { kind: 'curve'; id: number; src: string; node: Node; name?: string; opts: Opts }
   | { kind: 'vline'; id: number; src: string; node: Node; opts: Opts }
   | { kind: 'ineq'; id: number; src: string; node: Node; op: '<' | '<=' | '>' | '>='; opts: Opts }
+  | { kind: 'xineq'; id: number; src: string; node: Node; op: '<' | '<=' | '>' | '>='; opts: Opts }
   | { kind: 'point'; id: number; src: string; x: Node; y: Node; opts: Opts }
   | { kind: 'slider'; id: number; src: string; name: string; value: number; opts: Opts }
   | { kind: 'empty'; id: number; src: string; opts: Opts }
@@ -85,7 +87,12 @@ export function parseLine(src: string, id: number, fnNames: Set<string>): Item {
       }
       throw new ExprError('Write y = …, f(x) = …, x = …, a = 2 or a point (a, b)');
     }
-    if (lhs !== 'y') throw new ExprError('Inequalities must start with y, e.g. y < 2x + 1');
+    if (lhs === 'x') {
+      const node = parseExpr(rhs, fnNames);
+      if (freeVars(node).has('x')) throw new ExprError('x < … cannot use x on the right');
+      return { kind: 'xineq', id, src, node, op: op as '<' | '<=' | '>' | '>=', opts };
+    }
+    if (lhs !== 'y') throw new ExprError('Inequalities must start with y or x, e.g. y < 2x + 1 or x >= 0');
     return { kind: 'ineq', id, src, node: parseExpr(rhs, fnNames), op: op as '<' | '<=' | '>' | '>=', opts };
   } catch (e) {
     return { kind: 'error', id, src, message: e instanceof Error ? e.message : String(e), opts };

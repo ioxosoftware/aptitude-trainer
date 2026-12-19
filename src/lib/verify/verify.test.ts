@@ -23,6 +23,8 @@ describe('choice parsing', () => {
     ['$f(x) = 7$', [7]],
     ['$1{,}600$', [1600]],
     ['$5\\frac{7}{8}$', [5.875]],
+    ['$\\sqrt[3]{27}$', [3]],
+    ['$2\\sqrt[3]{-8}$', [-4]],
     ['$-2\\frac{1}{4}$', [-2.25]],
   ])('%s', (input, expected) => {
     const got = choiceNumbers(input)!;
@@ -83,6 +85,10 @@ describe('verifyMath', () => {
   it('flags calculator-level arithmetic', () => {
     const r = verifyMath(q({ choices: ['$1$', '$2$', '$3$', '$4$'], verify: { kind: 'evaluate', expr: '1234*56' } }));
     expect(r.messages.join()).toMatch(/no-calculator/);
+  });
+  it('reads a letter right before a root as multiplication', () => {
+    const r = verifyMath(q({ choices: ['$3x\\sqrt{3x}$', '$3\\sqrt{x}$', '$9x$', '$x\\sqrt{3}$'], answer: 0, verify: { kind: 'equivalent', expr: 'sqrt(27x^3)' } }));
+    expect(r.messages).toEqual([]);
   });
   it('supports abs() in specs', () => {
     expect(verifyMath(q({ choices: ['$7$', '$-7$', '$1$', '$13$'], answer: 0, verify: { kind: 'evaluate', expr: 'abs(2x-3)', vars: { x: -2 } } })).status).toBe('pass');
