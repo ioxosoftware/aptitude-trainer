@@ -3,7 +3,7 @@ id: series-2
 title: Series traps and harder patterns
 unit: series
 order: 2
-minutes: 19
+minutes: 21
 practice: series
 ---
 The harder series questions combine two simple steps or hide the pattern one level down. This lesson covers those patterns, the traps the test sets, and how to use the answer choices to save time.
@@ -55,6 +55,16 @@ This is often the same series as a multiply-then-add one, seen from a different 
 
 The differences can follow any of the patterns from the toolkit: going up by 1 ($1, 2, 3, 4$), doubling, or even being the squares ($1, 4, 9, 16$).
 
+They can also **triple**, which makes the series take off fast:
+
+:::example What comes next? $2, 3, 6, 15, 42, \ ?$
+Differences: $+1, +3, +9, +27$. Each is 3 times the one before.
+
+Next difference: $27 \times 3 = 81$. Next term: $42 + 81 = 123$.
+
+Same series, other view: each term is $\times 3, -3$. Check: $2 \cdot 3 - 3 = 3$ ✓, $3 \cdot 3 - 3 = 6$ ✓, $6 \cdot 3 - 3 = 15$ ✓, $15 \cdot 3 - 3 = 42$ ✓, and $42 \cdot 3 - 3 = 123$ ✓.
+:::
+
 :::try What comes next? $4, 5, 7, 11, 19, \ ?$
 answer: $35$
 verify: {"kind":"series","terms":[4,5,7,11,19]}
@@ -81,6 +91,14 @@ The trap answer would be $44$ (doubling $22$).
 :::
 
 > **Trap:** Never stop at the first rule that fits two or three terms. Check it on the **last** step too, since that is where a wrong rule usually breaks.
+
+:::example What comes next? $1, 2, 4, 7, 11, \ ?$
+First look: $1, 2, 4$ doubles. Test it on the next step: $4 \times 2 = 8$, but the next term is $7$. Doubling is out, and so is the trap answer $22$.
+
+Differences: $+1, +2, +3, +4$. They go up by 1 every time, and this rule fits all five terms.
+
+Next difference: $+5$. Next term: $11 + 5 = 16$.
+:::
 
 :::try What comes next? $1, 3, 9, 19, 33, \ ?$
 answer: $51$

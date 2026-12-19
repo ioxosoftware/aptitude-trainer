@@ -3,7 +3,7 @@ id: modeling-2
 title: Quadratic and exponential models
 unit: modeling
 order: 2
-minutes: 23
+minutes: 25
 practice: modeling
 ---
 Not everything grows in a straight line. Areas and thrown objects follow **quadratic** models (with a squared term), and things that double, halve or grow by a percent follow **exponential** models. This lesson covers the versions the test uses.
@@ -239,6 +239,20 @@ y = 3 * 2^x; label=exponential
 y = 4x + 3; label=linear
 window: -6..12, 0..14
 :::
+
+A table can also **shrink** by a constant ratio. The same test applies; the ratio is just a fraction.
+
+:::example Which equation fits this table? $\begin{array}{c|c} x & y \\ \hline 0 & 324 \\ 1 & 108 \\ 2 & 36 \\ 3 & 12 \end{array}$
+Differences: $-216, -72, -24$. Not constant, so not linear.
+
+Ratios: $108 \div 324 = \frac{1}{3}$, $36 \div 108 = \frac{1}{3}$, $12 \div 36 = \frac{1}{3}$. Always $\frac{1}{3}$, so exponential decay. The start (at $x = 0$) is 324:
+
+$$y = 324\left(\frac{1}{3}\right)^x$$
+
+Check $x = 3$: $324 \div 27 = 12$. ✓
+:::
+
+> **Tip:** Only compare neighbors when $x$ goes up by the **same** step each row. If $x$ jumps from 1 to 3, one "row" is really two steps.
 
 :::try Which equation fits this table? $\begin{array}{c|c} x & y \\ \hline 0 & 5 \\ 1 & 15 \\ 2 & 45 \\ 3 & 135 \end{array}$
 answer: $y = 5 \cdot 3^x$

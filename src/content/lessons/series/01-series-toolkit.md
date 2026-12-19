@@ -3,7 +3,7 @@ id: series-1
 title: Number series: the toolkit
 unit: series
 order: 1
-minutes: 21
+minutes: 24
 practice: series
 ---
 A number series question shows a list of numbers and asks what comes next. There are only a handful of patterns the test uses, and a fixed order of checks finds almost all of them in under a minute.
@@ -21,6 +21,32 @@ Check for patterns in this order. The early checks are the most common and the q
 4. **Special families.** Squares, cubes, primes, or each term being the sum of the two before.
 
 > **Tip:** Always write the differences down on scratch paper, small, under the gaps. Seeing them in a row is what makes the pattern jump out. Doing it in your head is where mistakes happen.
+
+Here is the checklist run on one series from start to finish, including the checks that fail. Most of the skill is ruling things out quickly.
+
+:::example What comes next? $3, 9, 6, 18, 15, \ ?$
+**Check 1, differences.** $+6, -3, +12, -3$. Not equal, and they don't grow steadily (they jump up and down). Move on.
+
+**Check 2, ratios.** $9 \div 3 = 3$, but $6 \div 9 = \frac{2}{3}$. Not the same. Move on.
+
+**Check 3, two patterns.** The numbers go up, down, up, down, so look at each step on its own:
+
+$$3 \xrightarrow{\times 3} 9 \xrightarrow{-3} 6 \xrightarrow{\times 3} 18 \xrightarrow{-3} 15$$
+
+The steps take turns: $\times 3$, then $-3$. The last step shown was $-3$, so the next is $\times 3$:
+
+$$15 \times 3 = 45$$
+
+Check every step once more: $3 \cdot 3 = 9$ ✓, $9 - 3 = 6$ ✓, $6 \cdot 3 = 18$ ✓, $18 - 3 = 15$ ✓. The rule fits all of them, so the answer is $45$.
+:::
+
+> **Tip:** Budget about a minute. Checks 1 and 2 take only a few seconds each, so always do them first, even when you suspect something fancier.
+
+:::try What comes next? $80, 40, 44, 22, 26, \ ?$
+answer: $13$
+verify: {"kind":"series","terms":[80,40,44,22,26]}
+Differences ($-40, +4, -22, +4$) and ratios aren't steady, and the terms zigzag. Step by step: $\div 2$, $+4$, $\div 2$, $+4$. The last step was $+4$, so next is $\div 2$: $26 \div 2 = 13$.
+:::
 
 ## Differences: adding and subtracting
 The **difference** between two neighbors is the later term minus the earlier one. A negative difference means the series is going down.
@@ -61,6 +87,16 @@ Next: $48 \times 2 = 96$.
 :::
 
 A ratio smaller than 1 means dividing: $729, 243, 81, 27, 9$ is $\div 3$ each time, so next is $3$.
+
+The ratio doesn't have to be a whole number. If the terms grow by "half again" each time, the ratio is $1.5$, or $\frac{3}{2}$.
+
+:::example What comes next? $16, 24, 36, 54, \ ?$
+Differences: $8, 12, 18$. Not steady, and not growing by a fixed amount ($+4$, then $+6$).
+
+Ratios: $24 \div 16 = 1.5$, $36 \div 24 = 1.5$, $54 \div 36 = 1.5$. The rule is $\times 1.5$.
+
+Next: $54 \times 1.5 = 54 + 27 = 81$. (Multiplying by 1.5 is adding half: half of 54 is 27.)
+:::
 
 A **negative** ratio makes the signs alternate:
 

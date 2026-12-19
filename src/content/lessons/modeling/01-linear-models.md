@@ -3,7 +3,7 @@ id: modeling-1
 title: Linear models
 unit: modeling
 order: 1
-minutes: 21
+minutes: 23
 practice: modeling
 ---
 A **model** is an equation that describes a real situation, like the cost of a job or the wire left on a spool. Linear models are the most common word problems on the test, and almost all of them follow one pattern.
@@ -66,6 +66,22 @@ Some questions give you the model and ask what one of its numbers **means**. Use
 The units of the rate are "units of the total **per** unit of the variable": dollars per stick, feet per day, degrees per hour.
 
 A negative rate means the total **decreases**. In $T = 72 - 3h$, where $T$ is a temperature and $h$ is hours, the temperature starts at 72 and drops 3 degrees every hour.
+
+Questions can also ask what a **result** means, like when the model reaches zero. Answer in the words of the situation.
+
+:::example The balance on a tool loan, in dollars, after $w$ weekly payments is $B = 960 - 40w$. What do 960 and 40 mean, and when is the loan paid off?
+960 stands alone, so it is the balance at $w = 0$: the **amount borrowed**.
+
+40 multiplies $w$ and is subtracted, so the balance **drops \$40 with each weekly payment**. That is the size of the payment.
+
+Paid off means the balance is 0:
+
+$$960 - 40w = 0$$
+
+$$40w = 960, \quad w = 24$$
+
+The loan is paid off after 24 weekly payments.
+:::
 
 :::try In $W = 150 + 12t$, $W$ is the weight in pounds of a water tank after $t$ minutes of filling. What does 12 represent?
 answer: The tank gains 12 pounds each minute.
