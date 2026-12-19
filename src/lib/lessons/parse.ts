@@ -13,7 +13,7 @@ export type Block =
   | { type: 'tip'; text: string }
   | { type: 'table'; head: string[]; rows: string[][] }
   | { type: 'example'; title: string; blocks: Block[] }
-  | { type: 'try'; prompt: string; answer: string; verify?: VerifySpec; blocks: Block[] };
+  | { type: 'try'; prompt: string; answer: string; verify?: VerifySpec; /** shown with the question */ body: Block[]; /** explanation shown after reveal */ blocks: Block[] };
 
 export interface LessonMeta {
   id: string;
@@ -86,16 +86,17 @@ export function parseBlocks(lines: string[]): Block[] {
       else if (kind === 'try') {
         let answer = '';
         let verify: VerifySpec | undefined;
+        const before: string[] = [];
         const rest: string[] = [];
         for (const l of inner) {
           const am = l.match(/^\s*answer:\s*(.*)$/);
           const vm = l.match(/^\s*verify:\s*(\{.*\})\s*$/);
           if (am && !answer) answer = am[1];
           else if (vm) verify = JSON.parse(vm[1]) as VerifySpec;
-          else rest.push(l);
+          else (answer ? rest : before).push(l);
         }
         if (!answer) throw new Error(`:::try "${title}" has no answer: line`);
-        blocks.push({ type: 'try', prompt: title, answer, verify, blocks: parseBlocks(rest) });
+        blocks.push({ type: 'try', prompt: title, answer, verify, body: parseBlocks(before), blocks: parseBlocks(rest) });
       } else throw new Error(`unknown block :::${kind}`);
       continue;
     }

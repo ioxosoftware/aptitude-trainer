@@ -8,7 +8,8 @@ import { checkAnswer } from '../src/lib/verify/mathVerify';
 function* walk(blocks: Block[]): Generator<Block> {
   for (const b of blocks) {
     yield b;
-    if (b.type === 'example' || b.type === 'try') yield* walk(b.blocks);
+    if (b.type === 'example') yield* walk(b.blocks);
+    if (b.type === 'try') yield* walk([...b.body, ...b.blocks]);
   }
 }
 

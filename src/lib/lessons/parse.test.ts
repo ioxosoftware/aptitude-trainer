@@ -56,6 +56,11 @@ describe('lesson parser', () => {
     const t = l.sections[1].blocks[0];
     expect(t).toMatchObject({ type: 'try', answer: '$x = 7$', verify: { kind: 'solveLinear' } });
   });
+  it('lines before answer: belong to the question', () => {
+    const l2 = parseLesson(sample.replace(':::try What is $x$ if $2x - 3 = 11$?\n', ':::try Pick one\nA. one\n\nB. two\n'));
+    const t = l2.sections[1].blocks[0];
+    expect(t.type === 'try' && t.body.length).toBe(2);
+  });
   it('rejects broken files', () => {
     expect(() => parseLesson('no frontmatter')).toThrow();
     expect(() => parseLesson(sample.replace('answer: $x = 7$', ''))).toThrow(/answer/);

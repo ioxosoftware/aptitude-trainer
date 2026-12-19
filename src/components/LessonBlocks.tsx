@@ -14,6 +14,11 @@ function TryIt({ block }: { block: Extract<Block, { type: 'try' }> }) {
     <div className="rounded-xl border-2 border-dashed border-blue-300 p-3 dark:border-blue-800">
       <p className="mb-1 text-xs font-bold tracking-wide text-blue-700 uppercase dark:text-blue-300">Try it</p>
       <MathText text={block.prompt} className="block text-lg" />
+      {block.body.length > 0 && (
+        <div className="mt-2">
+          <LessonBlocks blocks={block.body} />
+        </div>
+      )}
       {open ? (
         <div className="mt-3 space-y-2 border-t border-slate-200 pt-3 dark:border-slate-700">
           <p className="font-semibold">

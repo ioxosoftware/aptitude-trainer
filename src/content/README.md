@@ -38,6 +38,9 @@ Short explanation shown after the learner taps "Show answer".
 :::
 ```
 
+Lines inside `:::try` **before** `answer:` are shown with the question (e.g. answer choices, a short passage);
+lines **after** it are the explanation revealed by "Show answer".
+
 Rules
 - Section ids are slugs of the `##` heading. **Don't rename headings once published** — it resets the read mark for that section.
 - `verify:` uses the same specs as the question bank (`src/data/types.ts` → `VerifySpec`) and is checked in `npm test`. Use it on every numeric "Try it".
