@@ -3,7 +3,7 @@ id: functions-1
 title: Function notation and evaluating
 unit: functions
 order: 1
-minutes: 19
+minutes: 22
 practice: functions
 ---
 Many test questions start with "If $f(x) = \dots$". The notation looks fancy, but it is only a short way of saying "here is a rule, now use it."
@@ -22,6 +22,43 @@ Read this as "$f$ of $x$ equals $3x + 4$." It says: whatever goes in, multiply i
 > **Trap:** $f(x)$ does **not** mean $f$ times $x$. The parentheses hold the input. $f(2)$ means "the output when the input is 2."
 
 The input letter does not matter. $h(t) = 12 - 4t$ is a function whose input is called $t$. It works the same way.
+
+Keep two words apart: $f$ is the **rule** (the machine), and $f(x)$ is the **output** (the number that comes out). So "$f(2) = 10$" is a sentence about numbers: "when 2 goes in, 10 comes out."
+
+Here is what the machine $f(x) = 3x + 4$ does to a few inputs:
+
+| Input $x$ | Rule: times 3, plus 4 | Output $f(x)$ |
+| --- | --- | --- |
+| $0$ | $3(0) + 4$ | $4$ |
+| $1$ | $3(1) + 4$ | $7$ |
+| $2$ | $3(2) + 4$ | $10$ |
+| $-1$ | $3(-1) + 4$ | $1$ |
+
+Each input gives one output, and putting in the same input again always gives the same output. That is what makes it a function.
+
+Word problems often describe a function in a sentence. Turn the sentence into a rule: name the input, then write what happens to it.
+
+:::example A repair service charges a \$30 trip fee plus \$45 per hour of work. Write the cost as a function of the hours worked, and find the cost of a 3-hour job.
+The input is the number of hours. Call it $h$.
+
+The output is the cost. Call the function $C$, so the cost is $C(h)$.
+
+Each hour adds 45, so the hours part is $45h$. The trip fee is added once:
+
+$$C(h) = 45h + 30$$
+
+For a 3-hour job, the input is 3:
+
+$$C(3) = 45(3) + 30 = 135 + 30 = 165$$
+
+The job costs \$165. Notice $C(3)$ is a cost in dollars, not "C times 3."
+:::
+
+:::try A function takes its input, doubles it, then subtracts 7. What output does it give for an input of 5?
+answer: $3$
+verify: {"kind":"evaluate","expr":"2x-7","vars":{"x":5}}
+The rule is $f(x) = 2x - 7$. Then $f(5) = 2(5) - 7 = 10 - 7 = 3$.
+:::
 
 ## Evaluating: plug in
 To **evaluate** a function means to find an output. Take the number inside the parentheses and put it in place of **every** $x$ in the rule. Then do the arithmetic.

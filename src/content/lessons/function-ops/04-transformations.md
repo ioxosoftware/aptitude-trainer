@@ -3,7 +3,7 @@ id: function-ops-4
 title: Transformations
 unit: function-ops
 order: 4
-minutes: 20
+minutes: 21
 practice: function-ops
 ---
 A **transformation** moves or reshapes a graph: slides it up, down, left or right, stretches it, or flips it over. Each move matches a small change to the formula, and the test asks you to match the two.
@@ -22,6 +22,26 @@ Why: every output gets $k$ added to it, so every point rises by $k$.
 $$y = x^2 + 5$$
 
 The lowest point of the U moves from $(0, 0)$ to $(0, 5)$.
+:::
+
+A vertical shift changes only the **outputs**. Every point keeps its $x$-value and its height changes by $k$. That is handy when you only know a few points of a graph.
+
+:::example The points $(-1, 4)$, $(0, 2)$ and $(3, 7)$ are on the graph of $f$. Find the matching points on $g(x) = f(x) - 3$, and find $g(3)$.
+Subtract 3 from each height, keep each $x$:
+
+$(-1, 4) \to (-1, 1)$, $\quad (0, 2) \to (0, -1)$, $\quad (3, 7) \to (3, 4)$.
+
+So $g(3) = f(3) - 3 = 7 - 3 = 4$.
+
+Notice the $y$-intercept moved from $(0, 2)$ to $(0, -1)$: shifting down 3 lowers the $y$-intercept by 3.
+:::
+
+> **Trap:** $f(x) - 3$ is not $f(x - 3)$. The first moves the graph **down**; the second moves it **right**. Check where the $-3$ sits: outside the parentheses changes heights, inside changes inputs.
+
+:::try $f(2) = 5$. If $g(x) = f(x) - 4$, what is $g(2)$?
+answer: $1$
+verify: {"kind":"evaluate","expr":"5-4"}
+$g(2) = f(2) - 4 = 5 - 4 = 1$. The point $(2, 5)$ on $f$ becomes $(2, 1)$ on $g$.
 :::
 
 :::try The graph of $f(x) = 2x + 1$ is shifted down 4 units. Which equation describes the new graph?

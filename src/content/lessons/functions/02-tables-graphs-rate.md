@@ -3,7 +3,7 @@ id: functions-2
 title: Tables, graphs, and rate of change
 unit: functions
 order: 2
-minutes: 21
+minutes: 23
 practice: functions
 ---
 A function does not have to be given as a formula. The test often shows it as a table of inputs and outputs, or describes its graph. This lesson shows how to read both and how to find the rule behind them.
@@ -19,6 +19,28 @@ $$\begin{array}{c|c} x & f(x) \\ \hline 1 & 5 \\ 2 & 9 \\ 3 & 13 \\ 4 & 17 \end{
 Each row is also a point on the graph, written $(x, f(x))$. The table above holds the points $(1, 5)$, $(2, 9)$, $(3, 13)$ and $(4, 17)$.
 
 > **Tip:** Before answering, check which column the question is asking about. "$f(4)$" means start in the $x$ column. "$f(x) = 4$" means start in the $f(x)$ column.
+
+Tables on the test are not always tidy. The inputs may skip around, and an output can appear more than once. That is allowed: a function only forbids one **input** having two outputs.
+
+:::example Use the table to answer three questions.
+$$\begin{array}{c|c} x & f(x) \\ \hline -2 & 6 \\ 0 & -1 \\ 3 & 6 \\ 5 & 10 \end{array}$$
+
+**What is $f(3) - f(0)$?** Read each output, then subtract:
+
+$$f(3) - f(0) = 6 - (-1) = 7$$
+
+**For what $x$ is $f(x) = 6$?** Look in the output column. $6$ appears twice, in the rows $x = -2$ and $x = 3$. So there are two answers: $x = -2$ or $x = 3$.
+
+**If $f(a) = 10$, what is $f(a - 5)$?** First find $a$: the output 10 is in the row $x = 5$, so $a = 5$. Then $a - 5 = 0$, and $f(0) = -1$.
+:::
+
+> **Trap:** $f(a - 5)$ is not $f(a) - 5$. Find the new **input** first, then look it up: here $f(0) = -1$, while $f(a) - 5$ would be $5$.
+
+:::try Using the first table in this section ($x = 1, 2, 3, 4$ with outputs $5, 9, 13, 17$), what is $f(4) - f(1)$?
+answer: $12$
+verify: {"kind":"evaluate","expr":"17-5"}
+$f(4) = 17$ and $f(1) = 5$, so $f(4) - f(1) = 17 - 5 = 12$.
+:::
 
 ## Rate of change and slope
 The **rate of change** tells you how much the output changes for each 1-unit step in the input. For a straight line, the rate of change is called the **slope**.

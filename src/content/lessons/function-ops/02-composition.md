@@ -3,7 +3,7 @@ id: function-ops-2
 title: Composition
 unit: function-ops
 order: 2
-minutes: 19
+minutes: 22
 practice: function-ops
 ---
 **Composition** means feeding the output of one function straight into another. It shows up on the test as $f(g(x))$ and is one of the most common function questions.
@@ -16,6 +16,37 @@ $$x \;\longrightarrow\; g \;\longrightarrow\; g(x) \;\longrightarrow\; f \;\long
 You read $f(g(x))$ as "$f$ of $g$ of $x$." Some books write it $(f \circ g)(x)$. It means the same thing.
 
 The rule for doing it: **work from the inside out.** The innermost parentheses get done first, just like in ordinary arithmetic.
+
+:::example Let $f(x) = 2x$ and $g(x) = x + 3$. Trace $f(g(4))$ through the machines.
+The input $4$ goes into $g$ first, because $g$ is the inside function:
+
+$$g(4) = 4 + 3 = 7$$
+
+The $7$ that comes out of $g$ becomes the input of $f$:
+
+$$f(7) = 2(7) = 14$$
+
+As a chain: $4 \xrightarrow{\;g\;} 7 \xrightarrow{\;f\;} 14$. So $f(g(4)) = 14$.
+:::
+
+Composition also works with functions given as tables. Look up the inside value, then use it as the new input.
+
+:::example Use the table to find $f(g(1))$ and $g(f(3))$.
+| $x$ | $1$ | $2$ | $3$ | $4$ |
+| --- | --- | --- | --- | --- |
+| $f(x)$ | $3$ | $1$ | $4$ | $2$ |
+| $g(x)$ | $2$ | $4$ | $1$ | $3$ |
+
+$f(g(1))$: inside first. $g(1) = 2$. Then $f(2) = 1$. So $f(g(1)) = 1$.
+
+$g(f(3))$: inside first. $f(3) = 4$. Then $g(4) = 3$. So $g(f(3)) = 3$.
+:::
+
+:::try If $f(x) = 5x$ and $g(x) = x - 4$, what is $f(g(6))$?
+answer: $10$
+verify: {"kind":"compose","f":"5x","g":"x-4","at":6,"order":"f(g(x))"}
+Inside first: $g(6) = 6 - 4 = 2$. Then $f(2) = 5(2) = 10$.
+:::
 
 ## Composing at a number
 To find something like $f(g(2))$:
@@ -87,6 +118,16 @@ $g(f(5))$: inside is $f$.
 $$f(5) = 10, \quad g(10) = 13$$
 
 Different answers: 16 and 13. Both will be among the choices.
+:::
+
+Order matters in real life too. Here is a store applying a coupon and a sale.
+
+:::example A jacket costs \$40. A coupon takes \$5 off: $c(x) = x - 5$. A sale takes 10% off: $s(x) = 0.9x$. Compare $s(c(40))$ and $c(s(40))$.
+$s(c(40))$: coupon first. $c(40) = 35$, then $s(35) = 0.9 \cdot 35 = 31.50$.
+
+$c(s(40))$: sale first. $s(40) = 36$, then $c(36) = 31$.
+
+The order changes the price by 50 cents. The function written closest to the input is applied first.
 :::
 
 > **Tip:** Read $g(f(x))$ from **right to left**: the letter closest to $x$ acts first. In $g(f(x))$, $f$ is closest to $x$, so do $f$ first.

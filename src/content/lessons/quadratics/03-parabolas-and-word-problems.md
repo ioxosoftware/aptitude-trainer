@@ -3,7 +3,7 @@ id: quadratics-3
 title: Parabolas, vertex, and word problems
 unit: quadratics
 order: 3
-minutes: 22
+minutes: 24
 practice: quadratics
 ---
 The graph of a quadratic is a U-shaped curve called a parabola. Its turning point answers every "maximum" and "minimum" question, and real-world quadratics (thrown balls, areas) are solved with the same tools you already have.
@@ -29,6 +29,32 @@ window: -10..10, -8..6
 :::
 
 > **Tip:** Questions about "the greatest height," "the maximum profit" or "the smallest value" are all vertex questions.
+
+You can sketch most of a parabola from its equation in four quick steps: the direction (sign of $a$), the $y$-intercept ($c$), the roots (factor), and the vertex (halfway between the roots).
+
+:::example Describe the graph of $y = -x^2 + 2x + 8$.
+**Direction.** $a = -1$ is negative, so it opens down and has a maximum.
+
+**$y$-intercept.** Put $x = 0$: $y = 8$. The point is $(0, 8)$.
+
+**Roots.** Set $y = 0$: $-x^2 + 2x + 8 = 0$. Multiply every term by $-1$ to make factoring easier: $x^2 - 2x - 8 = 0$, so $(x - 4)(x + 2) = 0$. The roots are $x = 4$ and $x = -2$.
+
+**Axis and vertex.** The axis of symmetry is halfway between the roots: $x = \frac{4 + (-2)}{2} = 1$. The top of the hill is at $x = 1$: $y = -1 + 2 + 8 = 9$. Vertex $(1, 9)$, so the maximum value is $9$.
+:::
+
+Symmetry gives free points. Every point on one side of the axis has a mirror partner the same distance away on the other side, at the same height. In the example, $(0, 8)$ is 1 unit left of the axis $x = 1$, so $(2, 8)$ is on the graph too. Check: $-4 + 4 + 8 = 8$. ✓
+
+:::try What is the $y$-intercept of $y = 3x^2 - 5x - 2$? Give the $y$-value.
+answer: $-2$
+verify: {"kind":"evaluate","expr":"3x^2-5x-2","vars":{"x":0}}
+At $x = 0$ the $x^2$ and $x$ terms are $0$, so $y = c = -2$. The point is $(0, -2)$.
+:::
+
+:::try A parabola has axis of symmetry $x = 2$ and passes through $(-1, 5)$. Another point on it has $y = 5$. What is its $x$-coordinate?
+answer: $5$
+verify: {"kind":"evaluate","expr":"2 + (2 - (-1))"}
+$-1$ is $3$ units left of the axis $x = 2$. Its mirror partner is $3$ units right: $x = 2 + 3 = 5$. So $(5, 5)$ is on the parabola.
+:::
 
 ## Finding the vertex
 The $x$-coordinate of the vertex is

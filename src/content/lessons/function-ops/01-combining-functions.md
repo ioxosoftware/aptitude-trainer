@@ -3,7 +3,7 @@ id: function-ops-1
 title: Adding, subtracting, and multiplying functions
 unit: function-ops
 order: 1
-minutes: 18
+minutes: 20
 practice: function-ops
 ---
 Two functions can be combined into a new one by adding, subtracting, multiplying or dividing their outputs. The notation is new, but the work is plain algebra you already know.
@@ -19,6 +19,32 @@ When you see two function names joined by an operation inside parentheses, it me
 | $\left(\frac{f}{g}\right)(x)$ | $\frac{f(x)}{g(x)}$, as long as $g(x) \ne 0$ |
 
 So $(f + g)(3)$ is just $f(3) + g(3)$.
+
+The functions don't even need formulas. If you know their outputs, you can combine them. That makes it clear the operation happens to the **outputs**, after each function has done its own work.
+
+:::example Use the table to find $(f + g)(2)$, $(f - g)(1)$, $(f \cdot g)(1)$ and $\left(\frac{f}{g}\right)(2)$.
+| $x$ | $f(x)$ | $g(x)$ |
+| --- | --- | --- |
+| $1$ | $4$ | $-2$ |
+| $2$ | $7$ | $3$ |
+| $3$ | $10$ | $0$ |
+
+$(f + g)(2) = f(2) + g(2) = 7 + 3 = 10$.
+
+$(f - g)(1) = f(1) - g(1) = 4 - (-2) = 6$. Subtracting a negative adds.
+
+$(f \cdot g)(1) = f(1) \cdot g(1) = 4 \cdot (-2) = -8$.
+
+$\left(\frac{f}{g}\right)(2) = \frac{f(2)}{g(2)} = \frac{7}{3}$.
+
+And $\left(\frac{f}{g}\right)(3) = \frac{10}{0}$ is **undefined**: $3$ is not in the domain of $\frac{f}{g}$, because $g(3) = 0$.
+:::
+
+:::try Using the same table, what is $(f \cdot g)(2)$?
+answer: $21$
+verify: {"kind":"evaluate","expr":"7*3"}
+$f(2) = 7$ and $g(2) = 3$, so $(f \cdot g)(2) = 7 \cdot 3 = 21$.
+:::
 
 > **Trap:** $(f \cdot g)(x)$ means multiply the two **outputs**. It is not the same as putting one function inside the other. That is called composition and has its own lesson.
 
