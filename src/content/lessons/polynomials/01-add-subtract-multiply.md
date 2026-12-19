@@ -3,7 +3,7 @@ id: polynomials-1
 title: Adding, subtracting, and multiplying polynomials
 unit: polynomials
 order: 1
-minutes: 21
+minutes: 22
 practice: polynomials
 ---
 A polynomial is just a sum of terms like $3x^2$, $-5x$ and $7$. This lesson covers the words the test uses and the three basic operations: add, subtract and multiply.
@@ -103,6 +103,26 @@ $$-8a^4b^3$$
 answer: $3x^3 - 12x^2 + 6x$
 verify: {"kind":"equivalent","expr":"3x(x^2 - 4x + 2)"}
 $3x \cdot x^2 = 3x^3$, $3x \cdot (-4x) = -12x^2$, $3x \cdot 2 = 6x$.
+:::
+
+With two letters, a negative multiplier, and terms to combine afterwards, go slowly: one product per term, signs first, then each letter.
+
+:::example Simplify $-3ab(2a^2 - ab + 4b) + 5a^2b^2$
+$-3ab \cdot 2a^2 = -6a^3b$ (numbers $-3 \cdot 2$; $a \cdot a^2 = a^3$; $b$ stays).
+
+$-3ab \cdot (-ab) = +3a^2b^2$ (negative times negative).
+
+$-3ab \cdot 4b = -12ab^2$.
+
+So far: $-6a^3b + 3a^2b^2 - 12ab^2 + 5a^2b^2$. The two $a^2b^2$ terms are like terms: $3 + 5 = 8$.
+
+$$-6a^3b + 8a^2b^2 - 12ab^2$$
+:::
+
+:::try Multiply $-2xy(3x^2 - xy + 5y)$
+answer: $-6x^3 y + 2x^2 y^2 - 10x y^2$
+verify: {"kind":"equivalent","expr":"-2x*y*(3x^2 - x*y + 5y)"}
+$-2xy \cdot 3x^2 = -6x^3y$. $-2xy \cdot (-xy) = +2x^2y^2$. $-2xy \cdot 5y = -10xy^2$.
 :::
 
 ## Multiplying two binomials: FOIL and the box

@@ -3,7 +3,7 @@ id: polynomials-3
 title: Special patterns
 unit: polynomials
 order: 3
-minutes: 20
+minutes: 22
 practice: polynomials
 ---
 A few products show up again and again. If you know them by sight, you can multiply or factor them in one step instead of five, which saves real time on the test.
@@ -164,12 +164,38 @@ When you see something to factor, run through this checklist in order:
 4. Otherwise, a regular trinomial: two numbers that multiply to $c$ and add to $b$, or the AC method.
 5. After factoring, look at each factor again. Can any of them be factored further?
 
+(Two more tools come in the lesson on grouping and cubes: **two cubes**, like $x^3 - 8$, and **four terms**, which you factor by grouping.)
+
 :::example Factor completely $3x^3 - 12x$
 GCF: $3x$. That leaves $3x(x^2 - 4)$.
 
 Two terms, minus sign, both perfect squares: $x^2 - 4 = (x + 2)(x - 2)$.
 
 $$3x^3 - 12x = 3x(x + 2)(x - 2)$$
+:::
+
+The GCF can also hide a perfect square trinomial. Neither $2x^2$ nor $18$ is a perfect square, but after taking out the 2 they are.
+
+:::example Factor completely $2x^2 - 12x + 18$
+GCF: $2$. That leaves $2(x^2 - 6x + 9)$.
+
+Three terms: $x^2 = (x)^2$ and $9 = 3^2$. Middle check: $2 \cdot x \cdot 3 = 6x$, with a minus. ✓
+
+$$2x^2 - 12x + 18 = 2(x - 3)^2$$
+
+Check with $x = 1$: $2 - 12 + 18 = 8$, and $2(1 - 3)^2 = 2 \cdot 4 = 8$. ✓
+:::
+
+:::try Factor completely $50x^2 - 2$
+answer: $2(5x + 1)(5x - 1)$
+verify: {"kind":"equivalent","expr":"50x^2 - 2"}
+GCF: $2(25x^2 - 1)$. Then $25x^2 = (5x)^2$ and $1 = 1^2$: difference of squares, $(5x + 1)(5x - 1)$.
+:::
+
+:::try Factor completely $3x^2 + 24x + 48$
+answer: $3(x + 4)^2$
+verify: {"kind":"equivalent","expr":"3x^2 + 24x + 48"}
+GCF: $3(x^2 + 8x + 16)$. $x^2$ and $16 = 4^2$ are squares, and $2 \cdot x \cdot 4 = 8x$. So $3(x + 4)^2$.
 :::
 
 > **Tip:** Know the perfect squares from $1$ to $144$ cold ($1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144$). Spotting them instantly is what makes these patterns fast.

@@ -3,7 +3,7 @@ id: expressions-2
 title: Simplifying: like terms and distributing
 unit: expressions
 order: 2
-minutes: 18
+minutes: 20
 practice: expressions
 ---
 To simplify an expression is to rewrite it in a shorter form that always has the same value. Two tools do almost all the work: combining like terms and the distributive property.
@@ -74,6 +74,26 @@ Distribute: $10x + 5 - 3x$. Combine: $7x + 5$.
 :::
 
 > **Trap:** Forgetting to multiply the second term. $3(x - 4)$ is $3x - 12$, not $3x - 4$.
+
+The rule holds for any number of terms inside, and for terms with different letters. Count the terms inside before you start, and make sure you write that many products.
+
+:::example Simplify $4(2x - 3y + 1) + 2y - 5$.
+Three terms inside, so three products: $4 \cdot 2x = 8x$, $4 \cdot (-3y) = -12y$, $4 \cdot 1 = 4$.
+
+$$8x - 12y + 4 + 2y - 5$$
+
+Combine like terms: $x$ terms: $8x$. $y$ terms: $-12y + 2y = -10y$. Constants: $4 - 5 = -1$.
+
+$$8x - 10y - 1$$
+:::
+
+The distributive property also runs **backwards**: $6x + 10 = 2(3x + 5)$. Pulling out a common factor like this is called factoring, and the Polynomials unit builds on it.
+
+:::try Simplify $3(a - 2b + 4) - 5a + b$.
+answer: $-2a - 5b + 12$
+verify: {"kind":"equivalent","expr":"3(a - 2b + 4) - 5a + b"}
+Distribute: $3a - 6b + 12$. Then $3a - 5a = -2a$, $-6b + b = -5b$, and the constant is $12$.
+:::
 
 ## Distributing a negative
 When a **negative** number (or a plain minus sign) sits in front of parentheses, it multiplies every term inside, so **every sign inside flips**.

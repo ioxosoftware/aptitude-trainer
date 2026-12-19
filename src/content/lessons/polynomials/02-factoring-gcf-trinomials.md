@@ -3,7 +3,7 @@ id: polynomials-2
 title: Factoring: GCF and trinomials
 unit: polynomials
 order: 2
-minutes: 22
+minutes: 24
 practice: polynomials
 ---
 Factoring is multiplying in reverse: you start with the answer and find what was multiplied to get it. It is the skill behind most quadratic equations on the test, so it is worth getting fast.
@@ -21,6 +21,24 @@ Always try the methods in this order:
 1. Pull out a greatest common factor (GCF), if there is one.
 2. Factor what is left (a trinomial, or a special pattern from the next lesson).
 3. Check by multiplying back.
+
+**Factored means one product.** $x(x + 2) + 3(x + 2)$ is not factored yet, even though it contains parentheses: its last step is an addition. $(x + 3)(x + 2)$ is factored: its last step is a multiplication. On the test, a choice that is still a sum is never the "factored form".
+
+:::example Is $(x - 4)(x + 2)$ the factored form of $x^2 - 2x - 8$?
+Multiply it back with FOIL: $x^2 + 2x - 4x - 8$.
+
+Combine the middle: $2x - 4x = -2x$.
+
+$$x^2 - 2x - 8$$
+
+It matches the original, so yes. If any term had come out different (most often the middle one), the factoring would be wrong.
+:::
+
+:::try Multiply out $(x + 5)(x - 2)$ to see which trinomial it is the factored form of.
+answer: $x^2 + 3x - 10$
+verify: {"kind":"equivalent","expr":"(x + 5)(x - 2)"}
+F: $x^2$. O: $-2x$. I: $5x$. L: $-10$. Middle: $-2x + 5x = 3x$. So $(x + 5)(x - 2)$ is the factored form of $x^2 + 3x - 10$.
+:::
 
 ## Pull out the greatest common factor (GCF)
 The **greatest common factor** is the biggest thing that divides every term: the largest number that goes into all the coefficients, times the lowest power of each letter that appears in every term.

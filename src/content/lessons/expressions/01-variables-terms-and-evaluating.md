@@ -3,7 +3,7 @@ id: expressions-1
 title: Variables, terms, and evaluating
 unit: expressions
 order: 1
-minutes: 17
+minutes: 20
 practice: expressions
 ---
 Algebra is arithmetic with some numbers replaced by letters. This lesson sets up the vocabulary used in the rest of the course and shows you how to plug numbers into an expression without sign mistakes.
@@ -24,6 +24,23 @@ A term's sign belongs to it: the middle term is $-7x$, not $7x$. Signs **inside*
 **Hidden multiplication:** a number next to a letter, or next to parentheses, means multiply. $3x$ means $3 \times x$, $ab$ means $a \times b$, and $2(x + 1)$ means $2 \times (x + 1)$. A variable on its own, like $x$, has a coefficient of 1.
 
 **Translating words:** "5 more than $n$" is $n + 5$. "5 less than $n$" is $n - 5$ (order matters). "Twice $n$" is $2n$. "The product of $a$ and $b$" is $ab$.
+
+| Words | Operation | Example |
+| --- | --- | --- |
+| sum, more than, increased by | $+$ | "$n$ increased by 4" is $n + 4$ |
+| difference, less than, decreased by | $-$ | "6 less than $n$" is $n - 6$ |
+| product, times, twice, of | $\times$ | "twice the sum of $n$ and 1" is $2(n + 1)$ |
+| quotient, divided by, ratio of | $\div$ | "the quotient of $n$ and 4" is $\frac{n}{4}$ |
+
+When the words say "the sum" or "the difference" and then do something to it, the sum or difference needs **parentheses**: "twice the sum of $n$ and 1" doubles the whole sum.
+
+:::example Translate "the quotient of a number $n$ and 4, increased by 9", then list the terms and the constant.
+"The quotient of $n$ and 4" is $\frac{n}{4}$. "Increased by 9" adds 9.
+
+$$\frac{n}{4} + 9$$
+
+Two terms: $\frac{n}{4}$ (its coefficient is $\frac{1}{4}$, since $\frac{n}{4} = \frac{1}{4}n$) and the constant $9$.
+:::
 
 :::try Write "three times a number $n$, decreased by 8" as an expression.
 answer: $3n - 8$
@@ -126,6 +143,24 @@ Top: $2(1) - (-3) = 2 + 3 = 5$. Bottom: $1 + (-3) = -2$. So $\frac{5}{-2} = -\fr
 :::
 
 > **Tip:** A negative divided by a positive (or the other way round) is negative. Put the minus sign in front of the whole fraction: $\frac{5}{-2} = -\frac{5}{2}$.
+
+Powers inside a fraction follow the same habit: substitute in parentheses, finish the top, finish the bottom, then divide. Simplify the final fraction if you can.
+
+:::example Evaluate $\dfrac{x^2 - 2y}{3x + y}$ when $x = -2$ and $y = 3$.
+Top: $(-2)^2 - 2(3) = 4 - 6 = -2$.
+
+Bottom: $3(-2) + 3 = -6 + 3 = -3$.
+
+$$\frac{-2}{-3} = \frac{2}{3}$$
+
+Two negatives divide to a positive.
+:::
+
+:::try Evaluate $\dfrac{a^2 + b^2}{a - b}$ when $a = -1$ and $b = 3$.
+answer: $-\frac{5}{2}$
+verify: {"kind":"evaluate","expr":"(a^2 + b^2)/(a - b)","vars":{"a":-1,"b":3}}
+Top: $(-1)^2 + 3^2 = 1 + 9 = 10$. Bottom: $-1 - 3 = -4$. So $\frac{10}{-4} = -\frac{5}{2}$.
+:::
 
 ## Common mistakes
 | Mistake | Wrong | Right |

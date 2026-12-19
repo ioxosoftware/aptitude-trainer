@@ -3,7 +3,7 @@ id: expressions-3
 title: The exponent rules
 unit: expressions
 order: 3
-minutes: 20
+minutes: 24
 practice: expressions
 ---
 A handful of exponent rules cover a large share of the expression questions on the test. Each rule comes from one idea, counting factors, so you can rebuild any of them if you forget.
@@ -16,6 +16,30 @@ For example, multiply $x^3$ by $x^2$:
 $$x^3 \cdot x^2 = (x \cdot x \cdot x)(x \cdot x) = x^5$$
 
 Three $x$'s and two more $x$'s make five. So the exponents **add**.
+
+Two words first. In $x^3$, the $x$ is the **base** (the thing being multiplied) and the 3 is the **exponent** (how many copies). An exponent belongs only to the base directly in front of it: in $5x^3$ only the $x$ is cubed, and the 5 is a plain coefficient.
+
+The same counting explains the other rules:
+
+- **Dividing** cancels matching factors: $\frac{x^5}{x^2} = \frac{x \cdot x \cdot x \cdot x \cdot x}{x \cdot x}$. Two pairs cancel and three $x$'s are left, so $x^{5-2} = x^3$. The exponents **subtract**.
+- **A power of a power** is copies of copies: $(x^2)^3 = x^2 \cdot x^2 \cdot x^2$, three groups of two $x$'s, which is six $x$'s. The exponents **multiply**: $x^{2 \cdot 3} = x^6$.
+- **A power of a product** repeats every factor: $(2x)^3 = (2x)(2x)(2x) = 2 \cdot 2 \cdot 2 \cdot x \cdot x \cdot x = 8x^3$. The number is cubed too.
+
+:::example Simplify $\dfrac{a^4 \cdot a^3}{a^2}$ by counting factors, then check with the rules.
+Top: $a^4 \cdot a^3$ is four $a$'s and three more, seven $a$'s.
+
+Divide by $a^2$: two of the seven cancel, five are left.
+
+$$\frac{a^4 \cdot a^3}{a^2} = a^5$$
+
+Rules: $a^{4+3} = a^7$, then $a^{7-2} = a^5$. Same answer.
+:::
+
+:::try Write out the factors to find $2^3 \cdot 2^2$, then check with the product rule.
+answer: $32$
+verify: {"kind":"evaluate","expr":"2^3 * 2^2"}
+$(2 \cdot 2 \cdot 2)(2 \cdot 2)$ is five 2's multiplied: $32$. The product rule says $2^{3+2} = 2^5 = 32$. ✓
+:::
 
 > **Tip:** If you forget a rule on the test, write out a small case like $x^2 \cdot x^3$ and count. It takes ten seconds.
 
@@ -91,6 +115,24 @@ $$3a^3 b$$
 answer: $9x^8$
 verify: {"kind":"equivalent","expr":"(-3x^4)^2"}
 $(-3)^2 = 9$ (an even power makes it positive) and $(x^4)^2 = x^8$.
+:::
+
+For a **fraction**, the outside power goes to the top and to the bottom, and to every factor in each.
+
+:::example Simplify $\left(\dfrac{2x}{y^3}\right)^3$.
+Top: $(2x)^3 = 2^3 x^3 = 8x^3$.
+
+Bottom: $(y^3)^3 = y^{9}$.
+
+$$\left(\frac{2x}{y^3}\right)^3 = \frac{8x^3}{y^9}$$
+:::
+
+A **negative** inside the parentheses follows the sign rules: an even power makes it positive, an odd power keeps it negative. $(-2x)^3 = -8x^3$, but $(-2x)^4 = 16x^4$.
+
+:::try Simplify $\left(\dfrac{-a^2}{3b}\right)^3$.
+answer: $-\frac{a^6}{27b^3}$
+verify: {"kind":"equivalent","expr":"(-a^2/(3b))^3"}
+Top: $(-a^2)^3 = (-1)^3 (a^2)^3 = -a^6$ (odd power, stays negative). Bottom: $(3b)^3 = 27b^3$. Result: $-\frac{a^6}{27b^3}$.
 :::
 
 ## Zero and negative exponents
@@ -174,8 +216,34 @@ Flip the fraction to make the exponent positive: $\left(\frac{3}{x^2}\right)^2 =
 | Power of a fraction | $\left(\frac{a}{b}\right)^n = \frac{a^n}{b^n}$ | $\left(\frac{3}{4}\right)^2 = \frac{9}{16}$ |
 | Zero exponent | $x^0 = 1$ (for $x \neq 0$) | $7^0 = 1$ |
 | Negative exponent | $x^{-n} = \frac{1}{x^n}$ (for $x \neq 0$) | $10^{-2} = \frac{1}{100}$ |
+| Fraction exponent (next lesson) | $x^{m/n} = \left(\sqrt[n]{x}\right)^m$ | $8^{2/3} = 4$ |
 
 The rules work only for the **same base**. $x^2 \cdot y^3$ cannot be combined, and neither can a sum: $x^2 + x^3$ is already as simple as it gets.
+
+Most test questions use three or four rules at once. A reliable order:
+
+1. **Powers of parentheses first** (power rule): give the outside exponent to every factor inside.
+2. **Combine the top** and **combine the bottom** (product rule).
+3. **Divide** (quotient rule): numbers by numbers, each letter by itself.
+4. **Clean up:** move any negative exponents across the fraction bar so every exponent is positive.
+
+:::example Simplify $\dfrac{(2x^3)^2 \cdot x^{-4}}{4x}$.
+Step 1, power rule: $(2x^3)^2 = 4x^6$.
+
+Step 2, combine the top: $4x^6 \cdot x^{-4} = 4x^{6 + (-4)} = 4x^2$.
+
+Step 3, divide: $\frac{4x^2}{4x}$. Numbers: $4 \div 4 = 1$. Letters: $x^{2-1} = x$.
+
+$$x$$
+
+Check with $x = 2$: the original is $\frac{(16)^2 \cdot \frac{1}{16}}{8} = \frac{16}{8} = 2$, and the answer is $x = 2$. ✓
+:::
+
+:::try Simplify $\dfrac{(3a^2 b)^2 \cdot a^{-3}}{9b^4}$.
+answer: $\frac{a}{b^2}$
+verify: {"kind":"equivalent","expr":"(3a^2*b)^2*a^(-3)/(9b^4)"}
+Power rule: $(3a^2b)^2 = 9a^4b^2$. Top: $9a^4b^2 \cdot a^{-3} = 9ab^2$. Divide: $9 \div 9 = 1$, $a$ stays, $b^{2-4} = b^{-2}$. Clean up: $\frac{a}{b^2}$.
+:::
 
 > **Trap:** There is no rule for adding powers. $2^3 + 2^3 = 8 + 8 = 16$, which is $2^4$, not $2^6$.
 
