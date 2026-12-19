@@ -56,6 +56,13 @@ describe('course content', () => {
     const errors: string[] = [];
     for (const l of LESSONS) {
       for (const s of [{ title: l.title, blocks: l.intro }, ...l.sections]) {
+        for (const tex of s.title.split('$').filter((_, i) => i % 2 === 1)) {
+          try {
+            katex.renderToString(tex, { throwOnError: true });
+          } catch (e) {
+            errors.push(`${l.id} heading: ${(e as Error).message.slice(0, 120)}`);
+          }
+        }
         for (const b of walk(s.blocks)) {
           const pieces = b.type === 'math' ? [b.tex] : texts(b).flatMap((t) => t.replace(/\\\$/g, '').split('$').filter((_, i) => i % 2 === 1));
           for (const tex of pieces) {

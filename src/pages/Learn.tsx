@@ -5,6 +5,7 @@ import { sectionKey, type Lesson } from '../lib/lessons/parse';
 import { useStore } from '../store/useStore';
 import { ProgressBar, StatusDot } from '../components/Progress';
 import { Card, LinkButton, PageTitle } from '../components/ui';
+import { MathText } from '../components/MathText';
 
 const readCount = (l: Lesson, read: Record<string, string>) => l.sections.filter((s) => read[sectionKey(l.id, s.id)]).length;
 
@@ -28,7 +29,7 @@ export default function Learn() {
           <h2 className="mt-1 text-xl font-bold">{current.title}</h2>
           <p className="text-sm text-slate-600 dark:text-slate-400">
             {UNITS.find((u) => u.id === current.unit)?.title} · {current.minutes} min
-            {nextSection && <> · next: {nextSection.title}</>}
+            {nextSection && <> · next: <MathText text={nextSection.title} /></>}
           </p>
           <LinkButton to={`/learn/${current.id}${nextSection && readCount(current, read) ? `#${nextSection.id}` : ''}`} className="mt-3 w-full">
             {readCount(current, read) ? 'Continue reading' : 'Start lesson'}

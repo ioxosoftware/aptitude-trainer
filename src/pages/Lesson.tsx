@@ -6,6 +6,7 @@ import { TOPIC_LABELS, type MathTopic } from '../data/types';
 import { sectionKey } from '../lib/lessons/parse';
 import { useStore } from '../store/useStore';
 import { LessonBlocks } from '../components/LessonBlocks';
+import { MathText } from '../components/MathText';
 import { ProgressBar } from '../components/Progress';
 import { Button, Card, LinkButton } from '../components/ui';
 
@@ -101,7 +102,7 @@ export default function LessonPage() {
               <li key={s.id} className="flex items-center gap-2">
                 <ReadToggle compact read={r} onToggle={() => toggle(s.id, false)} />
                 <a href={`#${s.id}`} className={`flex-1 py-2 ${r ? 'text-slate-500 dark:text-slate-400' : ''}`}>
-                  {s.title}
+                  <MathText text={s.title} />
                 </a>
               </li>
             );
@@ -122,7 +123,7 @@ export default function LessonPage() {
               <div className="mb-3 flex items-start gap-3">
                 <h2 id={`h-${s.id}`} className="flex-1 text-xl font-bold leading-snug">
                   <span className="mr-2 text-slate-400">{i + 1}.</span>
-                  {s.title}
+                  <MathText text={s.title} />
                 </h2>
                 <ReadToggle compact read={r} onToggle={() => toggle(s.id, false)} />
               </div>
