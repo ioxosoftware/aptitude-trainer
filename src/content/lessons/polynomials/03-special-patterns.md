@@ -3,7 +3,7 @@ id: polynomials-3
 title: Special patterns
 unit: polynomials
 order: 3
-minutes: 13
+minutes: 20
 practice: polynomials
 ---
 A few products show up again and again. If you know them by sight, you can multiply or factor them in one step instead of five, which saves real time on the test.
@@ -34,14 +34,26 @@ $$4x^2 - 25 = (2x + 5)(2x - 5)$$
 
 Sometimes you must pull out a GCF first, or use the pattern twice.
 
-:::example Factor completely $x^4 - 16$
-$x^4 = (x^2)^2$ and $16 = 4^2$, so $x^4 - 16 = (x^2 + 4)(x^2 - 4)$.
+:::example Factor completely $x^4 - 81$
+$x^4 = (x^2)^2$ and $81 = 9^2$, so $x^4 - 81 = (x^2 + 9)(x^2 - 9)$.
 
-$x^2 - 4$ is another difference of squares: $(x + 2)(x - 2)$.
+$x^2 - 9$ is another difference of squares: $(x + 3)(x - 3)$.
 
-$x^2 + 4$ is a **sum** of squares and does not factor.
+$x^2 + 9$ is a **sum** of squares and does not factor.
 
-$$x^4 - 16 = (x^2 + 4)(x + 2)(x - 2)$$
+$$x^4 - 81 = (x^2 + 9)(x + 3)(x - 3)$$
+:::
+
+The "squares" can be whole expressions, not just single terms. The pattern still works if you keep each piece in parentheses.
+
+:::example Factor $(x + 3)^2 - 16$
+$a = x + 3$ and $b = 4$ (since $16 = 4^2$).
+
+$a^2 - b^2 = (a + b)(a - b) = \big((x + 3) + 4\big)\big((x + 3) - 4\big)$.
+
+Simplify inside each one: $(x + 7)(x - 1)$.
+
+Check: $(x + 7)(x - 1) = x^2 + 6x - 7$, and $(x + 3)^2 - 16 = x^2 + 6x + 9 - 16 = x^2 + 6x - 7$. ✓
 :::
 
 > **Trap:** A **sum** of squares such as $x^2 + 9$ does **not** factor into $(x + 3)(x + 3)$ or anything else with whole numbers. Only a minus sign gives the pattern.
@@ -52,10 +64,10 @@ verify: {"kind":"equivalent","expr":"9x^2 - 16"}
 $9x^2 = (3x)^2$ and $16 = 4^2$.
 :::
 
-:::try Factor completely $2x^2 - 18$
-answer: $2(x + 3)(x - 3)$
-verify: {"kind":"equivalent","expr":"2x^2 - 18"}
-Neither term is a perfect square yet, so take out the GCF first: $2(x^2 - 9)$. Then $x^2 - 9 = (x + 3)(x - 3)$.
+:::try Factor completely $3x^2 - 48$
+answer: $3(x + 4)(x - 4)$
+verify: {"kind":"equivalent","expr":"3x^2 - 48"}
+Neither $3x^2$ nor $48$ is a perfect square, so take out the GCF first: $3(x^2 - 16)$. Then $x^2 - 16 = (x + 4)(x - 4)$.
 :::
 
 ## Perfect square trinomials
@@ -121,20 +133,20 @@ $$(x + y)^2 = x^2 + y^2 + 2xy$$
 
 $$(x + y)^2 - (x - y)^2 = 4xy$$
 
-:::example If $x^2 + y^2 = 34$ and $xy = 15$, what is $(x + y)^2$?
+:::example If $x^2 + y^2 = 58$ and $xy = 21$, what is $(x + y)^2$?
 Use $(x + y)^2 = x^2 + y^2 + 2xy$.
 
-Substitute: $34 + 2 \cdot 15 = 34 + 30 = 64$.
+Substitute: $58 + 2 \cdot 21 = 58 + 42 = 100$.
 
 You never needed to know $x$ or $y$ themselves.
 :::
 
 The difference of squares is also a mental-math trick for multiplying two numbers that sit evenly around a round number: $31 \cdot 29 = (30 + 1)(30 - 1) = 900 - 1 = 899$.
 
-:::try If $x + y = 7$ and $xy = 10$, what is $x^2 + y^2$?
-answer: $29$
-verify: {"kind":"evaluate","expr":"7^2 - 2*10"}
-$(x + y)^2 = x^2 + y^2 + 2xy$, so $49 = x^2 + y^2 + 20$, giving $x^2 + y^2 = 29$.
+:::try If $x + y = 8$ and $xy = 15$, what is $x^2 + y^2$?
+answer: $34$
+verify: {"kind":"evaluate","expr":"8^2 - 2*15"}
+$(x + y)^2 = x^2 + y^2 + 2xy$, so $64 = x^2 + y^2 + 30$, giving $x^2 + y^2 = 34$. (Check: $x = 3$, $y = 5$ fit, and $9 + 25 = 34$.)
 :::
 
 :::try Without a calculator, find $52 \times 48$.
@@ -161,6 +173,64 @@ $$3x^3 - 12x = 3x(x + 2)(x - 2)$$
 :::
 
 > **Tip:** Know the perfect squares from $1$ to $144$ cold ($1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144$). Spotting them instantly is what makes these patterns fast.
+
+## Common mistakes
+1. **Squaring a sum term by term.** Wrong: $(x + 5)^2 = x^2 + 25$. Right: $x^2 + 10x + 25$.
+2. **Forgetting the 2 in the middle term.** Wrong: $(x - 4)^2 = x^2 - 4x + 16$. Right: $x^2 - 8x + 16$, because $2 \cdot x \cdot 4 = 8x$.
+3. **Squaring only the letter.** Wrong: $(2x + 3)^2 = 2x^2 + 12x + 9$. Right: $(2x)^2 = 4x^2$, so $4x^2 + 12x + 9$.
+4. **"Factoring" a sum of squares.** Wrong: $x^2 + 16 = (x + 4)(x + 4)$, which multiplies to $x^2 + 8x + 16$. Right: $x^2 + 16$ does not factor.
+5. **Stopping too early.** Not complete: $x^4 - 1 = (x^2 + 1)(x^2 - 1)$. Right: $(x^2 + 1)(x + 1)(x - 1)$.
+
+## Test-level practice
+:::try If $x - y = 4$ and $xy = 6$, what is the value of $x^2 + y^2$?
+- **A.** $4$
+- **B.** $16$
+- **C.** $22$
+- **D.** $28$
+answer: $28$
+verify: {"kind":"evaluate","expr":"4^2 + 2*6"}
+Use the square of a difference: $(x - y)^2 = x^2 - 2xy + y^2$. Substitute: $16 = x^2 + y^2 - 12$. Add $12$: $x^2 + y^2 = 28$ (**D**).
+
+If you chose A, you used $x^2 + y^2 = 16 - 12$; the $-2xy$ moves to the other side as $+12$. If you chose C, you added $xy$ instead of $2xy$. If you chose B, you squared $x - y$ and stopped.
+:::
+
+:::try Factor completely: $5x^3 - 45x$
+- **A.** $5x(x - 3)^2$
+- **B.** $5x(x + 3)(x - 3)$
+- **C.** $(5x^2 + 15x)(x - 3)$
+- **D.** $5x(x^2 - 9)$
+answer: $5x(x + 3)(x - 3)$
+verify: {"kind":"equivalent","expr":"5x^3 - 45x"}
+GCF $5x$: $5x(x^2 - 9)$. Then $x^2 - 9$ is a difference of squares: $(x + 3)(x - 3)$. Answer **B**.
+
+C and D multiply out correctly but are not factored completely. A is $(x - 3)^2$, which gives $x^2 - 6x + 9$, not $x^2 - 9$.
+:::
+
+:::try For what positive value of $k$ is $4x^2 - kx + 25$ a perfect square trinomial?
+- **A.** $10$
+- **B.** $20$
+- **C.** $25$
+- **D.** $100$
+answer: $20$
+verify: {"kind":"evaluate","expr":"2*2*5"}
+$4x^2 = (2x)^2$ and $25 = 5^2$, so it would be $(2x - 5)^2$. The middle term must be $2 \cdot 2x \cdot 5 = 20x$, so $k = 20$ (**B**). Check: $(2x - 5)^2 = 4x^2 - 20x + 25$. ✓
+
+If you chose A, you forgot the $2$ in $2ab$. If you chose D, you multiplied $4 \cdot 25$.
+:::
+
+:::try Which expression is equivalent to $(2x - 3)^2 - (2x + 3)^2$?
+- **A.** $0$
+- **B.** $-24x$
+- **C.** $-12x$
+- **D.** $-24x + 18$
+answer: $-24x$
+verify: {"kind":"equivalent","expr":"(2x - 3)^2 - (2x + 3)^2"}
+$(2x - 3)^2 = 4x^2 - 12x + 9$ and $(2x + 3)^2 = 4x^2 + 12x + 9$. Subtract the whole second one: $4x^2 - 12x + 9 - 4x^2 - 12x - 9 = -24x$ (**B**).
+
+Faster: it is a difference of squares with $a = 2x - 3$, $b = 2x + 3$: $(a + b)(a - b) = (4x)(-6) = -24x$.
+
+If you chose A, you squared each piece separately and got $4x^2 + 9$ both times, so everything cancelled; squaring a binomial always makes a middle term. If you chose C, you used $6x$ for the middle term instead of $12x$. If you chose D, you didn't flip the sign of the last $+9$.
+:::
 
 ## Key takeaways
 - $a^2 - b^2 = (a + b)(a - b)$. Two square terms with a minus.

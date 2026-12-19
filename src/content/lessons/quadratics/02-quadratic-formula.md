@@ -3,7 +3,7 @@ id: quadratics-2
 title: The quadratic formula and the discriminant
 unit: quadratics
 order: 2
-minutes: 14
+minutes: 22
 practice: quadratics
 ---
 Factoring is fast, but many quadratics don't factor with whole numbers. The quadratic formula solves **every** quadratic, and one piece of it, the discriminant, tells you how many solutions there are before you do any more work.
@@ -66,10 +66,24 @@ $$x = 2 \pm \sqrt{3}$$
 
 > **Trap:** $\frac{4 \pm 2\sqrt{3}}{2}$ is **not** $4 \pm \sqrt{3}$. You must divide the $4$ by 2 as well. Every term on top gets divided.
 
-:::try Solve $x^2 + 6x + 4 = 0$
-answer: $x = -3 \pm \sqrt{5}$
-verify: {"kind":"quadraticRoots","a":1,"b":6,"c":4}
-$b^2 - 4ac = 36 - 16 = 20$ and $\sqrt{20} = 2\sqrt{5}$. So $x = \frac{-6 \pm 2\sqrt{5}}{2} = -3 \pm \sqrt{5}$.
+When $a$ is not $1$, the bottom is $2a$, and the top may not divide evenly. Then pull the common factor out of the top and cancel it with the bottom.
+
+:::example Solve $2x^2 + 2x - 1 = 0$
+$a = 2$, $b = 2$, $c = -1$.
+
+Under the root: $2^2 - 4(2)(-1) = 4 + 8 = 12$, and $\sqrt{12} = 2\sqrt{3}$.
+
+$$x = \frac{-2 \pm 2\sqrt{3}}{4}$$
+
+The bottom is $2a = 4$. Both terms on top have a factor $2$, but $4$ does not divide them. Factor out the $2$ on top: $\frac{2(-1 \pm \sqrt{3})}{4}$. Cancel $2$ with $4$:
+
+$$x = \frac{-1 \pm \sqrt{3}}{2}$$
+:::
+
+:::try Solve $x^2 - 2x - 2 = 0$
+answer: $x = 1 \pm \sqrt{3}$
+verify: {"kind":"quadraticRoots","a":1,"b":-2,"c":-2}
+$b^2 - 4ac = 4 - 4(1)(-2) = 4 + 8 = 12$ and $\sqrt{12} = 2\sqrt{3}$. So $x = \frac{2 \pm 2\sqrt{3}}{2} = 1 \pm \sqrt{3}$.
 :::
 
 ## The discriminant: how many solutions
@@ -81,7 +95,7 @@ The part under the root, $b^2 - 4ac$, is called the **discriminant**. You can't 
 | zero | 1 | $\pm 0$ adds nothing, so both answers are the same |
 | negative | 0 | no real square root of a negative |
 
-If the discriminant is a positive **perfect square** ($1, 4, 9, 16, \ldots$), the equation also factors nicely with whole numbers or fractions.
+If $a$, $b$ and $c$ are whole numbers and the discriminant is a **perfect square** ($0, 1, 4, 9, 16, \ldots$), the solutions are whole numbers or fractions, so the equation can be factored. If it is positive but not a perfect square, the two solutions have square roots in them.
 
 :::example How many real solutions does $x^2 + 4x + 7 = 0$ have?
 $b^2 - 4ac = 16 - 4(1)(7) = 16 - 28 = -12$.
@@ -89,16 +103,16 @@ $b^2 - 4ac = 16 - 4(1)(7) = 16 - 28 = -12$.
 Negative, so **no** real solutions.
 :::
 
-:::example For what value of $c$ does $x^2 - 10x + c = 0$ have exactly one solution?
+:::example For what value of $c$ does $x^2 - 12x + c = 0$ have exactly one solution?
 Exactly one solution means the discriminant is zero.
 
-$(-10)^2 - 4(1)(c) = 0$
+$(-12)^2 - 4(1)(c) = 0$
 
-$100 - 4c = 0$
+$144 - 4c = 0$
 
-$c = 25$
+$4c = 144$, so $c = 36$.
 
-Check: $x^2 - 10x + 25 = (x - 5)^2$, a perfect square, with the single solution $x = 5$.
+Check: $x^2 - 12x + 36 = (x - 6)^2$, a perfect square, with the single solution $x = 6$.
 :::
 
 :::try What is the discriminant of $2x^2 - 3x + 5 = 0$?
@@ -114,7 +128,7 @@ Set the discriminant to zero: $64 - 4k = 0$, so $k = 16$. Then $x^2 + 8x + 16 = 
 :::
 
 ## Sum and product of roots shortcut
-Some questions ask only for the **sum** or the **product** of the solutions. You don't need to find the solutions at all:
+Some questions ask only for the **sum** or the **product** of the solutions. You don't need to find the solutions at all (but the equation must be in standard form first):
 
 $$\text{sum} = -\frac{b}{a} \qquad \text{product} = \frac{c}{a}$$
 
@@ -130,26 +144,92 @@ Product: $\frac{3}{2}$.
 
 You can push this further. The squares of the roots can be found from the sum and product, using $r^2 + s^2 = (r + s)^2 - 2rs$.
 
-:::example The solutions of $x^2 - 7x + 10 = 0$ are $r$ and $s$. Find $r^2 + s^2$.
-Sum $= 7$, product $= 10$.
+:::example The solutions of $x^2 - 9x + 14 = 0$ are $r$ and $s$. Find $r^2 + s^2$.
+Sum $= -\frac{-9}{1} = 9$, product $= \frac{14}{1} = 14$.
 
-$r^2 + s^2 = 7^2 - 2(10) = 49 - 20 = 29$.
+Why the formula: $(r + s)^2 = r^2 + 2rs + s^2$, so $r^2 + s^2 = (r + s)^2 - 2rs$.
 
-Check: the roots are $2$ and $5$, and $4 + 25 = 29$. ✓
+$r^2 + s^2 = 9^2 - 2(14) = 81 - 28 = 53$.
+
+Check: the roots are $2$ and $7$, and $4 + 49 = 53$. ✓
 :::
 
-> **Tip:** The sign on the sum is the easy one to miss: sum $= -\frac{b}{a}$. For $x^2 - 7x + 10$, $b = -7$, so the sum is $+7$.
+> **Tip:** The sign on the sum is the easy one to miss: sum $= -\frac{b}{a}$. For $x^2 - 9x + 14$, $b = -9$, so the sum is $+9$.
 
-:::try What is the product of the solutions of $3x^2 + 5x - 12 = 0$?
-answer: $-4$
-verify: {"kind":"evaluate","expr":"-12/3"}
-Product $= \frac{c}{a} = \frac{-12}{3} = -4$.
+:::try What is the product of the solutions of $2x^2 + 7x - 10 = 0$?
+answer: $-5$
+verify: {"kind":"evaluate","expr":"-10/2"}
+Product $= \frac{c}{a} = \frac{-10}{2} = -5$. The roots themselves are messy (the discriminant, $49 + 80 = 129$, is not a perfect square), which is exactly why the shortcut helps.
 :::
 
 :::try What is the sum of the solutions of $4x^2 - 12x - 7 = 0$?
 answer: $3$
 verify: {"kind":"evaluate","expr":"-(-12)/4"}
 Sum $= -\frac{b}{a} = -\frac{-12}{4} = 3$. (The actual roots are $\frac{7}{2}$ and $-\frac{1}{2}$, which do add to $3$.)
+:::
+
+## Common mistakes
+1. **Reading $a$, $b$, $c$ before standard form.** Wrong: for $x^2 = 3x + 4$, "$b = 3$, $c = 4$." Right: $x^2 - 3x - 4 = 0$, so $b = -3$ and $c = -4$.
+2. **Botching $-b$ when $b$ is negative.** Wrong: $b = -6$, so $-b = -6$. Right: $-b = -(-6) = 6$.
+3. **Squaring a negative wrong.** Wrong: $b = -5$, so $b^2 = -25$. Right: $(-5)^2 = 25$. $b^2$ is never negative.
+4. **Dividing only part of the top.** Wrong: $\frac{6 \pm 4\sqrt{2}}{2} = 3 \pm 4\sqrt{2}$. Right: $3 \pm 2\sqrt{2}$.
+5. **Using $2$ instead of $2a$ on the bottom.** Wrong: for $3x^2 + \ldots$, dividing by $2$. Right: the bottom is $2a = 6$.
+
+## Test-level practice
+:::try Use the quadratic formula to solve $3x^2 - 6x - 1 = 0$.
+- **A.** $x = 1 \pm \frac{2\sqrt{3}}{3}$
+- **B.** $x = 1 \pm 4\sqrt{3}$
+- **C.** $x = -1 \pm \frac{2\sqrt{3}}{3}$
+- **D.** $x = 6 \pm 4\sqrt{3}$
+answer: $x = 1 \pm \frac{2\sqrt{3}}{3}$
+verify: {"kind":"quadraticRoots","a":3,"b":-6,"c":-1}
+$a = 3$, $b = -6$, $c = -1$. Discriminant: $36 - 4(3)(-1) = 36 + 12 = 48$. $\sqrt{48} = \sqrt{16 \cdot 3} = 4\sqrt{3}$.
+
+$x = \frac{6 \pm 4\sqrt{3}}{6}$. Split into two fractions: $\frac{6}{6} \pm \frac{4\sqrt{3}}{6} = 1 \pm \frac{2\sqrt{3}}{3}$ (**A**).
+
+If you chose B, you divided only the $6$ by $6$. If you chose C, you used $b$ instead of $-b$. If you chose D, you never divided by $2a$.
+
+Shortcut: the two roots are centered at $-\frac{b}{2a} = 1$, which rules out C and D at once.
+:::
+
+:::try The equation $x^2 + kx + 9 = 0$, where $k > 0$, has exactly one real solution. What is that solution?
+- **A.** $x = -3$
+- **B.** $x = 3$
+- **C.** $x = 6$
+- **D.** $x = -6$
+answer: $x = -3$
+verify: {"kind":"quadraticRoots","a":1,"b":6,"c":9}
+One solution means the discriminant is $0$: $k^2 - 4(1)(9) = 0$, so $k^2 = 36$ and $k = 6$ (positive). The equation is $x^2 + 6x + 9 = (x + 3)^2 = 0$, so $x = -3$ (**A**).
+
+If you chose C, you answered with $k$, not the solution. If you chose B, you forgot that $(x + 3) = 0$ means $x = -3$.
+:::
+
+:::try The solutions of $x^2 - 6x + 4 = 0$ are $r$ and $s$. What is the value of $r^2 + s^2$?
+- **A.** $20$
+- **B.** $28$
+- **C.** $32$
+- **D.** $44$
+answer: $28$
+verify: {"kind":"evaluate","expr":"6^2 - 2*4"}
+The roots ($3 \pm \sqrt{5}$) are messy, so use the shortcut. Sum $= -\frac{-6}{1} = 6$, product $= 4$.
+
+$r^2 + s^2 = (r + s)^2 - 2rs = 36 - 8 = 28$ (**B**).
+
+If you chose D, you added $2rs$ instead of subtracting it. If you chose C, you subtracted $rs$ only once. If you chose A, you used $(r + s)^2 - 4rs$, which is $(r - s)^2$.
+:::
+
+:::try What is the positive solution of $x^2 + 4x - 1 = 0$?
+- **A.** $-2 + \sqrt{5}$
+- **B.** $2 + \sqrt{5}$
+- **C.** $-4 + 2\sqrt{5}$
+- **D.** $-2 + 2\sqrt{5}$
+answer: $-2 + \sqrt{5}$
+verify: {"kind":"evaluate","expr":"-2 + sqrt(5)"}
+Discriminant: $16 - 4(1)(-1) = 20$, and $\sqrt{20} = 2\sqrt{5}$. $x = \frac{-4 \pm 2\sqrt{5}}{2} = -2 \pm \sqrt{5}$.
+
+Which is positive? $\sqrt{5}$ is a bit more than $2$ (since $\sqrt{4} = 2$), so $-2 + \sqrt{5}$ is a small positive number and $-2 - \sqrt{5}$ is negative. Answer **A**.
+
+If you chose B, you dropped the minus in $-b$. If you chose C, you forgot to divide by $2$. If you chose D, you divided only the $-4$.
 :::
 
 ## Key takeaways

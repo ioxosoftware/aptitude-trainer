@@ -3,7 +3,7 @@ id: series-2
 title: Series traps and harder patterns
 unit: series
 order: 2
-minutes: 12
+minutes: 19
 practice: series
 ---
 The harder series questions combine two simple steps or hide the pattern one level down. This lesson covers those patterns, the traps the test sets, and how to use the answer choices to save time.
@@ -26,18 +26,20 @@ Rule: $\times 2, +1$. Check: $7 \times 2 + 1 = 15$ ✓, $15 \times 2 + 1 = 31$ �
 Next: $63 \times 2 + 1 = 127$.
 :::
 
-:::example What comes next? $1, 2, 5, 14, 41, \ ?$
-The ratios creep up toward 3 ($2$, then $2.5$, then $2.8$). Try $1 \times 3 = 3$; the next term is $2$, so subtract $1$.
+:::example What comes next? $1, 4, 13, 40, 121, \ ?$
+The ratios settle toward 3 ($4$, then about $3.25$, $3.08$, $3.03$). Try $1 \times 3 = 3$; the next term is $4$, so add $1$.
 
-Rule: $\times 3, -1$. Check: $2 \cdot 3 - 1 = 5$ ✓, $5 \cdot 3 - 1 = 14$ ✓, $14 \cdot 3 - 1 = 41$ ✓.
+Rule: $\times 3, +1$. Check: $4 \cdot 3 + 1 = 13$ ✓, $13 \cdot 3 + 1 = 40$ ✓, $40 \cdot 3 + 1 = 121$ ✓.
 
-Next: $41 \times 3 - 1 = 122$.
+Next: $121 \times 3 + 1 = 363 + 1 = 364$.
 :::
 
-:::try What comes next? $2, 3, 5, 9, 17, \ ?$
-answer: $33$
-verify: {"kind":"series","terms":[2,3,5,9,17]}
-Rule: $\times 2, -1$. $2 \cdot 2 - 1 = 3$, $3 \cdot 2 - 1 = 5$, $5 \cdot 2 - 1 = 9$, $9 \cdot 2 - 1 = 17$. Next: $17 \cdot 2 - 1 = 33$.
+> **Trap:** The order matters. "$\times 2$, then $+1$" turns $3$ into $7$; "$+1$, then $\times 2$" turns $3$ into $8$. Test your rule on the actual numbers, in the order you wrote it.
+
+:::try What comes next? $3, 5, 9, 17, 33, \ ?$
+answer: $65$
+verify: {"kind":"series","terms":[3,5,9,17,33]}
+Rule: $\times 2, -1$. $3 \cdot 2 - 1 = 5$, $5 \cdot 2 - 1 = 9$, $9 \cdot 2 - 1 = 17$, $17 \cdot 2 - 1 = 33$. Next: $33 \cdot 2 - 1 = 65$.
 :::
 
 ## When the differences double
@@ -131,10 +133,68 @@ Answer: C) $127$.
 
 > **Tip:** Give a series question about 90 seconds at most. If no rule has appeared, eliminate what you can, guess, and move on. There's no penalty for a wrong answer.
 
-:::try What comes next? $2, 6, 12, 20, 30$: A) $40$ B) $42$ C) $45$ D) $60$
-answer: $42$
-verify: {"kind":"series","terms":[2,6,12,20,30]}
-Differences: $4, 6, 8, 10$, so the next is $12$: $30 + 12 = 42$ (choice B). These are also $1 \cdot 2, 2 \cdot 3, 3 \cdot 4, 4 \cdot 5, 5 \cdot 6$, and $6 \cdot 7 = 42$. Choice D, $60$, is the "doubling" trap.
+:::try What comes next? $3, 8, 15, 24, 35$: A) $46$ B) $48$ C) $50$ D) $70$
+answer: $48$
+verify: {"kind":"series","terms":[3,8,15,24,35]}
+Differences: $5, 7, 9, 11$, so the next is $13$: $35 + 13 = 48$ (choice B). These are also $1 \cdot 3, 2 \cdot 4, 3 \cdot 5, 4 \cdot 6, 5 \cdot 7$, and $6 \cdot 8 = 48$. Choice D, $70$, is the "doubling" trap. Odd/even doesn't help here, since the terms alternate odd and even.
+:::
+
+## Common mistakes
+1. **Committing to a rule from the first three terms.** $2, 4, 8, 14$: doubling fits $2, 4, 8$ but not $14$. Check every step.
+2. **Writing the two operations in the wrong order.** For $3, 7, 15$: "$\times 2, +1$" works; "$+1, \times 2$" gives $8$, not $7$.
+3. **Checking only one side of a gap.** In $5, 9, \ ?, 33, 65$, the number $17$ must come from $9$ **and** lead to $33$. A guess like $13$ (adding $4$ again) fails on the far side: $13 \times 2 - 1 = 25$, not $33$.
+4. **Arithmetic slips on big numbers.** Break them up: $121 \times 3 = 300 + 60 + 3 = 363$.
+5. **Spending too long.** If no rule appears in about 90 seconds, eliminate by odd/even, size and sign, then guess.
+
+## Test-level practice
+:::try What number comes next? $4, 10, 28, 82, \ ?$
+- **A.** $162$
+- **B.** $240$
+- **C.** $244$
+- **D.** $246$
+answer: $244$
+verify: {"kind":"series","terms":[4,10,28,82]}
+Ratios are a bit under $3$. Try $\times 3$: $4 \cdot 3 = 12$, and the next term is $10$, so subtract $2$. Rule: $\times 3, -2$. Check: $10 \cdot 3 - 2 = 28$ ✓, $28 \cdot 3 - 2 = 82$ ✓. Next: $82 \cdot 3 - 2 = 246 - 2 = 244$ (**C**).
+
+Other view: differences $6, 18, 54$ triple, so the next is $162$, and $82 + 162 = 244$. If you chose A, you gave that difference instead of the term. If you chose D, you forgot the $-2$.
+:::
+
+:::try Which number goes in the blank? $3, 4, 7, \ ?, 19, 28$
+- **A.** $10$
+- **B.** $11$
+- **C.** $12$
+- **D.** $13$
+answer: $12$
+verify: {"kind":"evaluate","expr":"7 + 5"}
+Visible differences: $4 - 3 = 1$, $7 - 4 = 3$, and at the end $28 - 19 = 9$. Odd numbers going up by $2$: $1, 3, 5, 7, 9$. So the blank is $7 + 5 = 12$, and check the far side: $12 + 7 = 19$ ✓ (**C**).
+
+If you chose A, you assumed the difference stays $3$; then $10 \to 19$ would be $+9$, which breaks the pattern.
+:::
+
+:::try What number comes next? $5, 6, 10, 19, 35, \ ?$
+- **A.** $51$
+- **B.** $67$
+- **C.** $60$
+- **D.** $70$
+answer: $60$
+verify: {"kind":"series","terms":[5,6,10,19,35]}
+Differences: $1, 4, 9, 16$. These are the squares $1^2, 2^2, 3^2, 4^2$, so the next difference is $5^2 = 25$: $35 + 25 = 60$ (**C**).
+
+If you chose A, you repeated the last difference ($+16$). If you chose B, you doubled the last difference ($16 \to 32$) instead of continuing the squares. If you chose D, you doubled $35$.
+:::
+
+:::try What number comes next? $1, -1, 5, -13, 41, \ ?$
+- **A.** $-121$
+- **B.** $121$
+- **C.** $-123$
+- **D.** $125$
+answer: $-121$
+verify: {"kind":"series","terms":[1,-1,5,-13,41]}
+Signs alternate, so the multiplier is negative, and the next term must be negative: B and D are out.
+
+Sizes grow by about $3$ each time. Try $\times(-3)$: $1 \cdot (-3) = -3$, and the next term is $-1$, so add $2$. Rule: $\times(-3), +2$. Check: $-1 \cdot (-3) + 2 = 5$ ✓, $5 \cdot (-3) + 2 = -13$ ✓, $-13 \cdot (-3) + 2 = 41$ ✓.
+
+Next: $41 \cdot (-3) + 2 = -123 + 2 = -121$ (**A**). If you chose C, you forgot the $+2$.
 :::
 
 ## Key takeaways

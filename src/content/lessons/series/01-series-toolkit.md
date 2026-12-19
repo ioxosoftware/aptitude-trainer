@@ -3,7 +3,7 @@ id: series-1
 title: Number series: the toolkit
 unit: series
 order: 1
-minutes: 14
+minutes: 21
 practice: series
 ---
 A number series question shows a list of numbers and asks what comes next. There are only a handful of patterns the test uses, and a fixed order of checks finds almost all of them in under a minute.
@@ -43,10 +43,12 @@ Those go up by 2 each time, so the next difference is $+10$.
 Next: $23 + 10 = 33$.
 :::
 
-:::try What comes next? $2, 5, 10, 17, 26, \ ?$
-answer: $37$
-verify: {"kind":"series","terms":[2,5,10,17,26]}
-Differences: $+3, +5, +7, +9$. Next difference $+11$, so $26 + 11 = 37$. (These are also $1^2 + 1, 2^2 + 1, 3^2 + 1, \ldots$, and $6^2 + 1 = 37$.)
+A series going **down** works the same way; the differences are just negative. $50, 44, 39, 35, 32$ has differences $-6, -5, -4, -3$, which go up by $1$ each time, so the next difference is $-2$ and the next term is $30$.
+
+:::try What comes next? $1, 4, 11, 22, 37, \ ?$
+answer: $56$
+verify: {"kind":"series","terms":[1,4,11,22,37]}
+Differences: $+3, +7, +11, +15$. Those go up by $4$ each time, so the next difference is $+19$: $37 + 19 = 56$.
 :::
 
 ## Ratios: multiplying and dividing
@@ -70,10 +72,10 @@ Next: $16 \cdot (-2) = -32$.
 
 > **Tip:** Signs flipping back and forth almost always means multiplying by a negative number.
 
-:::try What comes next? $2, 6, 18, 54, 162, \ ?$
-answer: $486$
-verify: {"kind":"series","terms":[2,6,18,54,162]}
-Each term is $\times 3$. $162 \times 3 = 486$ (think $160 \times 3 = 480$, plus $2 \times 3 = 6$).
+:::try What comes next? $4, 12, 36, 108, \ ?$
+answer: $324$
+verify: {"kind":"series","terms":[4,12,36,108]}
+$12 \div 4 = 3$, $36 \div 12 = 3$, $108 \div 36 = 3$. The rule is $\times 3$: $108 \times 3 = 324$ (think $100 \times 3 = 300$, plus $8 \times 3 = 24$).
 :::
 
 ## Two patterns at once
@@ -99,10 +101,10 @@ The missing term is the 7th, an odd position, so it continues $2, 4, 6$: next is
 
 > **Tip:** Count which position the "?" is in. For an interleaved series, you only need the rule of the series that the "?" belongs to.
 
-:::try What comes next? $3, 4, 8, 9, 18, 19, \ ?$
-answer: $38$
-verify: {"kind":"series","terms":[3,4,8,9,18,19]}
-Steps alternate: $+1$, $\times 2$, $+1$, $\times 2$, $+1$. The next step is $\times 2$: $19 \times 2 = 38$.
+:::try What comes next? $4, 8, 5, 10, 7, 14, \ ?$
+answer: $11$
+verify: {"kind":"series","terms":[4,8,5,10,7,14]}
+Steps alternate: $\times 2$, $-3$, $\times 2$, $-3$, $\times 2$. The next step is $-3$: $14 - 3 = 11$. (The trap answer is $28$, which doubles twice in a row.)
 :::
 
 :::try What comes next? $5, 30, 7, 25, 9, 20, \ ?$
@@ -134,16 +136,90 @@ Next: $18 + 29 = 47$.
 
 > **Tip:** Squares also show up as differences: $1, 4, 9, 16$ has differences $3, 5, 7$ (the odd numbers). So the differences check from step 1 finds squares too.
 
-:::try What comes next? $2, 5, 7, 12, 19, \ ?$
-answer: $31$
-verify: {"kind":"series","terms":[2,5,7,12,19]}
-Each term is the sum of the two before it: $2 + 5 = 7$, $5 + 7 = 12$, $7 + 12 = 19$. Next: $12 + 19 = 31$.
+:::try What comes next? $1, 4, 5, 9, 14, 23, \ ?$
+answer: $37$
+verify: {"kind":"series","terms":[1,4,5,9,14,23]}
+Each term is the sum of the two before it: $1 + 4 = 5$, $4 + 5 = 9$, $5 + 9 = 14$, $9 + 14 = 23$. Next: $14 + 23 = 37$.
+:::
+
+Harder questions use a family **with a twist**: each term is a square or cube plus or minus a small number. If the terms sit just above or below the squares or cubes, write the family underneath and compare.
+
+:::example What comes next? $0, 7, 26, 63, 124, \ ?$
+Write the cubes underneath: $1, 8, 27, 64, 125$.
+
+Each term is exactly $1$ less than a cube: $n^3 - 1$.
+
+The next cube is $6^3 = 216$, so the next term is $215$.
+:::
+
+> **Tip:** The differences here ($7, 19, 37, 61$) don't settle until the third level, which is slow. When terms grow fast but not by a fixed ratio, compare them to the squares or cubes first.
+
+:::try What comes next? $2, 9, 28, 65, 126, \ ?$
+answer: $217$
+verify: {"kind":"series","terms":[2,9,28,65,126]}
+Compare with the cubes $1, 8, 27, 64, 125$: each term is one **more** than a cube, $n^3 + 1$. Next: $6^3 + 1 = 216 + 1 = 217$.
 :::
 
 :::try What comes next? $7, 11, 13, 17, 19, \ ?$
 answer: $23$
 verify: {"kind":"series","terms":[7,11,13,17,19]}
 These are consecutive primes. The next prime after 19 is 23 (20, 21 and 22 all have other factors).
+:::
+
+## Common mistakes
+1. **Subtracting backwards.** The difference is later minus earlier. For $20, 17, 14$ the differences are $-3$, not $+3$; get this wrong and you'll predict $17$ instead of $11$.
+2. **Continuing the wrong strand.** In $2, 20, 4, 17, 6, 14, \ ?$ the "?" is the 7th term, so it follows $2, 4, 6$ (answer $8$), not $20, 17, 14$ (which would give $11$).
+3. **Breaking the rhythm of alternating steps.** In $\times 2, +3, \times 2, +3$, if the last step shown was $\times 2$, the next one is $+3$. Doing the same step twice is the classic trap answer.
+4. **Trusting the first two or three terms.** $2, 4, 8$ might be doubling, or differences $+2, +4, +6$ (next $14$). Only the full list decides.
+5. **Prime slips.** $1$ is not prime, and odd numbers like $9$, $15$, $21$, $25$, $27$ are not prime. After $23$ comes $29$.
+
+## Test-level practice
+:::try What number comes next? $7, 10, 16, 25, 37, \ ?$
+- **A.** $49$
+- **B.** $50$
+- **C.** $52$
+- **D.** $74$
+answer: $52$
+verify: {"kind":"series","terms":[7,10,16,25,37]}
+Differences: $3, 6, 9, 12$. They go up by $3$, so the next difference is $15$: $37 + 15 = 52$ (**C**).
+
+If you chose A, you repeated the last difference ($+12$). If you chose D, you doubled $37$; check doubling on the first step: $7 \times 2 = 14$, not $10$.
+:::
+
+:::try What number comes next? $64, 2, 32, 5, 16, 8, \ ?$
+- **A.** $4$
+- **B.** $8$
+- **C.** $11$
+- **D.** $12$
+answer: $8$
+verify: {"kind":"series","terms":[64,2,32,5,16,8]}
+Big and small numbers alternate, so split it. Odd positions: $64, 32, 16$ (halving). Even positions: $2, 5, 8$ (adding $3$). The "?" is the 7th term, an odd position: $16 \div 2 = 8$ (**B**).
+
+If you chose C, you continued the even strand. If you chose A, you halved $8$, the last number shown, instead of $16$.
+:::
+
+:::try What number comes next? $2, 5, 11, 23, 47, \ ?$
+- **A.** $71$
+- **B.** $94$
+- **C.** $95$
+- **D.** $96$
+answer: $95$
+verify: {"kind":"series","terms":[2,5,11,23,47]}
+Each term is about double the one before. Rule: $\times 2, +1$. Check every step: $2 \cdot 2 + 1 = 5$, $5 \cdot 2 + 1 = 11$, $11 \cdot 2 + 1 = 23$, $23 \cdot 2 + 1 = 47$. Next: $47 \cdot 2 + 1 = 95$ (**C**).
+
+Also: the differences $3, 6, 12, 24$ double, so the next is $48$ and $47 + 48 = 95$. Every term is odd, which rules out $94$ and $96$ at a glance. A repeats the last difference.
+:::
+
+:::try What number comes next? $1, 3, 4, 12, 13, 39, 40, \ ?$
+- **A.** $41$
+- **B.** $80$
+- **C.** $120$
+- **D.** $121$
+answer: $120$
+verify: {"kind":"series","terms":[1,3,4,12,13,39,40]}
+Steps: $\times 3$, $+1$, $\times 3$, $+1$, $\times 3$, $+1$. The last step shown was $+1$, so the next is $\times 3$: $40 \times 3 = 120$ (**C**).
+
+If you chose A, you did $+1$ twice in a row. If you chose D, you did both steps at once. If you chose B, you doubled instead of tripling.
 :::
 
 ## Key takeaways

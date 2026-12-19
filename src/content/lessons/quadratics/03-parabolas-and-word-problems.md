@@ -3,7 +3,7 @@ id: quadratics-3
 title: Parabolas, vertex, and word problems
 unit: quadratics
 order: 3
-minutes: 14
+minutes: 22
 practice: quadratics
 ---
 The graph of a quadratic is a U-shaped curve called a parabola. Its turning point answers every "maximum" and "minimum" question, and real-world quadratics (thrown balls, areas) are solved with the same tools you already have.
@@ -25,7 +25,7 @@ The $x$-coordinate of the vertex is
 
 $$x = -\frac{b}{2a}$$
 
-Why: the vertex sits exactly halfway between the two roots, because the parabola is symmetric. The roots add up to $-\frac{b}{a}$ (from the last lesson), so halfway is half of that: $-\frac{b}{2a}$.
+Why: the vertex sits exactly halfway between the two roots, because the parabola is symmetric. The roots add up to $-\frac{b}{a}$ (from the last lesson), so halfway is half of that: $-\frac{b}{2a}$. (The formula works even for a parabola that never crosses the $x$-axis.)
 
 To get the **minimum or maximum value**, which is the $y$-coordinate, plug that $x$ back into the equation.
 
@@ -43,10 +43,20 @@ Some equations are already in **vertex form**, $y = a(x - h)^2 + k$. Then the ve
 
 > **Trap:** In vertex form the sign of $h$ flips: $y = (x + 2)^2 - 1$ has vertex $(-2, -1)$, not $(2, -1)$.
 
-:::try What is the minimum value of $y = x^2 + 8x + 10$?
-answer: $-6$
-verify: {"kind":"evaluate","expr":"x^2 + 8x + 10","vars":{"x":-4}}
-$x = -\frac{8}{2} = -4$. Then $y = 16 - 32 + 10 = -6$.
+:::example Find the vertex and the maximum value of $y = -2(x + 1)^2 + 7$.
+Rewrite the inside to match $x - h$: $x + 1 = x - (-1)$, so $h = -1$. And $k = 7$.
+
+Vertex: $(-1, 7)$.
+
+$a = -2$ is negative, so the parabola opens down and the vertex is the **highest** point. The maximum value is $7$.
+
+Why: $-2(x + 1)^2$ is never positive, so $y$ can never be more than $7$; it equals $7$ only at $x = -1$.
+:::
+
+:::try What is the minimum value of $y = x^2 - 10x + 18$?
+answer: $-7$
+verify: {"kind":"evaluate","expr":"x^2 - 10x + 18","vars":{"x":5}}
+$x = -\frac{-10}{2(1)} = 5$. Then $y = 25 - 50 + 18 = -7$.
 :::
 
 :::try What is the maximum value of $y = -x^2 + 6x - 5$?
@@ -124,18 +134,98 @@ $(n + 12)(n - 11) = 0$, so $n = -12$ or $n = 11$.
 "Positive" rules out $-12$. The answer is $11$ (and $11 \times 12 = 132$ ✓).
 :::
 
+Sometimes the problem gives two facts about the rectangle instead of a relationship. Turn one fact into an expression for the other side.
+
+:::example A rectangle has a perimeter of 26 meters and an area of 40 square meters. How long is its longer side?
+Perimeter: $2(L + W) = 26$, so $L + W = 13$ and $L = 13 - W$.
+
+Area: $W(13 - W) = 40$.
+
+Expand: $13W - W^2 = 40$. Move everything to one side: $W^2 - 13W + 40 = 0$.
+
+Product $40$, sum $-13$: $-5$ and $-8$. So $(W - 5)(W - 8) = 0$ and $W = 5$ or $W = 8$.
+
+The two answers are the two sides: $5$ and $8$ (check: $5 + 8 = 13$, $5 \times 8 = 40$). The longer side is $8$ meters.
+:::
+
 > **Trap:** The negative root is often sitting in the answer choices, or the test offers the **other** dimension (the length when it asked for the width). Re-read what the question asked for before you pick.
 
-:::try A cabinet top's length is 2 inches more than twice its width. Its area is 60 square inches. What is its length, in inches?
-answer: $12$
-verify: {"kind":"evaluate","expr":"2*((-1 + sqrt(1 + 120))/2) + 2"}
-$w(2w + 2) = 60$, so $2w^2 + 2w - 60 = 0$. Divide by 2: $w^2 + w - 30 = 0$, so $(w + 6)(w - 5) = 0$ and $w = 5$. The length is $2(5) + 2 = 12$.
+:::try A garden's length is 3 meters less than twice its width. Its area is 54 square meters. What is its length, in meters?
+answer: $9$
+verify: {"kind":"evaluate","expr":"2*((3 + sqrt(9 + 432))/4) - 3"}
+$w(2w - 3) = 54$, so $2w^2 - 3w - 54 = 0$. AC: $2 \cdot (-54) = -108$; product $-108$, sum $-3$: $-12$ and $9$. Split: $2w^2 - 12w + 9w - 54 = 2w(w - 6) + 9(w - 6) = (2w + 9)(w - 6)$. So $w = 6$ (the other root, $-\frac{9}{2}$, is negative). The question asks for the **length**: $2(6) - 3 = 9$. Check: $6 \times 9 = 54$. ✓
 :::
 
 :::try When each side of a square is increased by 3 inches, the new area is 64 square inches. What was the original side length?
 answer: $5$
 verify: {"kind":"evaluate","expr":"sqrt(64) - 3"}
 $(s + 3)^2 = 64$, so $s + 3 = \pm 8$. That gives $s = 5$ or $s = -11$. A length can't be negative, so $s = 5$.
+:::
+
+## Common mistakes
+1. **Dropping the minus in the vertex formula.** Wrong: $y = x^2 - 6x + 2$ has vertex at $x = \frac{-6}{2} = -3$. Right: $x = -\frac{-6}{2} = 3$.
+2. **Keeping the sign of $h$ in vertex form.** Wrong: $y = (x - 4)^2 + 1$ has vertex $(-4, 1)$. Right: $(4, 1)$.
+3. **Answering the wrong coordinate.** "What is the maximum height?" wants the $y$-value (the height), not the time $t$ when it happens. "When is it highest?" wants $t$.
+4. **Keeping an impossible root.** A width of $-8$ or a time of $-1$ second is not an answer; throw it out.
+5. **Answering the other dimension.** If you solved for the width but the question asked for the length, one more step remains.
+
+## Test-level practice
+:::try A ball is thrown upward from a platform. Its height in feet after $t$ seconds is $h = -16t^2 + 48t + 6$. What is the greatest height the ball reaches, in feet?
+- **A.** $1.5$
+- **B.** $36$
+- **C.** $42$
+- **D.** $78$
+answer: $42$
+verify: {"kind":"evaluate","expr":"-16t^2 + 48t + 6","vars":{"t":1.5}}
+Vertex time: $t = -\frac{48}{2(-16)} = \frac{48}{32} = 1.5$ seconds.
+
+Height then: $(1.5)^2 = 2.25$, and $-16 \cdot 2.25 = -36$. So $h = -36 + 48(1.5) + 6 = -36 + 72 + 6 = 42$ feet (**C**).
+
+If you chose A, you gave the time, not the height. If you chose D, you left out the $-16t^2$ term. If you chose B, you forgot the starting height of $6$.
+:::
+
+:::try A rectangular metal sheet is 10 inches by 6 inches. A strip $x$ inches wide is cut off one long side and a strip $x$ inches wide is cut off one short side, leaving a rectangle of $(10 - x)$ by $(6 - x)$ inches with area 32 square inches. What is $x$?
+- **A.** $2$
+- **B.** $4$
+- **C.** $8$
+- **D.** $14$
+answer: $2$
+verify: {"kind":"evaluate","expr":"(16 - sqrt(256 - 112))/2"}
+$(10 - x)(6 - x) = 32$. Expand: $60 - 10x - 6x + x^2 = 32$, so $x^2 - 16x + 28 = 0$.
+
+Product $28$, sum $-16$: $-2$ and $-14$. $(x - 2)(x - 14) = 0$, so $x = 2$ or $x = 14$.
+
+You can't cut a 14-inch strip from a 6-inch side, so $x = 2$ (**A**). Check: $8 \times 4 = 32$. ✓
+
+If you chose D, you kept the root that is impossible here.
+:::
+
+:::try What is the maximum value of $y = -3x^2 + 12x - 5$?
+- **A.** $2$
+- **B.** $7$
+- **C.** $-5$
+- **D.** $31$
+answer: $7$
+verify: {"kind":"evaluate","expr":"-3x^2 + 12x - 5","vars":{"x":2}}
+$a = -3$, so the parabola opens down and has a maximum. Vertex: $x = -\frac{12}{2(-3)} = 2$.
+
+$y = -3(2)^2 + 12(2) - 5 = -12 + 24 - 5 = 7$ (**B**).
+
+If you chose A, you stopped at the $x$-coordinate. If you chose D, you computed $-3(2)^2$ as $+12$; the square happens first, then the $-3$. If you chose C, you gave the $y$-intercept.
+:::
+
+:::try A shop's daily profit, in dollars, is $P = -2x^2 + 40x - 150$, where $x$ is the price of its item in dollars. What is the greatest daily profit the shop can make?
+- **A.** \$10
+- **B.** \$50
+- **C.** \$150
+- **D.** \$250
+answer: $50$
+verify: {"kind":"evaluate","expr":"-2x^2 + 40x - 150","vars":{"x":10}}
+Profit is greatest at the vertex: $x = -\frac{40}{2(-2)} = 10$.
+
+$P = -2(100) + 40(10) - 150 = -200 + 400 - 150 = 50$. The greatest profit is \$50 (**B**).
+
+If you chose A, you gave the best price, not the profit. If you chose D, you dropped the $-2x^2$ term.
 :::
 
 ## Key takeaways

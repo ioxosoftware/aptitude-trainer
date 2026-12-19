@@ -3,7 +3,7 @@ id: polynomials-2
 title: Factoring: GCF and trinomials
 unit: polynomials
 order: 2
-minutes: 15
+minutes: 22
 practice: polynomials
 ---
 Factoring is multiplying in reverse: you start with the answer and find what was multiplied to get it. It is the skill behind most quadratic equations on the test, so it is worth getting fast.
@@ -77,7 +77,7 @@ The signs tell you where to look:
 | --- | --- | --- |
 | $+$ | $+$ | both positive |
 | $+$ | $-$ | both negative |
-| $-$ | either | one positive, one negative; the bigger one has the sign of $b$ |
+| $-$ | either | one positive, one negative; the one with the bigger size has the sign of $b$ |
 
 :::example Factor $x^2 + 7x + 12$
 Need: multiply to $12$, add to $7$. Both positive.
@@ -97,7 +97,9 @@ Make the bigger one negative: $-6$ and $+5$. Check: $-6 \cdot 5 = -30$, $-6 + 5 
 $$(x - 6)(x + 5)$$
 :::
 
-> **Tip:** List factor pairs of $c$ starting from $1$. When $c$ is negative, you want the pair whose **difference** is $b$; when $c$ is positive, the pair whose **sum** is $b$.
+> **Tip:** List factor pairs of $c$ starting from $1$. When $c$ is positive, you want the pair whose **sum** is the size of $b$. When $c$ is negative, you want the pair whose **difference** is the size of $b$ (ignore its sign at first), then give the signs using the table.
+
+If you have listed every factor pair and none works, the trinomial does **not** factor with whole numbers. For example, $x^2 + 4x + 1$: the only pair for $1$ is $1 \cdot 1$, with sum $2$, not $4$. Such equations are solved with the quadratic formula (Quadratics unit).
 
 :::try Factor $x^2 - 9x + 20$
 answer: $(x - 4)(x - 5)$
@@ -154,31 +156,105 @@ Check: $3x^2 - 12x + 2x - 8 = 3x^2 - 10x - 8$. ✓
 
 > **Tip:** On the test you can often skip the recipe: multiply out the answer choices instead. Look only at the **middle term** of each choice; that is where wrong choices fail.
 
-:::try Factor $6x^2 + x - 12$
-answer: $(2x + 3)(3x - 4)$
-verify: {"kind":"equivalent","expr":"6x^2 + x - 12"}
-$ac = -72$. Product $-72$, sum $1$: $9$ and $-8$. Split: $6x^2 + 9x - 8x - 12 = 3x(2x + 3) - 4(2x + 3) = (3x - 4)(2x + 3)$.
+:::try Factor $6x^2 - 7x - 20$
+answer: $(3x + 4)(2x - 5)$
+verify: {"kind":"equivalent","expr":"6x^2 - 7x - 20"}
+$ac = 6 \cdot (-20) = -120$. Product $-120$, sum $-7$: $-15$ and $8$. Split: $6x^2 - 15x + 8x - 20$. Group: $3x(2x - 5) + 4(2x - 5) = (3x + 4)(2x - 5)$. Check the middle: $3x \cdot (-5) + 4 \cdot 2x = -15x + 8x = -7x$. ✓
 :::
 
 ## Factor completely, then check
 "Factor completely" means keep going until nothing factors further. Almost always that means: **GCF first, then the trinomial.** Taking out the GCF first makes the numbers smaller and the trinomial easier.
 
-:::example Factor completely $3x^3 + 6x^2 - 24x$
-GCF: $3x$. That leaves $3x(x^2 + 2x - 8)$.
+:::example Factor completely $2x^3 - 2x^2 - 24x$
+GCF: $2x$. That leaves $2x(x^2 - x - 12)$.
 
-Factor the trinomial: product $-8$, sum $2$, which is $4$ and $-2$.
+Factor the trinomial: product $-12$, sum $-1$. The pair $3, 4$ differs by $1$; the bigger one gets the sign of $b$ (negative): $-4$ and $3$.
 
-$$3x(x + 4)(x - 2)$$
+$$2x(x - 4)(x + 3)$$
 
-Check one term at a time: $(x + 4)(x - 2) = x^2 + 2x - 8$, and $3x$ times that is $3x^3 + 6x^2 - 24x$. ✓
+Check: $(x - 4)(x + 3) = x^2 - x - 12$, and $2x$ times that is $2x^3 - 2x^2 - 24x$. ✓
 :::
 
-> **Trap:** An answer choice like $(3x^2 + 12x)(x - 2)$ multiplies out correctly too, but it is not factored completely, because $3x^2 + 12x$ still has a common factor of $3x$. If the question says "completely," pick the choice with the GCF pulled out.
+> **Trap:** An answer choice like $(2x^2 - 8x)(x + 3)$ multiplies out correctly too, but it is not factored completely, because $2x^2 - 8x$ still has a common factor of $2x$. If the question says "completely," pick the choice with the GCF pulled out.
+
+When the leading term is **negative**, take out a negative GCF (often just $-1$). It flips every sign inside and leaves a friendly positive $x^2$.
+
+:::example Factor completely $-x^2 + 5x - 6$
+Take out $-1$: $-(x^2 - 5x + 6)$. Every sign inside flipped.
+
+Factor the inside: product $6$, sum $-5$, which is $-2$ and $-3$.
+
+$$-(x - 2)(x - 3)$$
+
+Check: $(x - 2)(x - 3) = x^2 - 5x + 6$, and the minus in front gives back $-x^2 + 5x - 6$. ✓
+:::
 
 :::try Factor completely $2x^2 - 10x + 12$
 answer: $2(x - 2)(x - 3)$
 verify: {"kind":"equivalent","expr":"2x^2 - 10x + 12"}
 GCF is 2: $2(x^2 - 5x + 6)$. Product $6$, sum $-5$: $-2$ and $-3$.
+:::
+
+## Common mistakes
+1. **Leaving out the 1.** Wrong: $3x^2 + 3x = 3x(x)$. Right: $3x(x + 1)$. Multiply back: $3x(x)$ is only $3x^2$.
+2. **Swapping the signs.** Wrong: $x^2 - 2x - 8 = (x + 4)(x - 2)$, which multiplies to $x^2 + 2x - 8$. Right: $(x - 4)(x + 2)$. The bigger number gets the sign of the middle term.
+3. **Skipping the GCF.** Not complete: $2x^2 - 8x - 10 = (2x + 2)(x - 5)$. Right: $2(x + 1)(x - 5)$. The factor $2x + 2$ still has a $2$ in it.
+4. **Grouping sign slip in the AC method.** In $3x^2 + 2x - 12x - 8$, the second group is $-12x - 8 = -4(3x + 2)$, **not** $-4(3x - 2)$. When you pull out a negative, every sign inside flips.
+5. **Not checking.** Multiplying back takes ten seconds and catches all four mistakes above.
+
+## Test-level practice
+:::try Factor completely: $4x^3 - 10x^2 - 6x$
+- **A.** $2x(2x + 1)(x - 3)$
+- **B.** $2x(2x - 1)(x + 3)$
+- **C.** $(4x^2 + 2x)(x - 3)$
+- **D.** $2x(2x + 3)(x - 1)$
+answer: $2x(2x + 1)(x - 3)$
+verify: {"kind":"equivalent","expr":"4x^3 - 10x^2 - 6x"}
+GCF: $2x$, leaving $2x(2x^2 - 5x - 3)$. AC method on the inside: $ac = -6$, sum $-5$: $-6$ and $1$. Split: $2x^2 - 6x + x - 3 = 2x(x - 3) + 1(x - 3) = (2x + 1)(x - 3)$. Answer **A**.
+
+C multiplies out correctly but is **not complete**: $4x^2 + 2x$ still has a factor $2x$. B has the signs swapped (its middle term is $+5x$). D multiplies to $2x(2x^2 + x - 3)$, the wrong middle term.
+:::
+
+:::try If $6x^2 + 7x - 3 = (3x - 1)(ax + b)$ for all values of $x$, what is $a + b$?
+- **A.** $-1$
+- **B.** $1$
+- **C.** $5$
+- **D.** $6$
+answer: $5$
+verify: {"kind":"evaluate","expr":"2 + 3"}
+Factor $6x^2 + 7x - 3$. $ac = -18$, sum $7$: $9$ and $-2$. Split: $6x^2 + 9x - 2x - 3 = 3x(2x + 3) - 1(2x + 3) = (3x - 1)(2x + 3)$. So $a = 2$, $b = 3$, and $a + b = 5$ (**C**).
+
+Shortcut: the first terms must give $6x^2$, so $3 \cdot a = 6$ and $a = 2$. The last terms must give $-3$, so $-1 \cdot b = -3$ and $b = 3$. If you chose A, you got $b = -3$ by dropping the minus in $-1$.
+:::
+
+:::try If $(2x - 3)(x + k) = 2x^2 + 7x - 15$ for all values of $x$, what is the value of $k$?
+- **A.** $-5$
+- **B.** $2$
+- **C.** $5$
+- **D.** $7$
+answer: $5$
+verify: {"kind":"solveLinear","equation":"-3k = -15","variable":"k"}
+Expand the left side: $2x^2 + 2kx - 3x - 3k = 2x^2 + (2k - 3)x - 3k$.
+
+Match the constant terms: $-3k = -15$, so $k = 5$.
+
+Check with the middle term: $2(5) - 3 = 7$. ✓ Answer **C**.
+
+If you chose A, you matched $3k = -15$ and lost the minus sign. If you chose D, you copied the middle coefficient instead of solving.
+:::
+
+:::try A rectangle has area $3x^2 + 14x - 5$ square units, and its width is $(x + 5)$ units. What is its perimeter?
+- **A.** $4x + 4$
+- **B.** $8x + 8$
+- **C.** $8x + 12$
+- **D.** $3x - 1$
+answer: $8x + 8$
+verify: {"kind":"equivalent","expr":"2((3x - 1) + (x + 5))"}
+Area $=$ length $\times$ width, so factor the area and find the partner of $(x + 5)$. $ac = -15$, sum $14$: $15$ and $-1$. $3x^2 + 15x - x - 5 = 3x(x + 5) - 1(x + 5) = (3x - 1)(x + 5)$. Length $= 3x - 1$.
+
+Perimeter $= 2(\text{length} + \text{width}) = 2(3x - 1 + x + 5) = 2(4x + 4) = 8x + 8$ (**B**).
+
+If you chose A, you forgot to double. If you chose C, you factored to $(3x + 1)$ instead of $(3x - 1)$. If you chose D, you stopped at the length.
 :::
 
 ## Key takeaways

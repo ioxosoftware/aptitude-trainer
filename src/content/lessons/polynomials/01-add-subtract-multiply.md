@@ -3,7 +3,7 @@ id: polynomials-1
 title: Adding, subtracting, and multiplying polynomials
 unit: polynomials
 order: 1
-minutes: 13
+minutes: 21
 practice: polynomials
 ---
 A polynomial is just a sum of terms like $3x^2$, $-5x$ and $7$. This lesson covers the words the test uses and the three basic operations: add, subtract and multiply.
@@ -65,10 +65,10 @@ verify: {"kind":"equivalent","expr":"(4x^2 - 2x + 7) - (x^2 - 5x + 3)"}
 Flip the signs in the second group: $-x^2 + 5x - 3$. Then $4 - 1 = 3$ for $x^2$, $-2 + 5 = 3$ for $x$, and $7 - 3 = 4$.
 :::
 
-:::try Simplify $3(x^2 - 2x) - 2(x^2 + x - 5)$
-answer: $x^2 - 8x + 10$
-verify: {"kind":"equivalent","expr":"3(x^2 - 2x) - 2(x^2 + x - 5)"}
-Distribute first: $3x^2 - 6x$ and $-2x^2 - 2x + 10$. Combine: $x^2 - 8x + 10$. Note that the $-2$ multiplies the $-5$ to give $+10$.
+:::try Simplify $2(x^2 + 3x - 1) - 4(x^2 - x + 2)$
+answer: $-2x^2 + 10x - 10$
+verify: {"kind":"equivalent","expr":"2(x^2 + 3x - 1) - 4(x^2 - x + 2)"}
+Distribute first: $2x^2 + 6x - 2$ and $-4x^2 + 4x - 8$. Note that $-4$ times $-x$ is $+4x$. Combine: $x^2$ terms $2 - 4 = -2$; $x$ terms $6 + 4 = 10$; constants $-2 - 8 = -10$.
 :::
 
 ## Multiplying by a single term
@@ -150,12 +150,92 @@ $$x^3 - x^2 - 2x + 8$$
 Count check: 2 terms times 3 terms is 6 products before combining. We had 6.
 :::
 
-> **Tip:** Quick check on answer choices: plug in $x = 1$. For $(2x - 3)(x + 5)$ that gives $(-1)(6) = -6$, and $2x^2 + 7x - 15$ gives $2 + 7 - 15 = -6$. A choice that does not match is wrong. It takes seconds and needs no calculator.
+> **Tip:** Quick check on answer choices: plug in $x = 1$. For $(2x - 3)(x + 5)$ that gives $(-1)(6) = -6$, and $2x^2 + 7x - 15$ gives $2 + 7 - 15 = -6$. A choice that does not match is wrong. A match does not prove a choice right, though: two choices can agree at $x = 1$ by luck. If more than one choice survives, test those again with $x = 2$.
+
+A product can also sit inside a longer expression. Multiply first, then deal with the minus sign in front of it.
+
+:::example Simplify $(x + 3)(x - 5) - x(x - 4)$
+First product (FOIL): $x^2 - 5x + 3x - 15 = x^2 - 2x - 15$.
+
+Second product: $x(x - 4) = x^2 - 4x$.
+
+Now subtract the **whole** second product. Put it in parentheses so the minus reaches both terms: $x^2 - 2x - 15 - (x^2 - 4x) = x^2 - 2x - 15 - x^2 + 4x$.
+
+$x^2$ terms: $1 - 1 = 0$. They cancel.
+
+$x$ terms: $-2 + 4 = 2$.
+
+$$2x - 15$$
+
+Check with $x = 1$: $(4)(-4) - 1(-3) = -16 + 3 = -13$, and $2(1) - 15 = -13$. ✓
+:::
 
 :::try Multiply $(3x - 1)(2x + 5)$
 answer: $6x^2 + 13x - 5$
 verify: {"kind":"equivalent","expr":"(3x - 1)(2x + 5)"}
 F: $6x^2$. O: $15x$. I: $-2x$. L: $-5$. Middle: $15x - 2x = 13x$. Check with $x = 1$: $(2)(7) = 14$ and $6 + 13 - 5 = 14$.
+:::
+
+## Common mistakes
+1. **Adding exponents when you add terms.** Wrong: $2x^2 + 3x^2 = 5x^4$. Right: $5x^2$. Exponents only add when you **multiply**.
+2. **Combining unlike terms.** Wrong: $3x^2 + 2x = 5x^3$. Right: $3x^2 + 2x$ cannot be combined; it stays as it is.
+3. **Flipping only the first sign when subtracting.** Wrong: $(x^2 + 4x) - (2x^2 - 3x) = -x^2 + x$. Right: $x^2 + 4x - 2x^2 + 3x = -x^2 + 7x$.
+4. **Multiplying exponents instead of adding them.** Wrong: $x^2 \cdot x^3 = x^6$. Right: $x^{2+3} = x^5$.
+5. **Dropping a product in FOIL.** Wrong: $(x + 2)(x + 5) = x^2 + 10$. Right: $x^2 + 5x + 2x + 10 = x^2 + 7x + 10$. Two binomials always give four products before you combine.
+
+## Test-level practice
+These are written like real test questions. Work each one on paper before you look at the choices too closely.
+
+:::try Which expression is equivalent to $(2x + 5)(x - 3) - 2(x^2 - 1)$?
+- **A.** $-x - 13$
+- **B.** $-x - 17$
+- **C.** $-11x - 13$
+- **D.** $4x^2 - x - 17$
+answer: $-x - 13$
+verify: {"kind":"equivalent","expr":"(2x + 5)(x - 3) - 2(x^2 - 1)"}
+FOIL: $2x^2 - 6x + 5x - 15 = 2x^2 - x - 15$. Distribute the $-2$: $-2x^2 + 2$. Combine: $2x^2 - 2x^2 = 0$, then $-x$, then $-15 + 2 = -13$. Answer: $-x - 13$ (**A**).
+
+If you chose B, you wrote $-2(x^2 - 1)$ as $-2x^2 - 2$; but $-2 \cdot (-1) = +2$. If you chose C, you gave the inner product $5 \cdot x$ a minus sign: $-6x - 5x = -11x$. If you chose D, you added $2(x^2 - 1)$ instead of subtracting it.
+:::
+
+:::try A square floor has sides of $(2x + 5)$ feet. A rectangular rug that measures $(3x + 2)$ feet by $(x + 4)$ feet lies on it. Which expression gives the floor area, in square feet, **not** covered by the rug?
+- **A.** $x^2 + 6x + 17$
+- **B.** $x^2 + 34x + 33$
+- **C.** $x^2 - 14x + 17$
+- **D.** $7x^2 + 34x + 33$
+answer: $x^2 + 6x + 17$
+verify: {"kind":"equivalent","expr":"(2x + 5)^2 - (3x + 2)(x + 4)"}
+Floor: $(2x + 5)^2 = (2x + 5)(2x + 5) = 4x^2 + 10x + 10x + 25 = 4x^2 + 20x + 25$.
+
+Rug: $(3x + 2)(x + 4) = 3x^2 + 12x + 2x + 8 = 3x^2 + 14x + 8$.
+
+Uncovered $=$ floor $-$ rug $= 4x^2 + 20x + 25 - 3x^2 - 14x - 8 = x^2 + 6x + 17$ (**A**).
+
+If you chose B, you subtracted only the $3x^2$ and added the rest of the rug. If you chose C, you squared $(2x + 5)$ as $4x^2 + 25$ and lost the middle term. If you chose D, you added the rug instead of subtracting it.
+:::
+
+:::try Which expression is equivalent to $(x - 3)(2x^2 + x - 4)$?
+- **A.** $2x^3 - 5x^2 - 7x + 12$
+- **B.** $2x^3 - 5x^2 - 7x - 12$
+- **C.** $2x^3 + 7x^2 - 7x + 12$
+- **D.** $2x^3 - 5x^2 - 4x + 12$
+answer: $2x^3 - 5x^2 - 7x + 12$
+verify: {"kind":"equivalent","expr":"(x - 3)(2x^2 + x - 4)"}
+$x$ times each term: $2x^3 + x^2 - 4x$. Then $-3$ times each term: $-6x^2 - 3x + 12$. Combine: $2x^3$, $x^2 - 6x^2 = -5x^2$, $-4x - 3x = -7x$, $+12$. Answer **A**.
+
+If you chose B, you got $(-3)(-4)$ wrong; negative times negative is positive. If you chose C, you wrote $-3 \cdot x^2$ as $+6x^2$. If you chose D, you forgot the product $-3 \cdot x$. (Quick check with $x = 1$: $(-2)(-1) = 2$, and A gives $2 - 5 - 7 + 12 = 2$.)
+:::
+
+:::try What is the coefficient of $x$ when $(4x - 1)(x + 3) - 2x(x - 5)$ is simplified?
+- **A.** $1$
+- **B.** $11$
+- **C.** $21$
+- **D.** $22$
+answer: $21$
+verify: {"kind":"evaluate","expr":"12 - 1 + 10"}
+First product: $4x^2 + 12x - x - 3 = 4x^2 + 11x - 3$. Second: $-2x(x - 5) = -2x^2 + 10x$. All together: $2x^2 + 21x - 3$. The coefficient of $x$ is $21$ (**C**).
+
+If you chose A, you wrote $-2x \cdot (-5)$ as $-10x$. If you chose B, you forgot the second product's $x$ term entirely. If you chose D, you dropped the inner product $-1 \cdot x$.
 :::
 
 ## Key takeaways
