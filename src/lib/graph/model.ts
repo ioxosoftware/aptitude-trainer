@@ -5,11 +5,14 @@
  *   y < 2x + 1            shaded region    (3, 7)               point
  *   x >= 0                shaded vertical half-plane
  *   a = 2; range=-5..5; step=0.5          slider
+ *   y = 2x + 1 {x < 3}    restricted to part of the x-axis (piecewise functions, segments)
  * Options after ";" : hidden, label=Text, dashed.  Unknown letters become sliders automatically.
  */
 import { evaluate, ExprError, freeVars, parseExpr, type Node, type UserFns } from './expr';
 
 export interface Opts {
+  /** Desmos-style domain restriction, e.g. {x < 3} or {-5 <= x <= 2}: the curve is drawn only where it holds */
+  restrict?: (x: number) => boolean;
   hidden?: boolean;
   label?: string;
   dashed?: boolean;
@@ -60,10 +63,47 @@ function splitRelation(s: string): { lhs: string; op: string; rhs: string } | nu
   return { lhs: m[1].trim(), op, rhs: m[3].trim() };
 }
 
+/** Parse "{x < 3}", "{x >= -2}", "{-5 <= x <= 2}" into a predicate; null if it isn't an x-restriction. */
+export function parseRestriction(inner: string): ((x: number) => boolean) | null {
+  const t = inner.replace(/≤/g, '<=').replace(/≥/g, '>=').replace(/\s+/g, '');
+  const num = (v: string) => {
+    try {
+      const n = evaluate(parseExpr(v), {});
+      return Number.isFinite(n) ? n : null;
+    } catch {
+      return null;
+    }
+  };
+  const cmp = (a: number, op: string, b: number) => (op === '<' ? a < b : op === '<=' ? a <= b : op === '>' ? a > b : a >= b);
+  let m = t.match(/^x(<=|>=|<|>)(.+)$/);
+  if (m) {
+    const c = num(m[2]);
+    return c === null ? null : (x) => cmp(x, m![1], c);
+  }
+  m = t.match(/^(.+?)(<=|<|>=|>)x(<=|<|>=|>)(.+)$/);
+  if (m) {
+    const a = num(m[1]);
+    const b = num(m[4]);
+    if (a === null || b === null) return null;
+    return (x) => cmp(a, m![2], x) && cmp(x, m![3], b);
+  }
+  return null;
+}
+
 export function parseLine(src: string, id: number, fnNames: Set<string>): Item {
   const [body, ...rest] = src.split(';');
   const opts = parseOpts(rest);
-  const s = body.trim();
+  let s = body.trim();
+  // trailing {…} restrictions (several may be chained); a {…} that isn't an x-restriction stays part of the math
+  for (;;) {
+    const m = s.match(/\{([^{}]*)\}\s*$/);
+    if (!m || !/[<>≤≥]/.test(m[1])) break;
+    const r = parseRestriction(m[1]);
+    if (!r) return { kind: 'error', id, src, message: `Can't read the restriction {${m[1]}} — try {x < 3} or {-2 <= x <= 5}`, opts };
+    const prev = opts.restrict;
+    opts.restrict = prev ? (x) => prev(x) && r(x) : r;
+    s = s.slice(0, m.index).trim();
+  }
   if (!s) return { kind: 'empty', id, src, opts };
   try {
     const pt = s.match(/^\(\s*([^,]+)\s*,\s*([^,]+)\s*\)$/);
@@ -140,7 +180,8 @@ export function curveFn(model: Model, it: Item): ((x: number) => number) | null 
   if (it.kind !== 'curve' && it.kind !== 'ineq') return null;
   const scope = Object.fromEntries(Object.entries(model.sliders).map(([k, s]) => [k, s.value]));
   const node = it.node;
-  return (x: number) => evaluate(node, { ...scope, x }, model.fns);
+  const r = it.opts.restrict;
+  return (x: number) => (r && !r(x) ? NaN : evaluate(node, { ...scope, x }, model.fns));
 }
 
 export function scopeOf(model: Model): Record<string, number> {

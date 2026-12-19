@@ -50,7 +50,7 @@ y < -x + 4
 window: -10..10, -10..10
 :::
 ```
-One line per entry: `y = …`, `f(x) = …` (reusable: `g(x) = f(x - 3)`), `x = 3`, `y < …` and `x >= …` (shaded), points, sliders
+One line per entry: `y = …`, `f(x) = …` (reusable: `g(x) = f(x - 3)`), `x = 3`, `y < …` and `x >= …` (shaded), restrictions `y = 2x + 1 {x < 3}`, points, sliders
 (`name = value; range=a..b; step=s`), options `; hidden`, `; dashed`, `; label=…`. Unknown letters become sliders.
 Without `window:` the graph uses square units; with it, the window is kept exactly (axes may use different scales).
 Introduce every graph with one sentence saying what to drag/tap and what to notice. Never put graphs in

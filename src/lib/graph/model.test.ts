@@ -14,6 +14,17 @@ describe('graph model', () => {
     const m = compile(['x >= 0', 'x < a', 'x < x + 1']);
     expect(m.items.map((i) => i.kind)).toEqual(['xineq', 'xineq', 'error']);
   });
+  it('restricts a curve to part of the x-axis, Desmos-style', () => {
+    const m = compile(['y = 2x + 1 {x < 3}', 'y = x^2 - 4 {x >= 3}', 'y = 3 {-2 <= x <= 1}', 'y = \\frac{1}{2}x', 'y = x {x < }']);
+    const [a, b, c, d] = m.items.map((it) => curveFn(m, it));
+    expect(a!(2)).toBe(5);
+    expect(a!(3)).toBeNaN();
+    expect(b!(3)).toBe(5);
+    expect(c!(-2)).toBe(3);
+    expect(c!(1.5)).toBeNaN();
+    expect(d!(4)).toBe(2); // a LaTeX brace at the end is not a restriction
+    expect(m.items[4]).toMatchObject({ kind: 'error' });
+  });
   it('applies slider overrides', () => {
     const m = compile(['y = a x^2', 'a = 1'], { a: 3 });
     expect(curveFn(m, m.items[0])!(2)).toBe(12);
