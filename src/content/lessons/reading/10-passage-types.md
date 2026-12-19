@@ -124,17 +124,17 @@ How to read them:
 
 *(3) The bridge's huge underwater foundations, called caissons, required men to work in compressed air deep below the river. Washington spent long hours in them, and in 1872 he collapsed with caisson disease, now called decompression sickness. He was left weak, in great pain, and partly paralyzed.*
 
-*(4) For the rest of the project, more than ten years, he directed the work from his window, watching through a telescope. His wife, Emily Warren Roebling, carried his instructions to the engineers on site, taught herself enough mathematics and engineering to discuss the work with them, and handled much of the chief engineer's correspondence.*
+*(4) For the rest of the project, more than ten years, he directed the work from a distance, for long stretches from his window in Brooklyn Heights, watching through a telescope. His wife, Emily Warren Roebling, carried his instructions to the engineers on site, taught herself enough mathematics and engineering to discuss the work with them, and handled much of the chief engineer's correspondence.*
 
 **Mini-timeline (in the order things happened):**
 - 1869: John injured, dies; Washington takes charge (P2)
 - caisson work; 1872: Washington collapses (P3)
-- 1872 to 1883: directs from window; Emily carries instructions (P4)
+- 1872 to 1883: directs from a distance, often from his window; Emily carries instructions (P4)
 - May 1883: bridge opens (P1)
 
 The passage *mentions* the opening first but it happened *last*. "Had been designed" in P2 is the signal that the story is jumping back.
 
-**Roles:** John = designer. Washington = chief engineer, directed from the window. Emily = go-between and technical partner.
+**Roles:** John = designer. Washington = chief engineer, directed from a distance. Emily = go-between and technical partner.
 :::
 
 :::try Using "The Bridge Built from a Window": Which of these events happened first?

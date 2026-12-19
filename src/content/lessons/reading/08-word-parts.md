@@ -40,7 +40,7 @@ Check it against the sentence: crews keep tarps ready *all season* because they 
 - **C.** Easy to repeat
 - **D.** Found again later
 answer: A — "not able to be turned back," which the sentence confirms: the only fix is to break out the slab.
-The parts give "cannot be turned back," and the rest of the sentence shows that nothing short of starting over will fix it. (B) uses only the root *vers* (turn) and ignores the prefixes. (C) and (D) do not match any part of the word or the sentence.
+The parts give "cannot be turned back," and the rest of the sentence shows that nothing short of starting over will fix it. (B) uses only the root *vers* (turn) and ignores the prefixes. (C) and (D) borrow "again" from *re-* but ignore *ir-* (not) and the sentence, which is about a mistake that cannot be fixed.
 :::
 
 ## Prefixes worth knowing
@@ -203,7 +203,7 @@ Parts-only reading: *in-* (not) + *valuable* = "worthless."
 
 Context check: the advice "proved" itself, and she "leaned on it every day." Nobody leans daily on worthless advice. The context points strongly toward "extremely useful."
 
-Trust the context: *invaluable* means "extremely valuable." Here *in-* does not mean "not"; the word means the value is too great to measure.
+Trust the context: *invaluable* means "extremely valuable." The *in-* really does mean "not," but it attaches to *valuable* in its old sense, "able to be valued": something invaluable cannot be given a value because its worth is too great to measure.
 :::
 
 :::try A sentence reads: "The crowd in the waiting room grew restive as the delay stretched into its third hour." As used here, "restive" most nearly means

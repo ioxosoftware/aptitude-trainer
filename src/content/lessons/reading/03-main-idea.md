@@ -136,13 +136,13 @@ Which choice is the paragraph's main point?
 - "Corded tools are better than battery tools." Ignores the setup and overstates the turn.
 :::
 
-:::try A paragraph reads: "Most apprentices dread the written exams at the end of each year. The exams are long, and they cover material from months earlier. Yet apprentices who review a little every week usually find that the exams hold few surprises, because almost every question repeats something practiced on the job." The paragraph is mainly about
+:::try A paragraph reads: "Most apprentices dread the written exams at the end of each year. The exams are long, and they cover material from months earlier. Yet apprentices who review a little every week usually find that the exams hold few surprises, because almost every question repeats something they have already gone over." The paragraph is mainly about
 - **A.** why the year-end exams are long
 - **B.** how weekly review makes dreaded exams much more manageable
 - **C.** why apprentices dread exams
 - **D.** what kinds of questions appear on the exams
 answer: B — the turn at "Yet" carries the point; the first two sentences are setup.
-(A) and (C) describe only the setup before "Yet." (D) picks up a detail in the last sentence (questions repeat job practice) without the point about weekly review.
+(A) and (C) describe only the setup before "Yet." (D) picks up a detail in the last sentence (questions repeat earlier material) without the point about weekly review.
 :::
 
 > **Tip:** On a "best title" question, a title does not need to be catchy. Pick the one that is *accurate* for the whole passage.
