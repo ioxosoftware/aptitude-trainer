@@ -157,6 +157,11 @@ function matches(expected: Expected, choice: string): boolean | null {
   }
 }
 
+/** True if `answer` (a choice-style string) is the correct answer for `spec`. Used for lesson "Try it" checks. */
+export function checkAnswer(spec: VerifySpec, answer: string): boolean {
+  return matches(computeExpected(spec), answer) === true;
+}
+
 /** Flags arithmetic that a no-calculator test would not ask for. */
 export function noCalculatorIssues(q: MathQuestion): string[] {
   const issues: string[] = [];

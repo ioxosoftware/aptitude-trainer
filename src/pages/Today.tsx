@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { getQuestion } from '../data/bank';
+import { nextUnreadLesson } from '../content/lessons';
 import { dayKey } from '../lib/dates';
 import { dueCards } from '../lib/leitner';
 import { todaysPlan, type PlanItem } from '../lib/plan';
@@ -10,6 +11,7 @@ import { Card, LinkButton, PageTitle } from '../components/ui';
 
 function linkFor(item: PlanItem): string | null {
   switch (item.kind) {
+    case 'lesson': return `/learn/${item.lessonId}`;
     case 'warmup': return '/warmup';
     case 'drill': return `/drill?topic=${item.topic}&difficulty=any&count=${item.count}`;
     case 'reading': return '/reading';
@@ -25,6 +27,7 @@ export default function Today() {
   const mocks = useStore((s) => s.mocks);
   const settings = useStore((s) => s.settings);
   const active = useStore((s) => s.activeMock);
+  const readSections = useStore((s) => s.readSections);
   const now = useMemo(() => new Date(), []);
 
   const plan = useMemo(() => {
@@ -44,8 +47,9 @@ export default function Today() {
       reviewsDue: dueCards(reviews, now).length,
       lastMockAt: mocks.at(-1)?.at,
       studyDays: new Set(attempts.map((a) => dayKey(a.at))).size,
+      nextLesson: (() => { const l = nextUnreadLesson(readSections); return l && { id: l.id, title: l.title, minutes: l.minutes }; })(),
     });
-  }, [attempts, reviews, mocks, settings, now]);
+  }, [attempts, reviews, mocks, settings, now, readSections]);
 
   const left = daysUntil(settings.testDate, now);
   const streak = studyStreak(attempts, now);
@@ -53,7 +57,7 @@ export default function Today() {
 
   return (
     <div className="space-y-4">
-      <PageTitle sub={now.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}>Today</PageTitle>
+      <PageTitle sub={now.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}>Today's plan</PageTitle>
 
       <div className="grid grid-cols-3 gap-3">
         <Card className="text-center">
@@ -75,7 +79,7 @@ export default function Today() {
       )}
 
       <Card>
-        <h2 className="mb-3 text-lg font-bold">Today's plan</h2>
+        <h2 className="mb-3 text-lg font-bold">Do these in order</h2>
         <ol className="space-y-2">
           {plan.map((item, i) => {
             const to = linkFor(item);
@@ -103,7 +107,7 @@ export default function Today() {
         <Card className="text-sm">
           <p className="font-semibold">Welcome, Rene 👋</p>
           <p className="mt-1 text-slate-600 dark:text-slate-400">
-            The test has two parts: 33 algebra questions in 46 minutes (no calculator) and 36 reading questions in 51 minutes. Start with the warmup, then a mixed drill so the app can find your weak spots. When your test-date email arrives, set it under More.
+            The test has two parts: 33 algebra questions in 46 minutes (no calculator) and 36 reading questions in 51 minutes. Start with the lessons in the Learn tab. The plan always puts your next unread lesson first, then practice. When your test-date email arrives, set it under More.
           </p>
         </Card>
       )}

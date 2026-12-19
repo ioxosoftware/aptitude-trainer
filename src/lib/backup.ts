@@ -30,6 +30,8 @@ const backupSchema = z.object({
       dailyMinutes: z.number(),
       theme: z.enum(['system', 'light', 'dark']),
     }),
+    readSections: z.record(z.string(), z.string()),
+    lastLessonId: z.string().optional(),
   }).partial(),
 });
 

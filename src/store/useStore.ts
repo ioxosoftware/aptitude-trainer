@@ -16,6 +16,8 @@ interface Actions {
   updateActiveMock: (fn: (m: MockSession) => MockSession) => void;
   finishMock: (record: MockRecord, attempts: Attempt[]) => void;
   recordWarmup: (correct: number, total: number) => void;
+  setSectionRead: (keys: string[], read: boolean) => void;
+  setLastLesson: (id: string) => void;
   replaceAll: (s: PersistedState) => void;
   resetAll: () => void;
 }
@@ -53,6 +55,17 @@ export const useStore = create<StoreState>()(
             : [...s.warmups, { day, correct, total }];
           return { warmups };
         }),
+      setSectionRead: (keys, read) =>
+        set((s) => {
+          const readSections = { ...s.readSections };
+          const now = new Date().toISOString();
+          for (const k of keys) {
+            if (read) readSections[k] = readSections[k] ?? now;
+            else delete readSections[k];
+          }
+          return { readSections };
+        }),
+      setLastLesson: (lastLessonId) => set({ lastLessonId }),
       replaceAll: (state) => set({ ...state }),
       resetAll: () => set({ ...initialState }),
     }),
@@ -68,6 +81,8 @@ export const useStore = create<StoreState>()(
         activeMock: s.activeMock,
         warmups: s.warmups,
         settings: s.settings,
+        readSections: s.readSections,
+        lastLessonId: s.lastLessonId,
       }),
     },
   ),
@@ -82,5 +97,7 @@ export function snapshot(): PersistedState {
     activeMock: s.activeMock,
     warmups: s.warmups,
     settings: s.settings,
+    readSections: s.readSections,
+    lastLessonId: s.lastLessonId,
   };
 }

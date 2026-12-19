@@ -58,4 +58,7 @@ export interface PersistedState {
   activeMock: MockSession | null;
   warmups: WarmupRecord[];
   settings: Settings;
+  /** sectionKey (lessonId#sectionId) -> ISO time it was marked read */
+  readSections: Record<string, string>;
+  lastLessonId?: string;
 }

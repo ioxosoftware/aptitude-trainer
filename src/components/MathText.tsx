@@ -10,7 +10,11 @@ export function renderMathText(src: string): string {
   const parts = s.split('$');
   return parts
     .map((part, i) => {
-      if (i % 2 === 0) return escapeHtml(part.replace(new RegExp(DOLLAR, 'g'), '$')).replace(/\n/g, '<br/>');
+      if (i % 2 === 0)
+        return escapeHtml(part.replace(new RegExp(DOLLAR, 'g'), '$'))
+          .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+          .replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\w)/g, '$1<em>$2</em>')
+          .replace(/\n/g, '<br/>');
       try {
         return katex.renderToString(part.replace(new RegExp(DOLLAR, 'g'), '\\$'), { throwOnError: false, output: 'html' });
       } catch {

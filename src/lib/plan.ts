@@ -3,6 +3,7 @@ import { TOPIC_LABELS } from '../data/types';
 import { daysBetween } from './dates';
 
 export type PlanItem =
+  | { kind: 'lesson'; lessonId: string; minutes: number; label: string }
   | { kind: 'warmup'; minutes: number; label: string }
   | { kind: 'drill'; topic: MathTopic; count: number; minutes: number; label: string }
   | { kind: 'reading'; minutes: number; label: string }
@@ -20,6 +21,8 @@ export interface PlanInput {
   lastMockAt?: string;
   /** number of distinct days with any practice; the first mock waits until there are a couple */
   studyDays?: number;
+  /** next unread lesson; reading material comes first in the plan */
+  nextLesson?: { id: string; title: string; minutes: number };
 }
 
 export const FINAL_WEEK_MOCK_DAYS = [6, 3];
@@ -53,8 +56,14 @@ export function todaysPlan(input: PlanInput): PlanItem[] {
     ];
   }
 
-  const items: PlanItem[] = [{ kind: 'warmup', minutes: 5, label: 'No-calculator warmup' }];
-  let budget = Math.max(15, input.dailyMinutes) - 5;
+  const items: PlanItem[] = [];
+  let budget = Math.max(15, input.dailyMinutes);
+  if (input.nextLesson) {
+    items.push({ kind: 'lesson', lessonId: input.nextLesson.id, minutes: input.nextLesson.minutes, label: `Read: ${input.nextLesson.title}` });
+    budget -= input.nextLesson.minutes;
+  }
+  items.push({ kind: 'warmup', minutes: 5, label: 'No-calculator warmup' });
+  budget = Math.max(10, budget - 5);
   const reviewMinutes = reviewCount ? Math.min(Math.ceil(reviewCount * 1.5), Math.floor(budget / 3)) : 0;
   budget -= reviewMinutes;
 
@@ -62,8 +71,9 @@ export function todaysPlan(input: PlanInput): PlanItem[] {
   const areas: Array<MathTopic | 'reading'> = [];
   if (input.readingIsWeak) areas.push('reading');
   areas.push(...input.weakTopics);
-  for (const area of areas.slice(0, 2)) {
-    const minutes = Math.max(8, Math.floor(budget / 2));
+  const nAreas = input.nextLesson ? 1 : 2;
+  for (const area of areas.slice(0, nAreas)) {
+    const minutes = Math.max(8, Math.floor(budget / nAreas));
     if (area === 'reading') blocks.push({ kind: 'reading', minutes, label: 'Reading passage drill' });
     else {
       const count = minutes >= 20 ? 20 : 10;

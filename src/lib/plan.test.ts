@@ -39,6 +39,12 @@ describe('study plan', () => {
     expect(p.at(-1)?.kind).toBe('rest');
   });
 
+  it('puts the next unread lesson first, then one weak area', () => {
+    const p = todaysPlan({ ...base, nextLesson: { id: 'linear-1', title: 'Solving linear equations', minutes: 12 } });
+    expect(p.map((i) => i.kind)).toEqual(['lesson', 'warmup', 'drill', 'review']);
+    expect(p[0]).toMatchObject({ lessonId: 'linear-1' });
+  });
+
   it('includes reading when it is weak', () => {
     const p = todaysPlan({ ...base, readingIsWeak: true });
     expect(p[1].kind).toBe('reading');

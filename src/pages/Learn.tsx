@@ -1,0 +1,81 @@
+import { Link } from 'react-router-dom';
+import { LESSONS, lessonById, lessonsInUnit, nextUnreadLesson, TOTAL_SECTIONS } from '../content/lessons';
+import { UNITS } from '../content/units';
+import { sectionKey, type Lesson } from '../lib/lessons/parse';
+import { useStore } from '../store/useStore';
+import { ProgressBar, StatusDot } from '../components/Progress';
+import { Card, LinkButton, PageTitle } from '../components/ui';
+
+const readCount = (l: Lesson, read: Record<string, string>) => l.sections.filter((s) => read[sectionKey(l.id, s.id)]).length;
+
+export default function Learn() {
+  const read = useStore((s) => s.readSections);
+  const lastLessonId = useStore((s) => s.lastLessonId);
+  const doneSections = LESSONS.reduce((n, l) => n + readCount(l, read), 0);
+  const last = lastLessonId ? lessonById(lastLessonId) : undefined;
+  const current = last && readCount(last, read) < last.sections.length ? last : nextUnreadLesson(read);
+  const nextSection = current?.sections.find((s) => !read[sectionKey(current.id, s.id)]);
+  const doneLessons = LESSONS.filter((l) => readCount(l, read) === l.sections.length).length;
+
+  return (
+    <div className="space-y-4">
+      <PageTitle sub={`${doneLessons} of ${LESSONS.length} lessons done · ${doneSections} of ${TOTAL_SECTIONS} sections read`}>Course</PageTitle>
+      <ProgressBar value={TOTAL_SECTIONS ? doneSections / TOTAL_SECTIONS : 0} label="Course progress" />
+
+      {current ? (
+        <Card className="ring-2 ring-blue-600">
+          <p className="text-xs font-bold tracking-wide text-blue-700 uppercase dark:text-blue-300">{readCount(current, read) ? 'Continue' : 'Up next'}</p>
+          <h2 className="mt-1 text-xl font-bold">{current.title}</h2>
+          <p className="text-sm text-slate-600 dark:text-slate-400">
+            {UNITS.find((u) => u.id === current.unit)?.title} · {current.minutes} min
+            {nextSection && <> · next: {nextSection.title}</>}
+          </p>
+          <LinkButton to={`/learn/${current.id}${nextSection && readCount(current, read) ? `#${nextSection.id}` : ''}`} className="mt-3 w-full">
+            {readCount(current, read) ? 'Continue reading' : 'Start lesson'}
+          </LinkButton>
+        </Card>
+      ) : (
+        <Card className="text-center">
+          <p className="text-lg font-bold">🎉 You've read the whole course.</p>
+          <p className="text-sm text-slate-600 dark:text-slate-400">Keep sharp with drills and mock exams in Practice.</p>
+        </Card>
+      )}
+
+      <ol className="space-y-3">
+        {UNITS.map((u, ui) => {
+          const lessons = lessonsInUnit(u.id);
+          if (!lessons.length) return null;
+          const total = lessons.reduce((n, l) => n + l.sections.length, 0);
+          const done = lessons.reduce((n, l) => n + readCount(l, read), 0);
+          const open = current?.unit === u.id || (done > 0 && done < total);
+          return (
+            <li key={u.id}>
+              <details open={open} className="group rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+                <summary className="flex min-h-16 cursor-pointer list-none items-center gap-3 p-4">
+                  <StatusDot read={done} total={total} />
+                  <div className="flex-1">
+                    <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Unit {ui + 1}</p>
+                    <p className="font-bold leading-tight">{u.title}</p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400">{u.blurb}</p>
+                  </div>
+                  <span aria-hidden className="text-slate-400 transition group-open:rotate-90">›</span>
+                </summary>
+                <ul className="border-t border-slate-200 px-2 pb-2 dark:border-slate-800">
+                  {lessons.map((l) => (
+                    <li key={l.id}>
+                      <Link to={`/learn/${l.id}`} className="flex min-h-14 items-center gap-3 rounded-xl px-2 py-2 hover:bg-slate-50 dark:hover:bg-slate-800">
+                        <StatusDot read={readCount(l, read)} total={l.sections.length} />
+                        <span className="flex-1">{l.title}</span>
+                        <span className="text-xs text-slate-500 dark:text-slate-400">{l.minutes} min</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  );
+}

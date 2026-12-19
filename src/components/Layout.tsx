@@ -3,9 +3,9 @@ import { useEffect } from 'react';
 import { useStore } from '../store/useStore';
 
 const NAV = [
-  { to: '/', label: 'Today', icon: '☀' },
+  { to: '/', label: 'Learn', icon: '📘' },
+  { to: '/today', label: 'Plan', icon: '☀' },
   { to: '/practice', label: 'Practice', icon: '✎' },
-  { to: '/mock', label: 'Mock', icon: '⏱' },
   { to: '/stats', label: 'Stats', icon: '▤' },
   { to: '/more', label: 'More', icon: '☰' },
 ];
@@ -36,9 +36,9 @@ export function Layout() {
                 key={n.to}
                 to={n.to}
                 end={n.to === '/'}
-                className={({ isActive }) =>
-                  `rounded-lg px-3 py-2 text-sm font-medium ${isActive ? 'bg-blue-700 text-white' : 'hover:bg-slate-200 dark:hover:bg-slate-800'}`
-                }
+                className={({ isActive: a }) => { const isActive = a || (n.to === '/' && pathname.startsWith('/learn')); return (
+                  `rounded-lg px-3 py-2 text-sm font-medium ${isActive ? 'bg-blue-700 text-white' : 'hover:bg-slate-200 dark:hover:bg-slate-800'}`);
+                }}
               >
                 {n.label}
               </NavLink>
@@ -60,11 +60,11 @@ export function Layout() {
                 <NavLink
                   to={n.to}
                   end={n.to === '/'}
-                  className={({ isActive }) =>
+                  className={({ isActive: a }) => { const isActive = a || (n.to === '/' && pathname.startsWith('/learn')); return (
                     `flex min-h-16 flex-col items-center justify-center gap-0.5 text-xs font-medium ${
                       isActive ? 'text-blue-700 dark:text-blue-300' : 'text-slate-600 dark:text-slate-400'
-                    }`
-                  }
+                    }`);
+                  }}
                 >
                   <span aria-hidden className="text-xl leading-none">{n.icon}</span>
                   {n.label}

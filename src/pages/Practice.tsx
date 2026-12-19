@@ -17,8 +17,9 @@ export default function Practice() {
 
   return (
     <div className="space-y-4">
-      <PageTitle sub="One question at a time, with worked solutions.">Practice</PageTitle>
+      <PageTitle sub="Test yourself once you have read the lessons. Every answer comes with a worked solution.">Practice</PageTitle>
 
+      <LinkButton to="/mock" variant="secondary" className="w-full py-4">⏱ Full timed mock exam (46 + 51 min)</LinkButton>
       <div className="grid gap-3 sm:grid-cols-3">
         <LinkButton to="/warmup" variant="secondary" className="py-4">⚡ 5-min warmup</LinkButton>
         <LinkButton to="/reading" variant="secondary" className="py-4">📖 Reading passage</LinkButton>

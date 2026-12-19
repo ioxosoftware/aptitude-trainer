@@ -1,7 +1,10 @@
 import { lazy, Suspense } from 'react';
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 import { Layout } from './components/Layout';
-import Today from './pages/Today';
+import Learn from './pages/Learn';
+
+const Today = lazy(() => import('./pages/Today'));
+const LessonPage = lazy(() => import('./pages/Lesson'));
 
 const Practice = lazy(() => import('./pages/Practice'));
 const Drill = lazy(() => import('./pages/Drill'));
@@ -21,7 +24,9 @@ export const routes = [
     path: '/',
     element: <Layout />,
     children: [
-      { index: true, element: <Today /> },
+      { index: true, element: <Learn /> },
+      { path: 'learn/:lessonId', element: wrap(<LessonPage />) },
+      { path: 'today', element: wrap(<Today />) },
       { path: 'practice', element: wrap(<Practice />) },
       { path: 'drill', element: wrap(<Drill />) },
       { path: 'reading', element: wrap(<Reading />) },

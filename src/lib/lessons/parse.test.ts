@@ -1,0 +1,66 @@
+import { parseLesson, slugify } from './parse';
+
+const sample = `---
+id: lin-1
+title: Solving equations
+unit: linear
+order: 1
+minutes: 10
+practice: linear
+---
+Intro text with $x$.
+
+## The balance idea
+An equation is a balance.
+Second line of the same paragraph.
+
+- one
+- two
+  continued
+
+| Rule | Example |
+| --- | --- |
+| $a^m a^n = a^{m+n}$ | $x^2 x^3 = x^5$ |
+
+$$3x + 5 = 20$$
+
+> **Tip:** check your answer.
+
+:::example Solve $3x+5=20$
+Subtract 5: $3x = 15$.
+:::
+
+## Checking answers
+:::try What is $x$ if $2x - 3 = 11$?
+answer: $x = 7$
+verify: {"kind":"solveLinear","equation":"2x-3=11"}
+Add 3, divide by 2.
+:::
+`;
+
+describe('lesson parser', () => {
+  const l = parseLesson(sample);
+  it('reads frontmatter', () => {
+    expect(l).toMatchObject({ id: 'lin-1', unit: 'linear', order: 1, minutes: 10, practice: 'linear' });
+  });
+  it('splits ## sections with slug ids', () => {
+    expect(l.sections.map((s) => s.id)).toEqual(['the-balance-idea', 'checking-answers']);
+    expect(l.intro).toEqual([{ type: 'p', text: 'Intro text with $x$.' }]);
+  });
+  it('parses block types', () => {
+    const types = l.sections[0].blocks.map((b) => b.type);
+    expect(types).toEqual(['p', 'ul', 'table', 'math', 'tip', 'example']);
+    expect(l.sections[0].blocks[1]).toEqual({ type: 'ul', items: ['one', 'two continued'] });
+  });
+  it('parses try blocks with answer and verify', () => {
+    const t = l.sections[1].blocks[0];
+    expect(t).toMatchObject({ type: 'try', answer: '$x = 7$', verify: { kind: 'solveLinear' } });
+  });
+  it('rejects broken files', () => {
+    expect(() => parseLesson('no frontmatter')).toThrow();
+    expect(() => parseLesson(sample.replace('answer: $x = 7$', ''))).toThrow(/answer/);
+  });
+  it('slugify drops math', () => {
+    expect(slugify('Why $x^2$ matters!')).toBe('why-matters');
+  });
+});
