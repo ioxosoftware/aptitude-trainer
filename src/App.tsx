@@ -16,6 +16,7 @@ const MockRun = lazy(() => import('./pages/MockRun'));
 const MockResults = lazy(() => import('./pages/MockResults'));
 const Stats = lazy(() => import('./pages/Stats'));
 const More = lazy(() => import('./pages/More'));
+const GraphPage = lazy(() => import('./pages/GraphPage'));
 
 const wrap = (el: React.ReactNode) => <Suspense fallback={<p className="p-4 text-muted-foreground">Loading…</p>}>{el}</Suspense>;
 
@@ -37,6 +38,7 @@ export const routes = [
       { path: 'mock/results/:id', element: wrap(<MockResults />) },
       { path: 'stats', element: wrap(<Stats />) },
       { path: 'more', element: wrap(<More />) },
+      { path: 'graph', element: wrap(<GraphPage />) },
       { path: '*', element: <p>Page not found.</p> },
     ],
   },

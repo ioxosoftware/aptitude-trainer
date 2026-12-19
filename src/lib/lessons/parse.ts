@@ -2,7 +2,7 @@
  * Lesson files are a small Markdown dialect (see src/content/README.md):
  *   frontmatter (--- key: value ---), intro text, then `## ` headings that each start a
  *   markable section. Blocks: paragraphs, - lists, 1. lists, | tables |, $$ display math $$,
- *   > tips, :::example Title … :::, :::try Prompt … answer: … :::
+ *   > tips, :::example Title … :::, :::try Prompt … answer: … :::, :::graph Title … ::: (one graph line per line)
  */
 import type { VerifySpec } from '../../data/types';
 
@@ -13,6 +13,7 @@ export type Block =
   | { type: 'tip'; text: string }
   | { type: 'table'; head: string[]; rows: string[][] }
   | { type: 'example'; title: string; blocks: Block[] }
+  | { type: 'graph'; title: string; lines: string[]; window?: string }
   | { type: 'try'; prompt: string; answer: string; verify?: VerifySpec; /** shown with the question */ body: Block[]; /** explanation shown after reveal */ blocks: Block[] };
 
 export interface LessonMeta {
@@ -83,6 +84,11 @@ export function parseBlocks(lines: string[]): Block[] {
       if (i >= lines.length) throw new Error(`unclosed :::${kind} block`);
       i++;
       if (kind === 'example') blocks.push({ type: 'example', title, blocks: parseBlocks(inner) });
+      else if (kind === 'graph') {
+        const lines = inner.map((l) => l.trim()).filter(Boolean);
+        const win = lines.find((l) => l.startsWith('window:'));
+        blocks.push({ type: 'graph', title, lines: lines.filter((l) => !l.startsWith('window:')), window: win });
+      }
       else if (kind === 'try') {
         let answer = '';
         let verify: VerifySpec | undefined;

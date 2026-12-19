@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { BookTextIcon, RotateCcwIcon, TimerIcon, ZapIcon } from 'lucide-react';
+import { BookTextIcon, ChartSplineIcon, RotateCcwIcon, TimerIcon, ZapIcon } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { MATH, PASSAGES } from '../data/bank';
 import { MATH_TOPICS, TOPIC_LABELS, type MathTopic } from '../data/types';
@@ -24,12 +24,13 @@ export default function Practice() {
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start lg:gap-6">
       <aside className="space-y-3 lg:sticky lg:top-8 lg:col-start-2 lg:row-start-1">
         <LinkButton to="/mock" variant="secondary" className="w-full py-4"><TimerIcon aria-hidden /> Full mock exam <span className="font-normal">(46 + 51 min)</span></LinkButton>
-        <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
           <LinkButton to="/warmup" variant="secondary" className="py-4"><ZapIcon aria-hidden /> 5-min warmup</LinkButton>
           <LinkButton to="/reading" variant="secondary" className="py-4"><BookTextIcon aria-hidden /> Reading passage</LinkButton>
           <LinkButton to="/review" variant="secondary" className="py-4">
             <RotateCcwIcon aria-hidden /> Review misses {due > 0 && <span className="rounded-full bg-error px-2 text-xs text-background">{due}</span>}
           </LinkButton>
+          <LinkButton to="/graph" variant="secondary" className="py-4"><ChartSplineIcon aria-hidden /> Graphing tool</LinkButton>
         </div>
         <p className="hidden text-xs text-muted-foreground lg:block dark:text-muted-foreground">
           Keyboard in drills: <kbd className="font-mono">1–4</kbd> or <kbd className="font-mono">A–D</kbd> to answer, <kbd className="font-mono">Enter</kbd> to check and go on.

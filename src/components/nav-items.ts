@@ -17,5 +17,6 @@ export const NAV_ITEMS: NavItem[] = [
 /** Learn is also active on /learn/* lesson pages. */
 export function isActive(pathname: string, href: string) {
   if (href === '/') return pathname === '/' || pathname.startsWith('/learn');
+  if (href === '/practice' && pathname === '/graph') return true;
   return pathname === href || pathname.startsWith(`${href}/`);
 }

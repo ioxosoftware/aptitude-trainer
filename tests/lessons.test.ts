@@ -32,6 +32,7 @@ function texts(b: Block): string[] {
     case 'try':
       return [b.prompt, b.answer];
     case 'math':
+    case 'graph':
       return [];
   }
 }
@@ -117,6 +118,21 @@ describe('course content', () => {
           if (b.type === 'try') {
             const lettered = b.body.some((x) => x.type === 'ul' && x.items.some((it) => /^\*\*[A-D][.)]\*\*/.test(it)));
             if (lettered && !tryChoices(b)) bad.push(`${l.id}: "${b.prompt.slice(0, 60)}" answer "${b.answer.slice(0, 40)}"`);
+          }
+    expect(bad).toEqual([]);
+  });
+
+  it('every lesson graph compiles without errors and has a valid window', async () => {
+    const { compile } = await import('../src/lib/graph/model');
+    const { parseWindow } = await import('../src/lib/graph/view');
+    const bad: string[] = [];
+    for (const l of LESSONS)
+      for (const s of l.sections)
+        for (const b of walk(s.blocks))
+          if (b.type === 'graph') {
+            if (!b.lines.length) bad.push(`${l.id}: empty graph`);
+            for (const it of compile(b.lines).items) if (it.kind === 'error') bad.push(`${l.id}: "${it.src}" — ${it.message}`);
+            if (b.window && !parseWindow(b.window)) bad.push(`${l.id}: bad ${b.window}`);
           }
     expect(bad).toEqual([]);
   });

@@ -1,4 +1,4 @@
-import { parseLesson, slugify } from './parse';
+import { parseBlocks, parseLesson, slugify } from './parse';
 
 const sample = `---
 id: lin-1
@@ -60,6 +60,10 @@ describe('lesson parser', () => {
     const l2 = parseLesson(sample.replace(':::try What is $x$ if $2x - 3 = 11$?\n', ':::try Pick one\nA. one\n\nB. two\n'));
     const t = l2.sections[1].blocks[0];
     expect(t.type === 'try' && t.body.length).toBe(2);
+  });
+  it('parses graph blocks', () => {
+    const b = parseBlocks(':::graph Moving a parabola\ny = a(x - h)^2 + k\na = 1; range=-3..3\nwindow: -10..10, -5..15\n:::'.split('\n'))[0];
+    expect(b).toEqual({ type: 'graph', title: 'Moving a parabola', lines: ['y = a(x - h)^2 + k', 'a = 1; range=-3..3'], window: 'window: -10..10, -5..15' });
   });
   it('rejects broken files', () => {
     expect(() => parseLesson('no frontmatter')).toThrow();

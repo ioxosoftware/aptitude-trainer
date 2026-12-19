@@ -1,5 +1,9 @@
 import katex from 'katex';
-import { useMemo, useState } from 'react';
+import { lazy, Suspense, useMemo, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { parseWindow } from '../lib/graph/view';
+
+const Graph = lazy(() => import('./graph/Graph'));
 import type { Block } from '../lib/lessons/parse';
 import { MathText } from './MathText';
 import { ChoiceList } from './ChoiceList';
@@ -68,6 +72,22 @@ function TryIt({ block }: { block: Extract<Block, { type: 'try' }> }) {
   );
 }
 
+/** A lesson graph; "Open in graphing tool" carries the learner's current lines to the full-size Graph page. */
+function LessonGraph({ lines, title, window: win }: { lines: string[]; title: string; window?: string }) {
+  const navigate = useNavigate();
+  return (
+    <Graph
+      lines={lines}
+      title={title || undefined}
+      view={win ? (parseWindow(win) ?? undefined) : undefined}
+      onOpenFull={(current) => {
+        localStorage.setItem('aptitude-trainer:graph', JSON.stringify(current));
+        navigate('/graph');
+      }}
+    />
+  );
+}
+
 export function LessonBlocks({ blocks }: { blocks: Block[] }) {
   return (
     <div className="space-y-3 leading-relaxed">
@@ -126,6 +146,12 @@ export function LessonBlocks({ blocks }: { blocks: Block[] }) {
             );
           case 'try':
             return <TryIt key={i} block={b} />;
+          case 'graph':
+            return (
+              <Suspense key={i} fallback={<div className="h-72 animate-pulse rounded-xl bg-muted" aria-label="Loading graph" />}>
+                <LessonGraph lines={b.lines} title={b.title} window={b.window} />
+              </Suspense>
+            );
         }
       })}
     </div>

@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTheme } from 'next-themes';
 import { Dialog } from '@base-ui/react/dialog';
-import { BookTextIcon, CornerDownLeftIcon, SearchIcon, SunMoonIcon, TimerIcon, ZapIcon, RotateCcwIcon } from 'lucide-react';
+import { BookTextIcon, ChartSplineIcon, CornerDownLeftIcon, SearchIcon, SunMoonIcon, TimerIcon, ZapIcon, RotateCcwIcon } from 'lucide-react';
 import { NAV_ITEMS } from '@/components/nav-items';
 import { LESSONS } from '@/content/lessons';
 import { UNITS } from '@/content/units';
@@ -41,6 +41,7 @@ function Palette({ close }: { close: () => void }) {
       { id: 'a:warmup', label: 'Start 5-minute warmup', group: 'Actions', icon: ZapIcon, run: () => navigate('/warmup') },
       { id: 'a:review', label: 'Review my misses', group: 'Actions', icon: RotateCcwIcon, run: () => navigate('/review') },
       { id: 'a:mock', label: 'Full mock exam', group: 'Actions', icon: TimerIcon, run: () => navigate('/mock') },
+      { id: 'a:graph', label: 'Graphing tool', hint: 'Plot equations with sliders', group: 'Actions', icon: ChartSplineIcon, run: () => navigate('/graph') },
       { id: 'a:theme', label: 'Toggle light / dark theme', group: 'Actions', icon: SunMoonIcon, run: () => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark') },
     ];
     return [...nav, ...actions, ...lessons];

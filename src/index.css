@@ -230,3 +230,7 @@ mark.evidence { background: color-mix(in oklch, var(--warning) 28%, transparent)
 .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
 html { -webkit-tap-highlight-color: transparent; }
 body { overscroll-behavior-y: none; }
+
+/* Graph curve colours: dataviz-validated categorical slots 1–3 (blue, orange, aqua); 4+ fall back to ink + dashes */
+:root { --graph-1: #257de0; --graph-2: #f47230; --graph-3: #00b894; }
+.dark { --graph-1: #338ced; --graph-2: #e76624; --graph-3: #00a888; }
