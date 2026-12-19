@@ -19,16 +19,22 @@ export default function Practice() {
     <div className="space-y-4">
       <PageTitle sub="Test yourself once you have read the lessons. Every answer comes with a worked solution.">Practice</PageTitle>
 
-      <LinkButton to="/mock" variant="secondary" className="w-full py-4">⏱ Full timed mock exam (46 + 51 min)</LinkButton>
-      <div className="grid gap-3 sm:grid-cols-3">
-        <LinkButton to="/warmup" variant="secondary" className="py-4">⚡ 5-min warmup</LinkButton>
-        <LinkButton to="/reading" variant="secondary" className="py-4">📖 Reading passage</LinkButton>
-        <LinkButton to="/review" variant="secondary" className="py-4">
-          ↻ Review misses {due > 0 && <span className="rounded-full bg-red-600 px-2 text-xs text-white">{due}</span>}
-        </LinkButton>
-      </div>
+      <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start lg:gap-6">
+      <aside className="space-y-3 lg:sticky lg:top-8 lg:col-start-2 lg:row-start-1">
+        <LinkButton to="/mock" variant="secondary" className="w-full py-4">⏱ Full mock exam <span className="font-normal">(46 + 51 min)</span></LinkButton>
+        <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
+          <LinkButton to="/warmup" variant="secondary" className="py-4">⚡ 5-min warmup</LinkButton>
+          <LinkButton to="/reading" variant="secondary" className="py-4">📖 Reading passage</LinkButton>
+          <LinkButton to="/review" variant="secondary" className="py-4">
+            ↻ Review misses {due > 0 && <span className="rounded-full bg-red-600 px-2 text-xs text-white">{due}</span>}
+          </LinkButton>
+        </div>
+        <p className="hidden text-xs text-slate-600 lg:block dark:text-slate-400">
+          Keyboard in drills: <kbd className="font-mono">1–4</kbd> or <kbd className="font-mono">A–D</kbd> to answer, <kbd className="font-mono">Enter</kbd> to check and go on.
+        </p>
+      </aside>
 
-      <Card>
+      <Card className="lg:col-start-1 lg:row-start-1">
         <h2 className="mb-3 text-lg font-bold">Math topic drill</h2>
         <form
           className="space-y-4"
@@ -39,7 +45,7 @@ export default function Practice() {
         >
           <fieldset>
             <legend className="mb-2 text-sm font-semibold">Topic</legend>
-            <div className="grid gap-2 sm:grid-cols-2">
+            <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
               {(['mixed', ...MATH_TOPICS] as const).map((t) => (
                 <label
                   key={t}
@@ -51,7 +57,7 @@ export default function Practice() {
                     <input type="radio" name="topic" value={t} checked={topic === t} onChange={() => setTopic(t)} className="sr-only" />
                     {t === 'mixed' ? 'Mixed (all topics)' : TOPIC_LABELS[t]}
                   </span>
-                  <span className="text-xs text-slate-600 dark:text-slate-400">{t === 'mixed' ? MATH.length : counts[t]} q</span>
+                  <span className="shrink-0 pl-2 text-xs whitespace-nowrap text-slate-600 dark:text-slate-400">{t === 'mixed' ? MATH.length : counts[t]} q</span>
                 </label>
               ))}
             </div>
@@ -77,6 +83,7 @@ export default function Practice() {
           <Button type="submit" className="w-full">Start drill</Button>
         </form>
       </Card>
+      </div>
       <p className="text-center text-xs text-slate-500">
         Bank: {MATH.length} math questions · {PASSAGES.length} reading passages
       </p>

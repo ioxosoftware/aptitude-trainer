@@ -45,6 +45,8 @@ export default function More() {
   return (
     <div className="space-y-4">
       <PageTitle>Settings & resources</PageTitle>
+      <div className="grid gap-4 lg:grid-cols-2 lg:items-start lg:gap-6">
+      <div className="space-y-4">
       <Card>
         <h2 className="mb-3 font-bold">Settings</h2>
         <div className="space-y-4">
@@ -87,6 +89,14 @@ export default function More() {
       </Card>
 
       <Card>
+        <h2 className="mb-2 font-bold text-red-700 dark:text-red-400">Danger zone</h2>
+        <Button variant="danger" className="w-full" onClick={() => confirm('Erase ALL progress on this device? Export a backup first if unsure.') && resetAll()}>
+          Erase all progress
+        </Button>
+      </Card>
+      </div>
+      <div className="space-y-4">
+      <Card>
         <h2 className="mb-2 font-bold">Resources</h2>
         <ul className="space-y-2">
           {RESOURCES.map((r) => (
@@ -107,12 +117,8 @@ export default function More() {
         </ul>
       </Card>
 
-      <Card>
-        <h2 className="mb-2 font-bold text-red-700 dark:text-red-400">Danger zone</h2>
-        <Button variant="danger" className="w-full" onClick={() => confirm('Erase ALL progress on this device? Export a backup first if unsure.') && resetAll()}>
-          Erase all progress
-        </Button>
-      </Card>
+      </div>
+      </div>
     </div>
   );
 }

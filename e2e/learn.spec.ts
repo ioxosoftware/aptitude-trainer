@@ -7,15 +7,15 @@ test('course: open a lesson, mark sections read, progress persists', async ({ pa
   await expect(page.getByRole('heading', { level: 1, name: 'How the aptitude test works' })).toBeVisible();
 
   await page.getByRole('button', { name: 'Mark section as read' }).first().click();
-  await expect(page.getByText(/1 of \d+ sections read/)).toBeVisible();
+  await expect(page.getByText(/min · 1 of \d+ sections read/)).toBeVisible();
 
   // unmark from the contents list, then mark again
   await page.getByRole('button', { name: 'Marked as read. Tap to unmark' }).first().click();
-  await expect(page.getByText(/0 of \d+ sections read/)).toBeVisible();
+  await expect(page.getByText(/min · 0 of \d+ sections read/)).toBeVisible();
   await page.getByRole('button', { name: 'Mark section as read' }).first().click();
 
   await page.reload();
-  await expect(page.getByText(/1 of \d+ sections read/)).toBeVisible();
+  await expect(page.getByText(/min · 1 of \d+ sections read/)).toBeVisible();
 
   await page.getByRole('button', { name: 'Mark whole lesson as read' }).click();
   await expect(page.getByText('✓ Lesson complete')).toBeVisible();

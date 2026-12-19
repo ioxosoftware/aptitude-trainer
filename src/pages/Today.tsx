@@ -59,21 +59,25 @@ export default function Today() {
     <div className="space-y-4">
       <PageTitle sub={now.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}>Today's plan</PageTitle>
 
+      <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-6">
+      <aside className="space-y-4 lg:col-start-2 lg:row-start-1">
       <div className="grid grid-cols-3 gap-3">
         <Card className="text-center">
           <p className="text-3xl font-bold" data-testid="days-left">{left ?? '—'}</p>
-          <p className="text-xs text-slate-500">{left === null ? <Link to="/more" className="underline">set test date</Link> : 'days to test'}</p>
+          <p className="text-xs text-slate-600 dark:text-slate-400">{left === null ? <Link to="/more" className="underline">set test date</Link> : 'days to test'}</p>
         </Card>
         <Card className="text-center">
           <p className="text-3xl font-bold">{streak}</p>
-          <p className="text-xs text-slate-500">day streak</p>
+          <p className="text-xs text-slate-600 dark:text-slate-400">day streak</p>
         </Card>
         <Card className="text-center">
           <p className="text-3xl font-bold">{minutesToday}<span className="text-base font-normal">/{settings.dailyMinutes}</span></p>
-          <p className="text-xs text-slate-500">minutes today</p>
+          <p className="text-xs text-slate-600 dark:text-slate-400">minutes today</p>
         </Card>
       </div>
 
+      </aside>
+      <div className="space-y-4 lg:col-start-1 lg:row-start-1">
       {active && (
         <LinkButton to="/mock/run" className="w-full bg-amber-600 hover:bg-amber-700">Resume mock exam in progress →</LinkButton>
       )}
@@ -103,6 +107,8 @@ export default function Today() {
           })}
         </ol>
       </Card>
+      </div>
+      </div>
       {attempts.length === 0 && (
         <Card className="text-sm">
           <p className="font-semibold">Welcome, Rene 👋</p>

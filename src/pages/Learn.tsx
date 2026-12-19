@@ -26,7 +26,11 @@ export default function Learn() {
   return (
     <div className="space-y-4">
       <PageTitle sub={`${doneLessons} of ${LESSONS.length} lessons done · ${doneSections} of ${TOTAL_SECTIONS} sections read`}>Course</PageTitle>
-      <ProgressBar value={TOTAL_SECTIONS ? doneSections / TOTAL_SECTIONS : 0} label="Course progress" />
+      <div className="lg:hidden">
+        <ProgressBar value={TOTAL_SECTIONS ? doneSections / TOTAL_SECTIONS : 0} label="Course progress" />
+      </div>
+      <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-6">
+      <aside className="space-y-4 lg:sticky lg:top-8 lg:col-start-2 lg:row-start-1">
 
       {current ? (
         <Card className="ring-2 ring-blue-600">
@@ -46,8 +50,18 @@ export default function Learn() {
           <p className="text-sm text-slate-600 dark:text-slate-400">Keep sharp with drills and mock exams in Practice.</p>
         </Card>
       )}
+        <Card className="hidden lg:block">
+          <h2 className="mb-3 font-bold">Your progress</h2>
+          <ProgressBar value={TOTAL_SECTIONS ? doneSections / TOTAL_SECTIONS : 0} label="Course progress" />
+          <dl className="mt-3 grid grid-cols-2 gap-3 text-sm">
+            <div><dt className="text-slate-600 dark:text-slate-400">Lessons done</dt><dd className="text-2xl font-bold">{doneLessons}<span className="text-sm font-normal text-slate-500">/{LESSONS.length}</span></dd></div>
+            <div><dt className="text-slate-600 dark:text-slate-400">Sections read</dt><dd className="text-2xl font-bold">{doneSections}<span className="text-sm font-normal text-slate-500">/{TOTAL_SECTIONS}</span></dd></div>
+          </dl>
+          <p className="mt-3 text-xs text-slate-600 dark:text-slate-400">Work through the units in order; each builds on the last. The reading unit can be mixed in any time.</p>
+        </Card>
+      </aside>
 
-      <ol className="space-y-3">
+      <ol className="space-y-3 lg:col-start-1 lg:row-start-1">
         {UNITS.map((u, ui) => {
           const lessons = lessonsInUnit(u.id);
           if (!lessons.length) return null;
@@ -82,6 +96,7 @@ export default function Learn() {
           );
         })}
       </ol>
+      </div>
     </div>
   );
 }

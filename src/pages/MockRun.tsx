@@ -157,21 +157,24 @@ export default function MockRun() {
         </div>
       )}
 
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start lg:gap-6">
+      <div className="space-y-3">
       <div className="flex items-center justify-between">
-        <Button variant="secondary" onClick={() => setShowGrid((s) => !s)} aria-expanded={showGrid}>
+        <Button variant="secondary" className="lg:hidden" onClick={() => setShowGrid((s) => !s)} aria-expanded={showGrid}>
           Q {current + 1} of {ids.length} ▾
         </Button>
+        <span className="hidden text-lg font-semibold lg:inline">Question {current + 1} of {ids.length}</span>
         <Button variant={isFlagged ? 'primary' : 'secondary'} onClick={toggleFlag} aria-pressed={isFlagged}>
           🚩 {isFlagged ? 'Flagged' : 'Flag'}
         </Button>
       </div>
       {showGrid && (
-        <Card>
+        <Card className="lg:hidden">
           <Navigator ids={ids} current={current} answers={session.answers} flagged={session.flagged} onJump={go} />
         </Card>
       )}
 
-      <div className={passage ? 'grid gap-3 md:grid-cols-2' : ''}>
+      <div className={passage ? 'grid gap-3 md:grid-cols-2' : 'lg:mx-auto lg:max-w-3xl'}>
         {passage && (
           <Card className="max-h-[40vh] overflow-y-auto md:sticky md:top-20 md:max-h-[calc(100vh-7rem)]">
             <PassageView passage={passage} />
@@ -198,6 +201,18 @@ export default function MockRun() {
         )}
       </div>
       <Button variant="ghost" className="w-full" onClick={() => setConfirming(true)}>Submit {session.phase} section…</Button>
+      </div>
+      <aside className="hidden space-y-3 lg:sticky lg:top-20 lg:block">
+        <Card>
+          <h2 className="mb-3 text-sm font-bold tracking-wide text-slate-600 uppercase dark:text-slate-400">Questions</h2>
+          <Navigator ids={ids} current={current} answers={session.answers} flagged={session.flagged} onJump={go} columns="grid-cols-6" />
+          <p className="mt-3 text-xs text-slate-600 dark:text-slate-400">Filled = answered · 🚩 = flagged</p>
+        </Card>
+        <p className="text-xs text-slate-600 dark:text-slate-400">
+          Keys: <kbd className="font-mono">1–4</kbd>/<kbd className="font-mono">A–D</kbd> answer · <kbd className="font-mono">F</kbd> flag · <kbd className="font-mono">← →</kbd> move
+        </p>
+      </aside>
+      </div>
 
       {confirming && (
         <div className="fixed inset-0 z-30 flex items-end justify-center bg-black/50 p-4 sm:items-center" role="dialog" aria-modal="true" aria-labelledby="confirm-title">

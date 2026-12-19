@@ -61,6 +61,7 @@ export default function Stats() {
         <Card><p className="text-xs text-slate-500">Questions</p><p className="text-2xl font-bold">{scored.length}</p></Card>
         <Card><p className="text-xs text-slate-500">Accuracy</p><p className="text-2xl font-bold">{pct(overall)}</p></Card>
       </div>
+      <div className="grid gap-4 lg:grid-cols-2 lg:items-start">
       <Card>
         <h2 className="mb-2 font-bold">Math accuracy by topic</h2>
         <AreaChart rows={topic} labels={TOPIC_LABELS} />
@@ -73,6 +74,7 @@ export default function Stats() {
         <h2 className="mb-2 font-bold">Mock exam scores</h2>
         {mockCount ? <Suspense fallback={<p className="h-56 text-sm text-slate-500">Loading chart…</p>}><MockHistory /></Suspense> : <p className="text-sm text-slate-600 dark:text-slate-400">Take a mock exam to start the chart.</p>}
       </Card>
+      </div>
       {tally.length > 0 && (
         <Card>
           <h2 className="mb-2 font-bold">Mistake types</h2>

@@ -123,7 +123,7 @@ export function QuestionSession({ ids, mode, title }: { ids: string[]; mode: Att
       {revealed && (
         <Feedback key={q.id} question={q} chosen={chosen} onErrorType={(t) => tagError(q.id, attemptAt, t)} />
       )}
-      <div className="sticky bottom-20 mt-4 md:bottom-4">
+      <div className="sticky bottom-20 mt-4 md:bottom-4 lg:static">
         {revealed ? (
           <Button className="w-full shadow-lg" onClick={next}>
             {idx + 1 === questions.length ? 'See results' : 'Next question →'}
@@ -140,8 +140,8 @@ export function QuestionSession({ ids, mode, title }: { ids: string[]; mode: Att
   return (
     <div ref={topRef} className="scroll-mt-4">
       {passage ? (
-        <div className="grid gap-4 md:grid-cols-2">
-          <Card className="md:sticky md:top-4 md:max-h-[calc(100vh-2rem)] md:overflow-y-auto">
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-6">
+          <Card className="md:sticky md:top-4 md:max-h-[calc(100vh-2rem)] md:overflow-y-auto lg:top-8 lg:max-h-[calc(100vh-4rem)] lg:p-6">
             <button
               type="button"
               className="mb-2 text-sm font-medium text-blue-700 md:hidden dark:text-blue-300"
@@ -157,8 +157,11 @@ export function QuestionSession({ ids, mode, title }: { ids: string[]; mode: Att
           <Card>{questionBlock}</Card>
         </div>
       ) : (
-        <Card>{questionBlock}</Card>
+        <Card className="mx-auto max-w-3xl lg:p-6">{questionBlock}</Card>
       )}
+      <p className="mx-auto mt-3 hidden max-w-3xl text-center text-xs text-slate-600 lg:block dark:text-slate-400">
+        Keys: <kbd className="font-mono">1–4</kbd> / <kbd className="font-mono">A–D</kbd> choose · <kbd className="font-mono">Enter</kbd> check, then next
+      </p>
     </div>
   );
 }

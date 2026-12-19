@@ -4,11 +4,13 @@ interface Props {
   answers: Record<string, number | null>;
   flagged: string[];
   onJump: (i: number) => void;
+  /** Tailwind grid-cols class override, e.g. for a narrow sidebar */
+  columns?: string;
 }
 
-export function Navigator({ ids, current, answers, flagged, onJump }: Props) {
+export function Navigator({ ids, current, answers, flagged, onJump, columns }: Props) {
   return (
-    <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-9 md:grid-cols-11" role="list" aria-label="Question navigator">
+    <div className={`grid gap-1.5 ${columns ?? 'grid-cols-6 sm:grid-cols-9 md:grid-cols-11'}`} role="list" aria-label="Question navigator">
       {ids.map((id, i) => {
         const answered = answers[id] != null;
         const isFlag = flagged.includes(id);
