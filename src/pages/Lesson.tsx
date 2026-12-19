@@ -1,9 +1,9 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
-import { allSectionKeys, LESSONS, lessonById } from '../content/lessons';
+import { allSectionKeys, LESSONS, lessonById, loadLesson } from '../content/lessons';
 import { unitById } from '../content/units';
 import { TOPIC_LABELS, type MathTopic } from '../data/types';
-import { sectionKey } from '../lib/lessons/parse';
+import { sectionKey, type Lesson } from '../lib/lessons/parse';
 import { useStore } from '../store/useStore';
 import { LessonBlocks } from '../components/LessonBlocks';
 import { MathText } from '../components/MathText';
@@ -46,15 +46,28 @@ export default function LessonPage() {
   const read = useStore((s) => s.readSections);
   const setRead = useStore((s) => s.setSectionRead);
   const setLast = useStore((s) => s.setLastLesson);
+  const [full, setFull] = useState<Lesson | null>(null);
+  const [loadError, setLoadError] = useState(false);
+
+  useEffect(() => {
+    let live = true;
+    setFull(null);
+    setLoadError(false);
+    if (lesson) loadLesson(lesson).then((l) => live && setFull(l), () => live && setLoadError(true));
+    return () => {
+      live = false;
+    };
+  }, [lesson]);
 
   useEffect(() => {
     if (lesson) setLast(lesson.id);
   }, [lesson, setLast]);
 
   useEffect(() => {
+    if (!full) return;
     if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView({ block: 'start' });
     else window.scrollTo({ top: 0 });
-  }, [hash, lessonId]);
+  }, [hash, full]);
 
   if (!lesson) return <p>Lesson not found. <Link to="/" className="underline">Back to the course</Link></p>;
 
@@ -108,21 +121,23 @@ export default function LessonPage() {
             );
           })}
         </ol>
-        {lesson.intro.length > 0 && (
+        {full && full.intro.length > 0 && (
           <div className="mt-3 border-t border-slate-200 pt-3 dark:border-slate-800">
-            <LessonBlocks blocks={lesson.intro} />
+            <LessonBlocks blocks={full.intro} />
           </div>
         )}
       </Card>
 
-      {lesson.sections.map((s, i) => {
+      {loadError && <Card>Couldn't load this lesson. Check your connection and reload.</Card>}
+      {!full && !loadError && <p className="p-4 text-slate-500">Loading lesson…</p>}
+      {full?.sections.map((s, i) => {
         const r = !!read[sectionKey(lesson.id, s.id)];
         return (
           <section key={s.id} id={s.id} className="scroll-mt-4" aria-labelledby={`h-${s.id}`}>
             <Card className={r ? 'ring-green-600/40 dark:ring-green-700/50' : ''}>
               <div className="mb-3 flex items-start gap-3">
                 <h2 id={`h-${s.id}`} className="flex-1 text-xl font-bold leading-snug">
-                  <span className="mr-2 text-slate-400">{i + 1}.</span>
+                  <span className="mr-2 text-slate-500 dark:text-slate-400">{i + 1}.</span>
                   <MathText text={s.title} />
                 </h2>
                 <ReadToggle compact read={r} onToggle={() => toggle(s.id, false)} />

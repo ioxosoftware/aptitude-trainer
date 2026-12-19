@@ -92,7 +92,7 @@ export function LessonBlocks({ blocks }: { blocks: Block[] }) {
             return (
               <div key={i} className="rounded-xl bg-slate-100 p-3 dark:bg-slate-800">
                 <p className="mb-2 font-semibold">
-                  <span className="mr-1 text-xs font-bold tracking-wide text-slate-500 uppercase dark:text-slate-400">Example</span>{' '}
+                  <span className="mr-1 text-xs font-bold tracking-wide text-slate-600 uppercase dark:text-slate-400">Example</span>{' '}
                   <MathText text={b.title} />
                 </p>
                 <LessonBlocks blocks={b.blocks} />

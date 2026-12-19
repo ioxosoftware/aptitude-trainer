@@ -11,7 +11,8 @@ Mobile-first, works offline (PWA), keeps all progress in `localStorage` on the d
 
 ## Features
 
-- **Today**: countdown to the test date, study streak, and a plan built from your data. The plan has a warmup, your 2 weakest areas, reviews that are due, a full mock every 7 days (on days −6 and −3 in the final week), and only light review in the last 2 days.
+- **Learn (home screen)**: a 13-unit, 41-lesson course covering every math topic on the test, the reading question types, test strategy and test day. Each lesson is split into short sections, and you mark each section as read (or unread) at any time. The home screen shows overall progress and a "Continue" card, and every lesson has worked examples, "Try it" questions with hidden answers, and a "Practice this topic" link.
+- **Plan**: countdown to the test date, study streak, and a plan built from your data. The plan puts your next unread lesson first, then a warmup, your 2 weakest areas, reviews that are due, a full mock every 7 days (on days −6 and −3 in the final week), and only light review in the last 2 days.
 - **Practice**: topic drills (10/20 questions, by difficulty) with worked solutions, speed tips, an optional one-tap error type, and a per-question timer (target ~84 s).
 - **Reading drills**: the passage and its questions side by side (stacked on a phone). After you answer, the sentence that proves the answer is highlighted.
 - **Warmup**: 5 minutes of rapid-fire, procedurally generated no-calculator arithmetic, with your best score kept for each day.
@@ -31,6 +32,10 @@ npm run verify     # answer-key verification report (also runs in `npm run build
 npm run build      # verify → type-check → production build in dist/
 npm run e2e        # Playwright: full mock exam + export/import (builds must exist: run `npm run build` first)
 ```
+
+## Course content
+
+Lessons are Markdown files in `src/content/lessons/<unit>/`. The format is described in `src/content/README.md`. `npm test` parses every lesson, renders all of its math with KaTeX, and checks every "Try it" answer that has a `verify:` spec. A build-time index (`src/content/lessonIndexPlugin.ts`) lets the course overview load without downloading every lesson.
 
 ## Question bank
 

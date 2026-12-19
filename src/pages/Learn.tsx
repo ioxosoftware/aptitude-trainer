@@ -1,20 +1,25 @@
 import { Link } from 'react-router-dom';
 import { LESSONS, lessonById, lessonsInUnit, nextUnreadLesson, TOTAL_SECTIONS } from '../content/lessons';
 import { UNITS } from '../content/units';
-import { sectionKey, type Lesson } from '../lib/lessons/parse';
+import { sectionKey } from '../lib/lessons/parse';
+import type { LessonSummary } from '../content/lessons';
 import { useStore } from '../store/useStore';
 import { ProgressBar, StatusDot } from '../components/Progress';
 import { Card, LinkButton, PageTitle } from '../components/ui';
-import { MathText } from '../components/MathText';
 
-const readCount = (l: Lesson, read: Record<string, string>) => l.sections.filter((s) => read[sectionKey(l.id, s.id)]).length;
+const readCount = (l: LessonSummary, read: Record<string, string>) => l.sections.filter((s) => read[sectionKey(l.id, s.id)]).length;
+
+/** Headings may contain $math$; show it as plain text here so the overview doesn't need KaTeX. */
+const plain = (t: string) => t.replace(/\$([^$]*)\$/g, (_, m: string) => m.replace(/\\[a-z]+/g, '').replace(/[{}]/g, ''));
 
 export default function Learn() {
   const read = useStore((s) => s.readSections);
   const lastLessonId = useStore((s) => s.lastLessonId);
   const doneSections = LESSONS.reduce((n, l) => n + readCount(l, read), 0);
   const last = lastLessonId ? lessonById(lastLessonId) : undefined;
-  const current = last && readCount(last, read) < last.sections.length ? last : nextUnreadLesson(read);
+  // Resume the last lesson only if it was started (some, not all, sections read); otherwise the next unread in course order.
+  const lastInProgress = last && readCount(last, read) > 0 && readCount(last, read) < last.sections.length;
+  const current = lastInProgress ? last : nextUnreadLesson(read);
   const nextSection = current?.sections.find((s) => !read[sectionKey(current.id, s.id)]);
   const doneLessons = LESSONS.filter((l) => readCount(l, read) === l.sections.length).length;
 
@@ -29,7 +34,7 @@ export default function Learn() {
           <h2 className="mt-1 text-xl font-bold">{current.title}</h2>
           <p className="text-sm text-slate-600 dark:text-slate-400">
             {UNITS.find((u) => u.id === current.unit)?.title} · {current.minutes} min
-            {nextSection && <> · next: <MathText text={nextSection.title} /></>}
+            {nextSection && <> · next: {plain(nextSection.title)}</>}
           </p>
           <LinkButton to={`/learn/${current.id}${nextSection && readCount(current, read) ? `#${nextSection.id}` : ''}`} className="mt-3 w-full">
             {readCount(current, read) ? 'Continue reading' : 'Start lesson'}

@@ -1,5 +1,8 @@
 import katex from 'katex';
-import { LESSONS } from '../src/content/lessons';
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { LESSONS as INDEX } from '../src/content/lessons';
+import { parseLesson } from '../src/lib/lessons/parse';
 import { UNITS } from '../src/content/units';
 import { MATH_TOPICS } from '../src/data/types';
 import type { Block } from '../src/lib/lessons/parse';
@@ -32,7 +35,15 @@ function texts(b: Block): string[] {
   }
 }
 
+const root = join(import.meta.dirname, '../src/content/lessons');
+const LESSONS = readdirSync(root).flatMap((u) => readdirSync(join(root, u)).map((f) => parseLesson(readFileSync(join(root, u, f), 'utf8'))));
+
 describe('course content', () => {
+  it('the build-time index matches the lesson files', () => {
+    expect(INDEX.map((l) => l.id).sort()).toEqual(LESSONS.map((l) => l.id).sort());
+    for (const l of LESSONS) expect(INDEX.find((x) => x.id === l.id)!.sections.map((s) => s.id)).toEqual(l.sections.map((s) => s.id));
+  });
+
   it('has lessons', () => expect(LESSONS.length).toBeGreaterThan(0));
 
   it('lesson ids are unique, units exist, orders are unique within a unit', () => {
