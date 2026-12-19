@@ -1,4 +1,6 @@
 import { useMemo } from 'react';
+import { ArrowRightIcon, CalendarClockIcon, ChevronRightIcon, ClockIcon, FlameIcon } from 'lucide-react';
+import { StatCard } from '@/components/ui/stat-card';
 import { Link } from 'react-router-dom';
 import { getQuestion } from '../data/bank';
 import { nextUnreadLesson } from '../content/lessons';
@@ -61,25 +63,16 @@ export default function Today() {
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-6">
       <aside className="space-y-4 lg:col-start-2 lg:row-start-1">
-      <div className="grid grid-cols-3 gap-3">
-        <Card className="text-center">
-          <p className="text-3xl font-bold" data-testid="days-left">{left ?? '—'}</p>
-          <p className="text-xs text-slate-600 dark:text-slate-400">{left === null ? <Link to="/more" className="underline">set test date</Link> : 'days to test'}</p>
-        </Card>
-        <Card className="text-center">
-          <p className="text-3xl font-bold">{streak}</p>
-          <p className="text-xs text-slate-600 dark:text-slate-400">day streak</p>
-        </Card>
-        <Card className="text-center">
-          <p className="text-3xl font-bold">{minutesToday}<span className="text-base font-normal">/{settings.dailyMinutes}</span></p>
-          <p className="text-xs text-slate-600 dark:text-slate-400">minutes today</p>
-        </Card>
+      <div className="grid grid-cols-3 gap-3 lg:grid-cols-1">
+        <StatCard label="Test in" icon={CalendarClockIcon} value={<span data-testid="days-left">{left ?? '—'}</span>} hint={left === null ? 'Set the date under More' : 'days'} />
+        <StatCard label="Streak" icon={FlameIcon} value={streak} hint="days in a row" />
+        <StatCard label="Today" icon={ClockIcon} value={<>{minutesToday}<span className="text-base font-normal text-muted-foreground">/{settings.dailyMinutes}</span></>} hint="minutes studied" />
       </div>
 
       </aside>
       <div className="space-y-4 lg:col-start-1 lg:row-start-1">
       {active && (
-        <LinkButton to="/mock/run" className="w-full bg-amber-600 hover:bg-amber-700">Resume mock exam in progress →</LinkButton>
+        <LinkButton to="/mock/run" className="w-full bg-warning text-background hover:bg-warning/90">Resume mock exam in progress <ArrowRightIcon aria-hidden /></LinkButton>
       )}
 
       <Card>
@@ -89,16 +82,16 @@ export default function Today() {
             const to = linkFor(item);
             const body = (
               <>
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-100 text-sm font-bold text-blue-800 dark:bg-blue-900 dark:text-blue-100">{i + 1}</span>
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent text-sm font-bold text-foreground">{i + 1}</span>
                 <span className="flex-1">{item.label}</span>
-                {item.minutes > 0 && <span className="text-xs text-slate-500">~{item.minutes} min</span>}
-                {to && <span aria-hidden className="text-slate-400">›</span>}
+                {item.minutes > 0 && <span className="text-xs text-muted-foreground">~{item.minutes} min</span>}
+                {to && <ChevronRightIcon aria-hidden className="size-4 text-muted-foreground" />}
               </>
             );
             return (
               <li key={i}>
                 {to ? (
-                  <Link to={to} className="flex min-h-14 items-center gap-3 rounded-xl px-2 ring-1 ring-slate-200 hover:bg-slate-50 dark:ring-slate-800 dark:hover:bg-slate-800">{body}</Link>
+                  <Link to={to} className="flex min-h-14 items-center gap-3 rounded-xl px-2 ring-1 ring-border hover:bg-muted">{body}</Link>
                 ) : (
                   <div className="flex min-h-14 items-center gap-3 px-2">{body}</div>
                 )}
@@ -111,8 +104,8 @@ export default function Today() {
       </div>
       {attempts.length === 0 && (
         <Card className="text-sm">
-          <p className="font-semibold">Welcome, Rene 👋</p>
-          <p className="mt-1 text-slate-600 dark:text-slate-400">
+          <p className="font-semibold">Welcome, Rene</p>
+          <p className="mt-1 text-muted-foreground">
             The test has two parts: 33 algebra questions in 46 minutes (no calculator) and 36 reading questions in 51 minutes. Start with the lessons in the Learn tab. The plan always puts your next unread lesson first, then practice. When your test-date email arrives, set it under More.
           </p>
         </Card>

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { ArrowRightIcon, ChevronDownIcon, ChevronUpIcon } from 'lucide-react';
 import { getPassageFor, getQuestion } from '../data/bank';
 import { TOPIC_LABELS, SKILL_LABELS, type AttemptMode, type Question } from '../data/types';
 import { choiceFromKey, useKeys } from '../hooks/useKeys';
@@ -89,9 +90,9 @@ export function QuestionSession({ ids, mode, title }: { ids: string[]; mode: Att
         <Card>
           <h2 className="text-xl font-bold">{title} — done</h2>
           <p className="mt-2 text-3xl font-bold">
-            {correct}/{results.length} <span className="text-lg font-medium text-slate-500">({pct(correct / Math.max(1, results.length))})</span>
+            {correct}/{results.length} <span className="text-lg font-medium text-muted-foreground">({pct(correct / Math.max(1, results.length))})</span>
           </p>
-          <p className="text-sm text-slate-600 dark:text-slate-400">Average {secs(avg)} per question (target ~{Math.round(TARGET_MS.math / 1000)}s)</p>
+          <p className="text-sm text-muted-foreground">Average {secs(avg)} per question (target ~{Math.round(TARGET_MS.math / 1000)}s)</p>
           {misses.length > 0 && <p className="mt-2 text-sm">{misses.length} missed question{misses.length > 1 ? 's were' : ' was'} added to your review queue.</p>}
         </Card>
         <div className="grid grid-cols-2 gap-2">
@@ -108,7 +109,7 @@ export function QuestionSession({ ids, mode, title }: { ids: string[]; mode: Att
   const questionBlock = (
     <div>
       <div className="mb-3 flex items-center justify-between gap-2">
-        <span className="text-sm font-medium text-slate-600 dark:text-slate-400">
+        <span className="text-sm font-medium text-muted-foreground">
           {idx + 1} / {questions.length}
         </span>
         <div className="flex items-center gap-2">
@@ -126,7 +127,7 @@ export function QuestionSession({ ids, mode, title }: { ids: string[]; mode: Att
       <div className="sticky bottom-20 mt-4 md:bottom-4 lg:static">
         {revealed ? (
           <Button className="w-full shadow-lg" onClick={next}>
-            {idx + 1 === questions.length ? 'See results' : 'Next question →'}
+            {idx + 1 === questions.length ? 'See results' : 'Next question'} <ArrowRightIcon aria-hidden />
           </Button>
         ) : (
           <Button className="w-full shadow-lg" onClick={check} disabled={chosen === null}>
@@ -144,11 +145,11 @@ export function QuestionSession({ ids, mode, title }: { ids: string[]; mode: Att
           <Card className="md:sticky md:top-4 md:max-h-[calc(100vh-2rem)] md:overflow-y-auto lg:top-8 lg:max-h-[calc(100vh-4rem)] lg:p-6">
             <button
               type="button"
-              className="mb-2 text-sm font-medium text-blue-700 md:hidden dark:text-blue-300"
+              className="mb-2 text-sm font-medium text-foreground md:hidden"
               onClick={() => setShowPassage((s) => !s)}
               aria-expanded={showPassage}
             >
-              {showPassage ? 'Hide passage ▲' : 'Show passage ▼'}
+              {showPassage ? 'Hide passage' : 'Show passage'} {showPassage ? <ChevronUpIcon className="inline size-4" aria-hidden /> : <ChevronDownIcon className="inline size-4" aria-hidden />}
             </button>
             <div className={`${showPassage ? 'block' : 'hidden'} max-h-[45vh] overflow-y-auto md:block md:max-h-none`}>
               <PassageView passage={passage} highlight={revealed ? (q as { evidence: string }).evidence : undefined} />
@@ -159,7 +160,7 @@ export function QuestionSession({ ids, mode, title }: { ids: string[]; mode: Att
       ) : (
         <Card className="mx-auto max-w-3xl lg:p-6">{questionBlock}</Card>
       )}
-      <p className="mx-auto mt-3 hidden max-w-3xl text-center text-xs text-slate-600 lg:block dark:text-slate-400">
+      <p className="mx-auto mt-3 hidden max-w-3xl text-center text-xs text-muted-foreground lg:block dark:text-muted-foreground">
         Keys: <kbd className="font-mono">1–4</kbd> / <kbd className="font-mono">A–D</kbd> choose · <kbd className="font-mono">Enter</kbd> check, then next
       </p>
     </div>

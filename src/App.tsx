@@ -17,7 +17,7 @@ const MockResults = lazy(() => import('./pages/MockResults'));
 const Stats = lazy(() => import('./pages/Stats'));
 const More = lazy(() => import('./pages/More'));
 
-const wrap = (el: React.ReactNode) => <Suspense fallback={<p className="p-4 text-slate-500">Loading…</p>}>{el}</Suspense>;
+const wrap = (el: React.ReactNode) => <Suspense fallback={<p className="p-4 text-muted-foreground">Loading…</p>}>{el}</Suspense>;
 
 export const routes = [
   {

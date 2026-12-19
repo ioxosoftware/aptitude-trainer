@@ -16,8 +16,8 @@ function TryIt({ block }: { block: Extract<Block, { type: 'try' }> }) {
   const mc = useMemo(() => tryChoices(block), [block]);
   const answered = mc ? chosen !== null : open;
   return (
-    <div className="rounded-xl border-2 border-dashed border-blue-300 p-3 dark:border-blue-800">
-      <p className="mb-1 text-xs font-bold tracking-wide text-blue-700 uppercase dark:text-blue-300">Try it</p>
+    <div className="rounded-xl border-2 border-dashed border-border p-3">
+      <p className="mb-1 text-xs font-bold tracking-wide text-foreground uppercase">Try it</p>
       <MathText text={block.prompt} className="block text-lg" />
       {(mc ? mc.rest : block.body).length > 0 && (
         <div className="mt-2">
@@ -30,9 +30,9 @@ function TryIt({ block }: { block: Extract<Block, { type: 'try' }> }) {
         </div>
       )}
       {answered ? (
-        <div className="mt-3 space-y-2 border-t border-slate-200 pt-3 dark:border-slate-700" aria-live="polite">
+        <div className="mt-3 space-y-2 border-t border-border pt-3" aria-live="polite">
           {mc && (
-            <p className={`font-bold ${chosen === mc.correct ? 'text-green-700 dark:text-green-400' : 'text-red-700 dark:text-red-400'}`}>
+            <p className={`font-bold ${chosen === mc.correct ? 'text-success' : 'text-error'}`}>
               {chosen === mc.correct ? 'Correct!' : `Not quite. The answer is ${'ABCD'[mc.correct]}.`}
             </p>
           )}
@@ -44,7 +44,7 @@ function TryIt({ block }: { block: Extract<Block, { type: 'try' }> }) {
           <LessonBlocks blocks={block.blocks} />
           <button
             type="button"
-            className="text-sm text-slate-600 underline dark:text-slate-400"
+            className="text-sm text-muted-foreground underline dark:text-muted-foreground"
             onClick={() => {
               setOpen(false);
               setChosen(null);
@@ -58,7 +58,7 @@ function TryIt({ block }: { block: Extract<Block, { type: 'try' }> }) {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="mt-3 min-h-11 w-full rounded-lg bg-blue-50 font-semibold text-blue-800 hover:bg-blue-100 dark:bg-blue-950 dark:text-blue-200"
+            className="mt-3 min-h-11 w-full rounded-lg bg-accent font-semibold text-foreground hover:bg-accent"
           >
             Work it out, then show answer
           </button>
@@ -91,7 +91,7 @@ export function LessonBlocks({ blocks }: { blocks: Block[] }) {
             return <DisplayMath key={i} tex={b.tex} />;
           case 'tip':
             return (
-              <div key={i} className="rounded-xl bg-amber-50 p-3 dark:bg-amber-950/40">
+              <div key={i} className="rounded-xl bg-warning/10 p-3">
                 <MathText text={b.text} />
               </div>
             );
@@ -100,13 +100,13 @@ export function LessonBlocks({ blocks }: { blocks: Block[] }) {
               <div key={i} className="overflow-x-auto">
                 <table className="w-full text-left text-sm">
                   <thead>
-                    <tr className="border-b-2 border-slate-300 dark:border-slate-600">
+                    <tr className="border-b-2 border-border">
                       {b.head.map((h, j) => <th key={j} className="px-2 py-1.5 font-semibold"><MathText text={h} /></th>)}
                     </tr>
                   </thead>
                   <tbody>
                     {b.rows.map((r, j) => (
-                      <tr key={j} className="border-b border-slate-200 dark:border-slate-800">
+                      <tr key={j} className="border-b border-border">
                         {r.map((c, k) => <td key={k} className="px-2 py-1.5 align-top"><MathText text={c} /></td>)}
                       </tr>
                     ))}
@@ -116,9 +116,9 @@ export function LessonBlocks({ blocks }: { blocks: Block[] }) {
             );
           case 'example':
             return (
-              <div key={i} className="rounded-xl bg-slate-100 p-3 dark:bg-slate-800">
+              <div key={i} className="rounded-xl bg-muted p-3">
                 <p className="mb-2 font-semibold">
-                  <span className="mr-1 text-xs font-bold tracking-wide text-slate-600 uppercase dark:text-slate-400">Example</span>{' '}
+                  <span className="mr-1 text-xs font-bold tracking-wide text-muted-foreground uppercase dark:text-muted-foreground">Example</span>{' '}
                   <MathText text={b.title} />
                 </p>
                 <LessonBlocks blocks={b.blocks} />

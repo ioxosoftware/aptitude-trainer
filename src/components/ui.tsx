@@ -1,53 +1,70 @@
-import type { ButtonHTMLAttributes, ReactNode } from 'react';
+/**
+ * App-level helpers over the standard shadcn (base-nova / Base UI) components in ./ui/.
+ * Pages use these so touch sizing stays consistent: 44px targets on phones, standard sizes on desktop.
+ */
+import type { ComponentProps, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
+import { Badge } from '@/components/ui/badge';
+import { Button as UIButton, buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 
-export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <div className={`rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800 ${className}`}>{children}</div>;
-}
-
-type Variant = 'primary' | 'secondary' | 'ghost' | 'danger';
-const VARIANTS: Record<Variant, string> = {
-  primary: 'bg-blue-700 text-white hover:bg-blue-800 disabled:bg-slate-400',
-  secondary: 'bg-slate-200 text-slate-900 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700',
-  ghost: 'text-blue-700 hover:bg-blue-50 dark:text-blue-300 dark:hover:bg-slate-800',
-  danger: 'bg-red-700 text-white hover:bg-red-800',
+type Variant = 'primary' | 'secondary' | 'ghost' | 'danger' | 'outline';
+const VARIANT: Record<Variant, 'default' | 'secondary' | 'ghost' | 'destructive' | 'outline'> = {
+  primary: 'default',
+  secondary: 'outline',
+  ghost: 'ghost',
+  danger: 'destructive',
+  outline: 'outline',
 };
+const TOUCH = 'h-11 px-4 text-sm md:h-9';
 
-export function Button({ variant = 'primary', className = '', ...rest }: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: Variant }) {
+export function Card({ children, className = '', ...rest }: ComponentProps<'div'>) {
   return (
-    <button
-      className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 py-2 font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 disabled:cursor-not-allowed ${VARIANTS[variant]} ${className}`}
-      {...rest}
-    />
+    <div className={cn('rounded-xl border border-border/70 bg-card p-4 text-card-foreground shadow-xs', className)} {...rest}>
+      {children}
+    </div>
   );
 }
 
-export function LinkButton({ to, children, variant = 'primary', className = '' }: { to: string; children: ReactNode; variant?: Variant; className?: string }) {
+export function Button({ variant = 'primary', className, ...rest }: Omit<ComponentProps<typeof UIButton>, 'variant'> & { variant?: Variant }) {
+  return <UIButton variant={VARIANT[variant]} size="lg" className={cn(TOUCH, className)} {...rest} />;
+}
+
+export function LinkButton({ to, children, variant = 'primary', className }: { to: string; children: ReactNode; variant?: Variant; className?: string }) {
   return (
-    <Link to={to} className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 py-2 font-semibold transition ${VARIANTS[variant]} ${className}`}>
+    <Link to={to} className={cn(buttonVariants({ variant: VARIANT[variant], size: 'lg' }), TOUCH, className)}>
       {children}
     </Link>
   );
 }
 
-export function PageTitle({ children, sub }: { children: ReactNode; sub?: ReactNode }) {
+/** Page title in the standard PageHeader style (accepts rich text in the description). */
+export function PageTitle({ children, sub, actions }: { children: ReactNode; sub?: ReactNode; actions?: ReactNode }) {
   return (
-    <header className="mb-4">
-      <h1 className="text-2xl font-bold tracking-tight">{children}</h1>
-      {sub && <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{sub}</p>}
-    </header>
+    <div className="animate-rise mb-5 flex flex-wrap items-start justify-between gap-3 border-b pb-4">
+      <div className="space-y-1">
+        <h1 className="text-2xl font-semibold tracking-tight text-balance sm:text-[1.7rem]">{children}</h1>
+        {sub && <p className="max-w-2xl text-sm text-pretty text-muted-foreground">{sub}</p>}
+      </div>
+      {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}
+    </div>
   );
 }
 
-export function Pill({ children, tone = 'slate' }: { children: ReactNode; tone?: 'slate' | 'green' | 'red' | 'amber' | 'blue' }) {
-  const tones = {
-    slate: 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300',
-    green: 'bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-200',
-    red: 'bg-red-100 text-red-800 dark:bg-red-900/50 dark:text-red-200',
-    amber: 'bg-amber-100 text-amber-900 dark:bg-amber-900/50 dark:text-amber-200',
-    blue: 'bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200',
-  };
-  return <span className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ${tones[tone]}`}>{children}</span>;
+type Tone = 'slate' | 'green' | 'red' | 'amber' | 'blue';
+const TONE: Record<Tone, string> = {
+  slate: '',
+  blue: '',
+  green: 'bg-success/12 text-success',
+  red: 'bg-error/12 text-error',
+  amber: 'bg-warning/15 text-warning',
+};
+export function Pill({ children, tone = 'slate' }: { children: ReactNode; tone?: Tone }) {
+  return (
+    <Badge variant={tone === 'blue' ? 'outline' : 'secondary'} className={TONE[tone]}>
+      {children}
+    </Badge>
+  );
 }
 
 export const pct = (x: number | null | undefined) => (x == null ? '—' : `${Math.round(x * 100)}%`);

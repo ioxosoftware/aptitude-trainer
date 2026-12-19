@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { CheckIcon } from 'lucide-react';
 import { makeWarmupItem, WARMUP_MS, type WarmupItem } from '../lib/warmup';
 import { formatClock } from '../lib/dates';
 import { useNow } from '../hooks/useNow';
@@ -53,9 +54,9 @@ export default function Warmup() {
         <PageTitle sub="Rapid-fire, no calculator. Answer as many as you can in 5 minutes.">Warmup</PageTitle>
         {finished && (
           <Card>
-            <p className="text-sm text-slate-600 dark:text-slate-400">Time! Your score</p>
+            <p className="text-sm text-muted-foreground">Time! Your score</p>
             <p className="text-4xl font-bold">
-              {score.correct}<span className="text-xl text-slate-500"> / {score.total}</span>
+              {score.correct}<span className="text-xl text-muted-foreground"> / {score.total}</span>
             </p>
           </Card>
         )}
@@ -74,7 +75,7 @@ export default function Warmup() {
         {recent.length > 0 && (
           <Card>
             <h2 className="mb-2 font-bold">Best score per day</h2>
-            <ul className="divide-y divide-slate-200 text-sm dark:divide-slate-800">
+            <ul className="divide-y divide-border text-sm">
               {recent.map((w) => (
                 <li key={w.day} className="flex justify-between py-2">
                   <span>{w.day}</span>
@@ -93,7 +94,7 @@ export default function Warmup() {
     <div className="mx-auto max-w-md space-y-4">
       <div className="flex items-center justify-between">
         <span className="font-mono text-2xl font-bold tabular-nums" aria-label="time left">{formatClock(left)}</span>
-        <span className="text-lg font-semibold">✓ {score.correct} / {score.total}</span>
+        <span className="flex items-center gap-1 text-lg font-semibold tabular-nums"><CheckIcon className="size-5 text-success" aria-hidden /> {score.correct} / {score.total}</span>
       </div>
       <Card className="py-8 text-center text-3xl">
         <MathText text={item.prompt} />
@@ -105,14 +106,14 @@ export default function Warmup() {
             type="button"
             onClick={() => answer(i)}
             className={`min-h-20 rounded-2xl text-2xl ring-1 transition ${
-              flash && i === item.answer ? 'bg-green-100 ring-green-600 dark:bg-green-900' : 'bg-white ring-slate-300 dark:bg-slate-900 dark:ring-slate-700'
+ flash && i === item.answer ? 'bg-success/10 ring-success' : 'bg-card ring-border'
             }`}
           >
             <MathText text={c} />
           </button>
         ))}
       </div>
-      <p className={`h-6 text-center font-semibold ${flash?.ok ? 'text-green-600' : 'text-red-600'}`} aria-live="polite">
+      <p className={`h-6 text-center font-semibold ${flash?.ok ? 'text-success' : 'text-error'}`} aria-live="polite">
         {flash ? (flash.ok ? 'Correct' : 'Not quite') : ''}
       </p>
     </div>

@@ -1,53 +1,82 @@
-import { NavLink, Outlet, useLocation } from 'react-router-dom';
-import { useEffect } from 'react';
-import { useStore } from '../store/useStore';
-import { LESSONS, TOTAL_SECTIONS } from '../content/lessons';
-import { sectionKey } from '../lib/lessons/parse';
-import { daysUntil } from '../lib/stats';
+import { lazy, Suspense, useEffect, useState } from 'react';
+import { Link, Outlet, useLocation } from 'react-router-dom';
+import { SearchIcon } from 'lucide-react';
+import { useStore } from '@/store/useStore';
+import { LESSONS, TOTAL_SECTIONS } from '@/content/lessons';
+import { sectionKey } from '@/lib/lessons/parse';
+import { daysUntil } from '@/lib/stats';
+import { cn } from '@/lib/utils';
+import { NAV_ITEMS, isActive } from '@/components/nav-items';
+import { ThemeToggle } from '@/components/theme-toggle';
+import { BrandMark } from '@/components/ui/brand-mark';
+import { buttonVariants } from '@/components/ui/button';
 import { ProgressBar } from './Progress';
 
-const NAV = [
-  { to: '/', label: 'Learn', icon: '📘', hint: 'Course lessons' },
-  { to: '/today', label: 'Plan', icon: '☀', hint: "Today's plan" },
-  { to: '/practice', label: 'Practice', icon: '✎', hint: 'Drills & mock exams' },
-  { to: '/stats', label: 'Stats', icon: '▤', hint: 'Progress & accuracy' },
-  { to: '/more', label: 'More', icon: '☰', hint: 'Settings & resources' },
-];
+// Loaded on first open so the palette (Base UI dialog + lesson index search) stays out of the initial bundle.
+const CommandMenu = lazy(() => import('@/components/command-menu').then((m) => ({ default: m.CommandMenu })));
 
-export function useApplyTheme() {
-  const theme = useStore((s) => s.settings.theme);
-  useEffect(() => {
-    const mq = matchMedia('(prefers-color-scheme: dark)');
-    const apply = () => document.documentElement.classList.toggle('dark', theme === 'dark' || (theme === 'system' && mq.matches));
-    apply();
-    mq.addEventListener('change', apply);
-    return () => mq.removeEventListener('change', apply);
-  }, [theme]);
+function NavLinks({ pathname }: { pathname: string }) {
+  return (
+    <nav aria-label="Main" className="stagger-children space-y-0.5">
+      {NAV_ITEMS.map((item) => {
+        const active = isActive(pathname, item.href);
+        const Icon = item.icon;
+        return (
+          <Link
+            key={item.href}
+            to={item.href}
+            aria-current={active ? 'page' : undefined}
+            className={cn(
+              'group/nav relative flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm font-medium transition-all duration-200',
+              active ? 'bg-sidebar-accent text-sidebar-accent-foreground' : 'text-sidebar-foreground/70 hover:bg-sidebar-accent/50 hover:text-sidebar-foreground',
+            )}
+          >
+            <span
+              aria-hidden
+              className={cn(
+                'absolute top-1/2 left-0 h-4 w-1 -translate-y-1/2 rounded-r-full bg-foreground transition-all duration-200',
+                active ? 'opacity-100' : 'opacity-0 group-hover/nav:opacity-40',
+              )}
+            />
+            <Icon
+              className={cn('size-4 shrink-0 transition-colors', active ? 'text-foreground' : 'text-sidebar-foreground/50 group-hover/nav:text-sidebar-foreground/80')}
+              aria-hidden
+            />
+            {item.label}
+          </Link>
+        );
+      })}
+    </nav>
+  );
 }
-
-/** The Learn tab is also active on /learn/* lesson pages. */
-const isOn = (to: string, active: boolean, pathname: string) => active || (to === '/' && pathname.startsWith('/learn'));
 
 function SidebarProgress() {
   const read = useStore((s) => s.readSections);
   const testDate = useStore((s) => s.settings.testDate);
   const done = LESSONS.reduce((n, l) => n + l.sections.filter((s) => read[sectionKey(l.id, s.id)]).length, 0);
   const left = daysUntil(testDate);
+  const frac = done / Math.max(1, TOTAL_SECTIONS);
   return (
-    <div className="space-y-3 rounded-xl bg-slate-100 p-3 text-sm dark:bg-slate-900">
+    <div className="space-y-2.5 rounded-lg border border-sidebar-border bg-background/40 p-3 text-xs">
       <div>
-        <p className="mb-1 flex justify-between font-medium">
+        <p className="mb-1.5 flex justify-between font-medium text-sidebar-foreground">
           <span>Course</span>
-          <span className="text-slate-600 dark:text-slate-400">{Math.round((done / Math.max(1, TOTAL_SECTIONS)) * 100)}%</span>
+          <span className="tabular-nums text-muted-foreground">{Math.round(frac * 100)}%</span>
         </p>
-        <ProgressBar value={done / Math.max(1, TOTAL_SECTIONS)} label="Course progress" />
-        <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{done} of {TOTAL_SECTIONS} sections read</p>
+        <ProgressBar value={frac} label="Course progress" />
+        <p className="mt-1.5 text-muted-foreground tabular-nums">
+          {done} of {TOTAL_SECTIONS} sections read
+        </p>
       </div>
-      <p className="border-t border-slate-200 pt-2 text-slate-700 dark:border-slate-800 dark:text-slate-300">
+      <p className="border-t border-sidebar-border pt-2 text-muted-foreground">
         {left === null ? (
-          <NavLink to="/more" className="underline">Set your test date</NavLink>
+          <Link to="/more" className="underline underline-offset-4 hover:text-foreground">
+            Set your test date
+          </Link>
         ) : left >= 0 ? (
-          <><strong className="text-lg">{left}</strong> day{left === 1 ? '' : 's'} to the test</>
+          <>
+            <span className="text-base font-semibold text-foreground tabular-nums">{left}</span> day{left === 1 ? '' : 's'} to the test
+          </>
         ) : (
           'Test date has passed'
         )}
@@ -57,89 +86,122 @@ function SidebarProgress() {
 }
 
 export function Layout() {
-  useApplyTheme();
   const { pathname } = useLocation();
   const inExam = pathname.startsWith('/mock/run');
+  const [cmdOpen, setCmdOpen] = useState(false);
+  const [cmdLoaded, setCmdLoaded] = useState(false);
+  useEffect(() => {
+    if (cmdOpen) setCmdLoaded(true);
+  }, [cmdOpen]);
+
+  // ⌘K / Ctrl+K opens the command palette from anywhere (not during a timed exam).
+  useEffect(() => {
+    if (inExam) return;
+    function onKey(e: KeyboardEvent) {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setCmdOpen((v) => !v);
+      }
+    }
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [inExam]);
+
+  const section = NAV_ITEMS.find((n) => isActive(pathname, n.href))?.label ?? '';
+
   return (
-    <div className="min-h-dvh lg:flex">
+    <div className="flex min-h-dvh">
+      <a
+        href="#main-content"
+        className="sr-only top-4 left-4 z-[60] rounded-md bg-primary px-3 py-2 text-sm font-medium text-primary-foreground focus:not-sr-only focus:fixed"
+      >
+        Skip to content
+      </a>
+
       {!inExam && (
-        <aside className="sticky top-0 hidden h-dvh w-60 shrink-0 flex-col gap-6 border-r border-slate-200 bg-white px-4 py-5 lg:flex xl:w-64 dark:border-slate-800 dark:bg-slate-950">
-          <span className="px-2 text-lg font-bold">⚡ Aptitude Trainer</span>
-          <nav aria-label="Main">
-            <ul className="space-y-1">
-              {NAV.map((n) => (
-                <li key={n.to}>
-                  <NavLink
-                    to={n.to}
-                    end={n.to === '/'}
-                    className={({ isActive }) =>
-                      `flex min-h-11 items-center gap-3 rounded-lg px-3 py-2 font-medium transition ${
-                        isOn(n.to, isActive, pathname)
-                          ? 'bg-blue-700 text-white'
-                          : 'text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
-                      }`
-                    }
-                  >
-                    <span aria-hidden className="w-5 text-center">{n.icon}</span>
-                    <span className="flex-1">{n.label}</span>
-                  </NavLink>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <div className="mt-auto">
+        <aside className="sticky top-0 hidden h-dvh w-56 shrink-0 flex-col border-r bg-sidebar text-sidebar-foreground lg:flex">
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-foreground/[0.04] to-transparent" />
+          <div className="relative px-4 py-4">
+            <BrandMark href="/" />
+          </div>
+          <div className="relative px-3 pb-2">
+            <button
+              type="button"
+              onClick={() => setCmdOpen(true)}
+              className="flex w-full items-center gap-2 rounded-lg border border-sidebar-border bg-background/40 px-2.5 py-2 text-sm text-muted-foreground transition-colors hover:bg-background/70 hover:text-foreground"
+            >
+              <SearchIcon className="size-4 shrink-0" aria-hidden />
+              <span className="flex-1 text-left">Search…</span>
+              <kbd className="rounded border bg-muted px-1.5 py-0.5 font-mono text-[0.65rem]">⌘K</kbd>
+            </button>
+          </div>
+          <div className="relative flex-1 overflow-y-auto px-3">
+            <NavLinks pathname={pathname} />
+          </div>
+          <div className="relative flex flex-col gap-3 border-t border-sidebar-border p-3">
             <SidebarProgress />
+            <div className="flex items-center justify-between">
+              <span className="text-xs text-muted-foreground">Theme</span>
+              <ThemeToggle />
+            </div>
           </div>
         </aside>
       )}
 
-      <div className="min-w-0 flex-1">
+      <div className="flex min-w-0 flex-1 flex-col">
         {!inExam && (
-          <header className="mx-auto hidden max-w-5xl items-center justify-between px-4 py-3 md:flex lg:hidden">
-            <span className="text-lg font-bold">⚡ Aptitude Trainer</span>
-            <nav className="flex gap-1" aria-label="Main">
-              {NAV.map((n) => (
-                <NavLink
-                  key={n.to}
-                  to={n.to}
-                  end={n.to === '/'}
-                  className={({ isActive }) =>
-                    `rounded-lg px-3 py-2 text-sm font-medium ${isOn(n.to, isActive, pathname) ? 'bg-blue-700 text-white' : 'hover:bg-slate-200 dark:hover:bg-slate-800'}`
-                  }
-                >
-                  {n.label}
-                </NavLink>
-              ))}
-            </nav>
+          <header className="sticky top-0 z-30 flex items-center justify-between border-b bg-background/80 px-4 py-2.5 backdrop-blur lg:hidden">
+            <div className="flex min-w-0 items-center gap-2">
+              <BrandMark href="/" className="text-sm" />
+              {section && <span className="truncate text-sm text-muted-foreground">/ {section}</span>}
+            </div>
+            <div className="flex items-center gap-0.5">
+              <button type="button" aria-label="Search" onClick={() => setCmdOpen(true)} className={cn(buttonVariants({ variant: 'ghost', size: 'icon-sm' }))}>
+                <SearchIcon />
+              </button>
+              <ThemeToggle />
+            </div>
           </header>
         )}
-        <main className={`mx-auto max-w-6xl px-4 pt-4 lg:px-8 lg:pt-8 ${inExam ? 'pb-6' : 'pb-28 md:pb-8'}`}>
-          <Outlet />
+
+        {cmdLoaded && (
+          <Suspense fallback={null}>
+            <CommandMenu open={cmdOpen} onOpenChange={setCmdOpen} />
+          </Suspense>
+        )}
+
+        <main id="main-content" className={cn('mx-auto w-full max-w-6xl min-w-0 flex-1 px-4 pt-4 md:px-6 lg:px-8 lg:pt-8', inExam ? 'pb-6' : 'pb-28 lg:pb-10')}>
+          {/* Re-keying on the route gives each page a soft fade-in on navigation. */}
+          <div key={pathname} className="animate-in duration-500 fade-in">
+            <Outlet />
+          </div>
         </main>
       </div>
 
       {!inExam && (
-        <nav
-          aria-label="Main"
-          className="pb-safe fixed inset-x-0 bottom-0 z-20 border-t border-slate-200 bg-white/95 backdrop-blur md:hidden dark:border-slate-800 dark:bg-slate-950/95"
-        >
+        <nav aria-label="Main" className="pb-safe fixed inset-x-0 bottom-0 z-20 border-t bg-background/90 backdrop-blur lg:hidden">
           <ul className="grid grid-cols-5">
-            {NAV.map((n) => (
-              <li key={n.to}>
-                <NavLink
-                  to={n.to}
-                  end={n.to === '/'}
-                  className={({ isActive }) =>
-                    `flex min-h-16 flex-col items-center justify-center gap-0.5 text-xs font-medium ${
-                      isOn(n.to, isActive, pathname) ? 'text-blue-700 dark:text-blue-300' : 'text-slate-600 dark:text-slate-400'
-                    }`
-                  }
-                >
-                  <span aria-hidden className="text-xl leading-none">{n.icon}</span>
-                  {n.label}
-                </NavLink>
-              </li>
-            ))}
+            {NAV_ITEMS.map((n) => {
+              const active = isActive(pathname, n.href);
+              const Icon = n.icon;
+              return (
+                <li key={n.href}>
+                  <Link
+                    to={n.href}
+                    aria-current={active ? 'page' : undefined}
+                    className={cn(
+                      'flex min-h-16 flex-col items-center justify-center gap-1 text-xs font-medium transition-colors',
+                      active ? 'text-foreground' : 'text-muted-foreground hover:text-foreground',
+                    )}
+                  >
+                    <span className={cn('flex h-7 w-12 items-center justify-center rounded-full transition-colors', active && 'bg-accent')}>
+                      <Icon className="size-[1.15rem]" aria-hidden />
+                    </span>
+                    {n.label}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </nav>
       )}

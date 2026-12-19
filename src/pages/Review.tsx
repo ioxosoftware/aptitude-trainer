@@ -27,7 +27,7 @@ export default function Review() {
       <PageTitle sub="Missed questions come back after 1, 3, 7 and 14 days. Two correct in a row at 14 days retires them.">Review my misses</PageTitle>
       <Card>
         <p className="text-3xl font-bold">{due.length}</p>
-        <p className="text-sm text-slate-600 dark:text-slate-400">due today · {active.length} in the queue · {retired} retired</p>
+        <p className="text-sm text-muted-foreground">due today · {active.length} in the queue · {retired} retired</p>
         <Button className="mt-4 w-full" disabled={!due.length} onClick={() => setStarted(due.slice(0, 30))}>
           {due.length ? `Review ${Math.min(30, due.length)} now` : 'Nothing due — nice!'}
         </Button>
@@ -42,8 +42,8 @@ export default function Review() {
             {tally.map((t) => (
               <li key={t.type} className="flex items-center gap-2">
                 <span className="w-32 shrink-0">{ERROR_LABELS[t.type]}</span>
-                <span className="h-3 rounded bg-blue-600" style={{ width: `${Math.max(4, t.share * 100)}%` }} />
-                <span className="text-slate-500">{t.count}</span>
+                <span className="h-3 rounded bg-primary" style={{ width: `${Math.max(4, t.share * 100)}%` }} />
+                <span className="text-muted-foreground">{t.count}</span>
               </li>
             ))}
           </ul>

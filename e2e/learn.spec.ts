@@ -18,7 +18,7 @@ test('course: open a lesson, mark sections read, progress persists', async ({ pa
   await expect(page.getByText(/min · 1 of \d+ sections read/)).toBeVisible();
 
   await page.getByRole('button', { name: 'Mark whole lesson as read' }).click();
-  await expect(page.getByText('✓ Lesson complete')).toBeVisible();
+  await expect(page.getByText('Lesson complete')).toBeVisible();
 
   await page.goto('/');
   await expect(page.getByText(/1 of \d+ lessons done/)).toBeVisible();

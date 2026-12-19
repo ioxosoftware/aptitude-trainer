@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { ChevronRightIcon, PartyPopperIcon } from 'lucide-react';
 import { LESSONS, lessonById, lessonsInUnit, nextUnreadLesson, TOTAL_SECTIONS } from '../content/lessons';
 import { UNITS } from '../content/units';
 import { sectionKey } from '../lib/lessons/parse';
@@ -33,10 +34,10 @@ export default function Learn() {
       <aside className="space-y-4 lg:sticky lg:top-8 lg:col-start-2 lg:row-start-1">
 
       {current ? (
-        <Card className="ring-2 ring-blue-600">
-          <p className="text-xs font-bold tracking-wide text-blue-700 uppercase dark:text-blue-300">{readCount(current, read) ? 'Continue' : 'Up next'}</p>
+        <Card className="border-foreground/25 shadow-sm">
+          <p className="text-xs font-bold tracking-wide text-foreground uppercase">{readCount(current, read) ? 'Continue' : 'Up next'}</p>
           <h2 className="mt-1 text-xl font-bold">{current.title}</h2>
-          <p className="text-sm text-slate-600 dark:text-slate-400">
+          <p className="text-sm text-muted-foreground">
             {UNITS.find((u) => u.id === current.unit)?.title} · {current.minutes} min
             {nextSection && <> · next: {plain(nextSection.title)}</>}
           </p>
@@ -46,18 +47,18 @@ export default function Learn() {
         </Card>
       ) : (
         <Card className="text-center">
-          <p className="text-lg font-bold">🎉 You've read the whole course.</p>
-          <p className="text-sm text-slate-600 dark:text-slate-400">Keep sharp with drills and mock exams in Practice.</p>
+          <p className="flex items-center justify-center gap-2 text-lg font-semibold"><PartyPopperIcon className="size-5" aria-hidden /> You've read the whole course.</p>
+          <p className="text-sm text-muted-foreground">Keep sharp with drills and mock exams in Practice.</p>
         </Card>
       )}
         <Card className="hidden lg:block">
           <h2 className="mb-3 font-bold">Your progress</h2>
           <ProgressBar value={TOTAL_SECTIONS ? doneSections / TOTAL_SECTIONS : 0} label="Course progress" />
           <dl className="mt-3 grid grid-cols-2 gap-3 text-sm">
-            <div><dt className="text-slate-600 dark:text-slate-400">Lessons done</dt><dd className="text-2xl font-bold">{doneLessons}<span className="text-sm font-normal text-slate-500">/{LESSONS.length}</span></dd></div>
-            <div><dt className="text-slate-600 dark:text-slate-400">Sections read</dt><dd className="text-2xl font-bold">{doneSections}<span className="text-sm font-normal text-slate-500">/{TOTAL_SECTIONS}</span></dd></div>
+            <div><dt className="text-muted-foreground">Lessons done</dt><dd className="text-2xl font-bold">{doneLessons}<span className="text-sm font-normal text-muted-foreground">/{LESSONS.length}</span></dd></div>
+            <div><dt className="text-muted-foreground">Sections read</dt><dd className="text-2xl font-bold">{doneSections}<span className="text-sm font-normal text-muted-foreground">/{TOTAL_SECTIONS}</span></dd></div>
           </dl>
-          <p className="mt-3 text-xs text-slate-600 dark:text-slate-400">Work through the units in order; each builds on the last. The reading unit can be mixed in any time.</p>
+          <p className="mt-3 text-xs text-muted-foreground">Work through the units in order; each builds on the last. The reading unit can be mixed in any time.</p>
         </Card>
       </aside>
 
@@ -70,23 +71,23 @@ export default function Learn() {
           const open = current?.unit === u.id || (done > 0 && done < total);
           return (
             <li key={u.id}>
-              <details open={open} className="group rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+              <details open={open} className="group rounded-2xl bg-card shadow-sm ring-1 ring-border">
                 <summary className="flex min-h-16 cursor-pointer list-none items-center gap-3 p-4">
                   <StatusDot read={done} total={total} />
                   <div className="flex-1">
-                    <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Unit {ui + 1}</p>
+                    <p className="text-xs font-semibold text-muted-foreground">Unit {ui + 1}</p>
                     <p className="font-bold leading-tight">{u.title}</p>
-                    <p className="text-sm text-slate-600 dark:text-slate-400">{u.blurb}</p>
+                    <p className="text-sm text-muted-foreground">{u.blurb}</p>
                   </div>
-                  <span aria-hidden className="text-slate-400 transition group-open:rotate-90">›</span>
+                  <ChevronRightIcon aria-hidden className="size-4 text-muted-foreground transition group-open:rotate-90" />
                 </summary>
-                <ul className="border-t border-slate-200 px-2 pb-2 dark:border-slate-800">
+                <ul className="border-t border-border px-2 pb-2">
                   {lessons.map((l) => (
                     <li key={l.id}>
-                      <Link to={`/learn/${l.id}`} className="flex min-h-14 items-center gap-3 rounded-xl px-2 py-2 hover:bg-slate-50 dark:hover:bg-slate-800">
+                      <Link to={`/learn/${l.id}`} className="flex min-h-14 items-center gap-3 rounded-xl px-2 py-2 hover:bg-muted">
                         <StatusDot read={readCount(l, read)} total={l.sections.length} />
                         <span className="flex-1">{l.title}</span>
-                        <span className="text-xs text-slate-500 dark:text-slate-400">{l.minutes} min</span>
+                        <span className="text-xs text-muted-foreground">{l.minutes} min</span>
                       </Link>
                     </li>
                   ))}

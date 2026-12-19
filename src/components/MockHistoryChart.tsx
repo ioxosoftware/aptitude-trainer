@@ -5,7 +5,7 @@ import { useStore } from '../store/useStore';
 export default function MockHistory() {
   const mocks = useStore((s) => s.mocks);
   const c = chartColors(useDark());
-  if (!mocks.length) return <p className="text-sm text-slate-500">Take a mock exam to start the chart.</p>;
+  if (!mocks.length) return <p className="text-sm text-muted-foreground">Take a mock exam to start the chart.</p>;
   const data = mocks.map((m, i) => ({
     name: `#${i + 1}`,
     Math: Math.round((m.mathCorrect / m.mathTotal) * 100),
@@ -28,10 +28,10 @@ export default function MockHistory() {
         </ResponsiveContainer>
       </div>
       <details className="mt-2 text-sm">
-        <summary className="cursor-pointer text-slate-500">Table view</summary>
+        <summary className="cursor-pointer text-muted-foreground">Table view</summary>
         <table className="mt-2 w-full text-left">
-          <thead><tr className="text-slate-500"><th className="font-medium">Mock</th><th className="font-medium">Date</th><th className="font-medium">Math</th><th className="font-medium">Reading</th></tr></thead>
-          <tbody>{data.map((d) => <tr key={d.name} className="border-t border-slate-200 dark:border-slate-800"><td className="py-1">{d.name}</td><td>{d.date}</td><td>{d.Math}%</td><td>{d.Reading}%</td></tr>)}</tbody>
+          <thead><tr className="text-muted-foreground"><th className="font-medium">Mock</th><th className="font-medium">Date</th><th className="font-medium">Math</th><th className="font-medium">Reading</th></tr></thead>
+          <tbody>{data.map((d) => <tr key={d.name} className="border-t border-border"><td className="py-1">{d.name}</td><td>{d.date}</td><td>{d.Math}%</td><td>{d.Reading}%</td></tr>)}</tbody>
         </table>
       </details>
     </>

@@ -22,6 +22,16 @@ Mobile-first, works offline (PWA), keeps all progress in `localStorage` on the d
 - **More**: test date, daily minutes, theme, JSON export/import, resources.
 - Desktop keys: `1–4` / `A–D` answer, `Enter` check/next, `F` flag, `←/→` navigate (mock).
 
+## UI stack (ioxosoftware standard)
+
+Same UI conventions as the other ioxosoftware apps (capitalfinder, trading, platinum-programming-sales), on Vite instead of Next.js because this is a static, offline-capable PWA:
+
+- **shadcn/ui, `base-nova` style, on Base UI** (`@base-ui/react`), not Radix: no `asChild`. A link styled as a button = `buttonVariants()` on a react-router `<Link>`; polymorphic components use Base UI's `render` prop. Components live in `src/components/ui/` and were copied from capitalfinder; `components.json` matches.
+- **Tailwind v4** + `tw-animate-css` + `shadcn/tailwind.css`; `cn()` = clsx + tailwind-merge (`src/lib/utils.ts`); variants with class-variance-authority.
+- **Monochrome OKLCH tokens** (`src/index.css`), radius 0.7rem, Geist / Geist Mono (bundled via @fontsource so it works offline). The only hues are status tokens: `success`, `error`, `warning` (answer feedback, read marks, evidence highlight).
+- **lucide-react** icons, **sonner** toasts, **next-themes** (class strategy) for light/dark.
+- App shell: sidebar with brand mark, ⌘K command menu (pages, all lessons, actions), theme toggle; phones get the standard top bar plus a bottom tab bar for one-handed use. Shared app-level wrappers (touch-sized `Button`, `Card`, `PageTitle`, `Pill`) are in `src/components/ui.tsx`.
+
 ## Commands
 
 ```bash

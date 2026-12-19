@@ -1,4 +1,7 @@
 import { useRef, useState } from 'react';
+import { useTheme } from 'next-themes';
+import { Input } from '@/components/ui/input';
+import { ArrowUpRightIcon } from 'lucide-react';
 import { makeBackup, parseBackup } from '../lib/backup';
 import { dayKey } from '../lib/dates';
 import { snapshot, useStore } from '../store/useStore';
@@ -18,6 +21,7 @@ export default function More() {
   const replaceAll = useStore((s) => s.replaceAll);
   const resetAll = useStore((s) => s.resetAll);
   const fileRef = useRef<HTMLInputElement>(null);
+  const { theme = 'system', setTheme } = useTheme();
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
 
   function exportJson() {
@@ -52,23 +56,31 @@ export default function More() {
         <div className="space-y-4">
           <label className="block text-sm font-semibold">
             Test date
-            <input
+            <Input
               type="date"
               value={settings.testDate ?? ''}
               onChange={(e) => setSettings({ testDate: e.target.value || undefined })}
-              className="mt-1 block min-h-12 w-full rounded-xl bg-white px-3 ring-1 ring-slate-300 dark:bg-slate-900 dark:ring-slate-700"
+              className="mt-1.5 h-11 md:h-9"
             />
-            <span className="font-normal text-slate-500">Set it when the scheduling email arrives. The plan adjusts for the final week.</span>
+            <span className="font-normal text-muted-foreground">Set it when the scheduling email arrives. The plan adjusts for the final week.</span>
           </label>
           <label className="block text-sm font-semibold">
             Daily study minutes: {settings.dailyMinutes}
-            <input type="range" min={15} max={120} step={5} value={settings.dailyMinutes} onChange={(e) => setSettings({ dailyMinutes: Number(e.target.value) })} className="mt-2 block w-full" />
+            <input type="range" min={15} max={120} step={5} value={settings.dailyMinutes} onChange={(e) => setSettings({ dailyMinutes: Number(e.target.value) })} className="mt-2 block w-full accent-foreground" />
           </label>
           <fieldset>
             <legend className="text-sm font-semibold">Theme</legend>
             <div className="mt-1 grid grid-cols-3 gap-2">
               {(['system', 'light', 'dark'] as Theme[]).map((t) => (
-                <Button key={t} variant={settings.theme === t ? 'primary' : 'secondary'} onClick={() => setSettings({ theme: t })} aria-pressed={settings.theme === t}>
+                <Button
+                  key={t}
+                  variant={theme === t ? 'primary' : 'secondary'}
+                  onClick={() => {
+                    setTheme(t);
+                    setSettings({ theme: t });
+                  }}
+                  aria-pressed={theme === t}
+                >
                   {t[0].toUpperCase() + t.slice(1)}
                 </Button>
               ))}
@@ -79,17 +91,17 @@ export default function More() {
 
       <Card>
         <h2 className="mb-1 font-bold">Backup</h2>
-        <p className="mb-3 text-sm text-slate-600 dark:text-slate-400">Progress lives only on this device. Export a backup now and then, or to move to another device.</p>
+        <p className="mb-3 text-sm text-muted-foreground">Progress lives only on this device. Export a backup now and then, or to move to another device.</p>
         <div className="grid grid-cols-2 gap-2">
           <Button variant="secondary" onClick={exportJson}>Export JSON</Button>
           <Button variant="secondary" onClick={() => fileRef.current?.click()}>Import JSON</Button>
         </div>
         <input ref={fileRef} type="file" accept="application/json,.json" className="hidden" data-testid="import-file" onChange={(e) => e.target.files?.[0] && importJson(e.target.files[0])} />
-        {msg && <p role="status" className={`mt-2 text-sm ${msg.ok ? 'text-green-700 dark:text-green-400' : 'text-red-700 dark:text-red-400'}`}>{msg.text}</p>}
+        {msg && <p role="status" className={`mt-2 text-sm ${msg.ok ? 'text-success' : 'text-error'}`}>{msg.text}</p>}
       </Card>
 
       <Card>
-        <h2 className="mb-2 font-bold text-red-700 dark:text-red-400">Danger zone</h2>
+        <h2 className="mb-2 font-bold text-error">Danger zone</h2>
         <Button variant="danger" className="w-full" onClick={() => confirm('Erase ALL progress on this device? Export a backup first if unsure.') && resetAll()}>
           Erase all progress
         </Button>
@@ -101,9 +113,9 @@ export default function More() {
         <ul className="space-y-2">
           {RESOURCES.map((r) => (
             <li key={r.href}>
-              <a href={r.href} target="_blank" rel="noreferrer" className="block rounded-xl p-2 ring-1 ring-slate-200 hover:bg-slate-50 dark:ring-slate-800 dark:hover:bg-slate-800">
-                <span className="font-semibold text-blue-700 dark:text-blue-300">{r.title} ↗</span>
-                <span className="block text-sm text-slate-600 dark:text-slate-400">{r.note}</span>
+              <a href={r.href} target="_blank" rel="noreferrer" className="block rounded-xl p-2 ring-1 ring-border hover:bg-muted">
+                <span className="font-semibold text-foreground">{r.title} <ArrowUpRightIcon className="inline size-4" aria-hidden /></span>
+                <span className="block text-sm text-muted-foreground">{r.note}</span>
               </a>
             </li>
           ))}

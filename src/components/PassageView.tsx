@@ -11,7 +11,7 @@ export function PassageView({ passage, highlight }: { passage: Passage; highligh
         const idx = highlight ? para.indexOf(highlight) : -1;
         return (
           <p key={i} className="flex gap-2">
-            <span className="mt-0.5 shrink-0 text-xs font-semibold text-slate-400" aria-hidden>
+            <span className="mt-0.5 shrink-0 text-xs font-semibold text-muted-foreground" aria-hidden>
               {i + 1}
             </span>
             <span>

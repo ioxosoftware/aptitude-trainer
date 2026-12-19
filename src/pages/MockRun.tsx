@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { AlarmClockIcon, ArrowLeftIcon, ArrowRightIcon, ChevronDownIcon, FlagIcon } from 'lucide-react';
 import { Navigate, useNavigate } from 'react-router-dom';
 import { getPassage, getQuestion } from '../data/bank';
 import { choiceFromKey, useKeys } from '../hooks/useKeys';
@@ -117,10 +118,10 @@ export default function MockRun() {
     return (
       <div className="mx-auto max-w-md space-y-4 pt-8 text-center">
         <h1 className="text-2xl font-bold">Math section complete</h1>
-        <p className="text-slate-600 dark:text-slate-400">Take a short break: stand up, drink water, breathe. Reading starts automatically when the break ends.</p>
+        <p className="text-muted-foreground">Take a short break: stand up, drink water, breathe. Reading starts automatically when the break ends.</p>
         <p className="font-mono text-5xl font-bold tabular-nums" aria-label="break time left">{formatClock(left)}</p>
         <Button className="w-full" onClick={startReading}>Start reading section now</Button>
-        <p className="text-xs text-slate-500">You can't go back to math once reading starts.</p>
+        <p className="text-xs text-muted-foreground">You can't go back to math once reading starts.</p>
       </div>
     );
   }
@@ -135,15 +136,15 @@ export default function MockRun() {
 
   return (
     <div className="space-y-3">
-      <div className="sticky top-0 z-10 -mx-4 flex items-center justify-between gap-2 border-b border-slate-200 bg-slate-50/95 px-4 py-2 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
+      <div className="sticky top-0 z-10 -mx-4 flex items-center justify-between gap-2 border-b border-border bg-background/90 px-4 py-2 backdrop-blur">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{sectionName}</p>
-          <p className={`text-xs ${behind > 0 ? 'text-amber-600 dark:text-amber-400' : 'text-green-700 dark:text-green-400'}`} data-testid="pace">
+          <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{sectionName}</p>
+          <p className={`text-xs ${behind > 0 ? 'text-warning' : 'text-success'}`} data-testid="pace">
             {behind > 0 ? `Behind by ${behind} question${behind > 1 ? 's' : ''}` : 'On pace'} · {answered}/{ids.length} answered
           </p>
         </div>
         <span
-          className={`font-mono text-2xl font-bold tabular-nums ${left <= 5 * 60_000 ? 'text-red-600' : left <= 10 * 60_000 ? 'text-amber-600' : ''}`}
+          className={`font-mono text-2xl font-bold tabular-nums ${left <= 5 * 60_000 ? 'text-error' : left <= 10 * 60_000 ? 'text-warning' : ''}`}
           data-testid="countdown"
           aria-label="time left"
         >
@@ -152,8 +153,8 @@ export default function MockRun() {
       </div>
 
       {warning && (
-        <div role="alert" className="rounded-xl bg-amber-100 p-3 text-center font-semibold text-amber-900 dark:bg-amber-900 dark:text-amber-100">
-          ⏰ {warning}
+        <div role="alert" className="rounded-xl bg-warning/10 p-3 text-center font-semibold text-warning dark:text-warning">
+          <AlarmClockIcon className="mr-1.5 inline size-4 align-[-3px]" aria-hidden />{warning}
         </div>
       )}
 
@@ -161,11 +162,11 @@ export default function MockRun() {
       <div className="space-y-3">
       <div className="flex items-center justify-between">
         <Button variant="secondary" className="lg:hidden" onClick={() => setShowGrid((s) => !s)} aria-expanded={showGrid}>
-          Q {current + 1} of {ids.length} ▾
+          Q {current + 1} of {ids.length} <ChevronDownIcon aria-hidden />
         </Button>
         <span className="hidden text-lg font-semibold lg:inline">Question {current + 1} of {ids.length}</span>
         <Button variant={isFlagged ? 'primary' : 'secondary'} onClick={toggleFlag} aria-pressed={isFlagged}>
-          🚩 {isFlagged ? 'Flagged' : 'Flag'}
+          <FlagIcon className={isFlagged ? 'fill-current' : ''} aria-hidden /> {isFlagged ? 'Flagged' : 'Flag'}
         </Button>
       </div>
       {showGrid && (
@@ -193,9 +194,9 @@ export default function MockRun() {
       </div>
 
       <div className="grid grid-cols-2 gap-2">
-        <Button variant="secondary" onClick={() => go(current - 1)} disabled={current === 0}>← Prev</Button>
+        <Button variant="secondary" onClick={() => go(current - 1)} disabled={current === 0}><ArrowLeftIcon aria-hidden /> Prev</Button>
         {current < ids.length - 1 ? (
-          <Button onClick={() => go(current + 1)}>Next →</Button>
+          <Button onClick={() => go(current + 1)}>Next <ArrowRightIcon aria-hidden /></Button>
         ) : (
           <Button onClick={() => setConfirming(true)}>Finish section</Button>
         )}
@@ -204,11 +205,11 @@ export default function MockRun() {
       </div>
       <aside className="hidden space-y-3 lg:sticky lg:top-20 lg:block">
         <Card>
-          <h2 className="mb-3 text-sm font-bold tracking-wide text-slate-600 uppercase dark:text-slate-400">Questions</h2>
+          <h2 className="mb-3 text-sm font-bold tracking-wide text-muted-foreground uppercase dark:text-muted-foreground">Questions</h2>
           <Navigator ids={ids} current={current} answers={session.answers} flagged={session.flagged} onJump={go} columns="grid-cols-6" />
-          <p className="mt-3 text-xs text-slate-600 dark:text-slate-400">Filled = answered · 🚩 = flagged</p>
+          <p className="mt-3 text-xs text-muted-foreground">Filled = answered · flag = flagged</p>
         </Card>
-        <p className="text-xs text-slate-600 dark:text-slate-400">
+        <p className="text-xs text-muted-foreground">
           Keys: <kbd className="font-mono">1–4</kbd>/<kbd className="font-mono">A–D</kbd> answer · <kbd className="font-mono">F</kbd> flag · <kbd className="font-mono">← →</kbd> move
         </p>
       </aside>

@@ -8,7 +8,7 @@ test('full mock exam: timing, warnings, auto-submit, results, persistence', asyn
   // Math section: 46:00 countdown
   await expect(page.getByTestId('countdown')).toHaveText('46:00');
   await page.getByRole('button', { name: /^A/ }).first().click();
-  await page.getByRole('button', { name: 'Next →' }).click();
+  await page.getByRole('button', { name: /^Next/ }).click();
   await page.getByRole('button', { name: /Flag/ }).click();
   await expect(page.getByTestId('pace')).toContainText(/1\/\d+ answered/);
 
@@ -59,5 +59,5 @@ test('drill shows a worked solution and progress survives export/import', async 
   await page.getByTestId('import-file').setInputFiles(path!);
   await expect(page.getByRole('status')).toHaveText('Progress restored from backup.');
   await page.goto('/stats');
-  await expect(page.getByText('Questions').locator('..')).toContainText('1');
+  await expect(page.getByText('Questions', { exact: true }).locator('xpath=ancestor::div[contains(@class,"rounded-xl")][1]')).toContainText('1');
 });

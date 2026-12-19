@@ -10,9 +10,10 @@ export function useDark(): boolean {
   return dark;
 }
 
-/** Validated chart palette (dataviz default slots 1–2), selected per mode. */
-export function chartColors(dark: boolean) {
-  return dark
-    ? { s1: '#338ced', s2: '#e76624', text: '#9c9c9c', grid: '#333333', surface: '#0f172a' }
-    : { s1: '#257de0', s2: '#f47230', text: '#666666', grid: '#e5e5e5', surface: '#ffffff' };
+/**
+ * Chart colours come from the monochrome theme tokens (ioxosoftware standard): series are told apart by
+ * lightness and line style (solid vs dashed) plus a legend and direct labels — never by hue alone.
+ */
+export function chartColors(_dark?: boolean) {
+  return { s1: 'var(--chart-1)', s2: 'var(--chart-3)', text: 'var(--muted-foreground)', grid: 'var(--border)', surface: 'var(--popover)' };
 }

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { ChevronDownIcon, ChevronUpIcon, LightbulbIcon } from 'lucide-react';
 import { useParams } from 'react-router-dom';
 import { getPassageFor, getQuestion } from '../data/bank';
 import { TOPIC_LABELS, SKILL_LABELS, type Question } from '../data/types';
@@ -25,7 +26,7 @@ function Breakdown({ ids, answers, label }: { ids: string[]; answers: Record<str
       {[...groups.entries()].sort((a, b) => a[1].c / a[1].n - b[1].c / b[1].n).map(([k, g]) => (
         <li key={k} className="flex justify-between gap-2">
           <span>{k}</span>
-          <span className={g.c / g.n < 0.6 ? 'font-semibold text-red-700 dark:text-red-400' : ''}>{g.c}/{g.n}</span>
+          <span className={g.c / g.n < 0.6 ? 'font-semibold text-error' : ''}>{g.c}/{g.n}</span>
         </li>
       ))}
     </ul>
@@ -40,21 +41,21 @@ function Missed({ id, chosen, ms }: { id: string; chosen: number | null; ms: num
     <li className="py-2">
       <button type="button" className="flex w-full items-start justify-between gap-2 text-left" onClick={() => setOpen((o) => !o)} aria-expanded={open}>
         <MathText text={q.prompt} className="line-clamp-2 flex-1" />
-        <span className="shrink-0 text-xs text-slate-500">{secs(ms)} {open ? '▲' : '▼'}</span>
+        <span className="shrink-0 text-xs text-muted-foreground">{secs(ms)} {open ? <ChevronUpIcon className="inline size-4" aria-hidden /> : <ChevronDownIcon className="inline size-4" aria-hidden />}</span>
       </button>
       {open && (
         <div className="mt-3 space-y-3">
           {passage && (
-            <details className="rounded-xl bg-slate-100 p-3 dark:bg-slate-800">
+            <details className="rounded-xl bg-muted p-3">
               <summary className="cursor-pointer text-sm font-medium">Show passage with evidence</summary>
               <div className="mt-2"><PassageView passage={passage} highlight={q.section === 'reading' ? q.evidence : undefined} /></div>
             </details>
           )}
           <ChoiceList choices={q.choices} selected={chosen} reveal={q.answer} onSelect={() => {}} disabled />
-          <div className="rounded-xl bg-slate-100 p-3 dark:bg-slate-800">
+          <div className="rounded-xl bg-muted p-3">
             <MathText text={q.section === 'math' ? q.solution : q.explanation} />
           </div>
-          {q.section === 'math' && q.speedTip && <p className="text-sm text-amber-800 dark:text-amber-300">💡 <MathText text={q.speedTip} /></p>}
+          {q.section === 'math' && q.speedTip && <p className="flex gap-2 text-sm text-muted-foreground"><LightbulbIcon className="mt-0.5 size-4 shrink-0" aria-hidden /><MathText text={q.speedTip} /></p>}
         </div>
       )}
     </li>
@@ -73,12 +74,12 @@ export default function MockResults() {
       <PageTitle sub={new Date(m.at).toLocaleString()}>Mock results</PageTitle>
       <div className="grid grid-cols-2 gap-3">
         <Card>
-          <p className="text-sm text-slate-500">Algebra & Functions</p>
+          <p className="text-sm text-muted-foreground">Algebra & Functions</p>
           <p className="text-3xl font-bold" data-testid="math-score">{m.mathCorrect}/{m.mathTotal}</p>
           <p className="text-sm">{pct(m.mathCorrect / m.mathTotal)} · {formatClock(m.mathMs)} used · {secs(avg(m.mathIds))}/q</p>
         </Card>
         <Card>
-          <p className="text-sm text-slate-500">Reading</p>
+          <p className="text-sm text-muted-foreground">Reading</p>
           <p className="text-3xl font-bold" data-testid="reading-score">{m.readingCorrect}/{m.readingTotal}</p>
           <p className="text-sm">{pct(m.readingCorrect / Math.max(1, m.readingTotal))} · {formatClock(m.readingMs)} used · {secs(avg(m.readingIds))}/q</p>
         </Card>
@@ -95,15 +96,15 @@ export default function MockResults() {
       </div>
       <Card>
         <h2 className="mb-1 font-bold">Time per question</h2>
-        <p className="mb-2 text-xs text-slate-500">Bars past the line took longer than the ~85 s target pace. Red = missed.</p>
+        <p className="mb-2 text-xs text-muted-foreground">Bars past the line took longer than the ~85 s target pace. Red = missed.</p>
         <div className="flex h-24 items-end gap-px" aria-hidden>
           {[...m.mathIds, ...m.readingIds].map((x) => {
             const ms = m.timeSpent[x] ?? 0;
             const ok = m.answers[x] === getQuestion(x)?.answer;
-            return <div key={x} title={`${secs(ms)}`} className={`flex-1 ${ok ? 'bg-blue-600' : 'bg-red-500'}`} style={{ height: `${Math.min(100, (ms / 170_000) * 100)}%` }} />;
+            return <div key={x} title={`${secs(ms)}`} className={`flex-1 ${ok ? 'bg-primary' : 'bg-error/100'}`} style={{ height: `${Math.min(100, (ms / 170_000) * 100)}%` }} />;
           })}
         </div>
-        <div className="relative -mt-12 border-t border-dashed border-slate-400" aria-hidden />
+        <div className="relative -mt-12 border-t border-dashed border-muted-foreground/50" aria-hidden />
         <div className="mt-12" />
       </Card>
       {(['math', 'reading'] as const).map((sec) => {
@@ -111,8 +112,8 @@ export default function MockResults() {
         return (
           <Card key={sec}>
             <h2 className="font-bold">Missed {sec} questions ({ids.length})</h2>
-            <p className="text-xs text-slate-500">Tap to see the solution. These are now in your review queue.</p>
-            <ul className="divide-y divide-slate-200 dark:divide-slate-800">
+            <p className="text-xs text-muted-foreground">Tap to see the solution. These are now in your review queue.</p>
+            <ul className="divide-y divide-border">
               {ids.map((x) => <Missed key={x} id={x} chosen={m.answers[x] ?? null} ms={m.timeSpent[x] ?? 0} />)}
             </ul>
           </Card>
