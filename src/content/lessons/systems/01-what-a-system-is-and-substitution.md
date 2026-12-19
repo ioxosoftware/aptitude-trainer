@@ -27,6 +27,14 @@ Second: $2(3) + 6 = 6 + 6 = 12$. True. ✓
 It works in both, so $(3, 6)$ is the solution.
 :::
 
+Here are those two lines ($2x + y = 12$ is the same line as $y = 12 - 2x$). Tap the grey dot where they cross: $(3, 6)$, the one pair that works in both. On the test you'll find it by algebra; the picture shows what that algebra means.
+
+:::graph The solution is the crossing point
+y = x + 3; label=y = x + 3
+y = 12 - 2x; label=2x + y = 12
+window: -4..10, -1..13
+:::
+
 > **Tip:** When the answer choices are ordered pairs, you can test them like this instead of solving. A pair must work in **both** equations; many wrong choices work in only one.
 
 :::try Which pair solves $x + y = 5$ and $2x - y = 1$: $(1, 4)$ or $(2, 3)$?
@@ -151,6 +159,14 @@ $$x = 5$$
 Put $x = 5$ into either equation: $y = 2(5) + 7 = 17$. Check in the other: $4(5) - 3 = 17$. ✓
 
 The solution is $(5, 17)$.
+:::
+
+Setting the right sides equal asks "where are the two lines at the same height?" Tap the crossing to see $(5, 17)$.
+
+:::graph Two y = lines
+y = 4x - 3
+y = 2x + 7
+window: -2..12, 10..24
 :::
 
 This is the same idea as "when do two plans cost the same?" Each plan's cost is a $y =$ equation, and you set the costs equal.

@@ -50,6 +50,16 @@ $$y = (x - 3)^2 - 2$$
 The lowest point moves from $(0, 0)$ to $(3, -2)$.
 :::
 
+The dashed U is $y = x^2$, and the solid one is $f(x - h) + k$. It starts at the example ($h = 3$, $k = -2$); tap the lowest point to read $(3, -2)$. Now drag $h$ to $-3$ and notice the U moves **left**: a positive $h$ (a minus sign in $x - h$) moves right, a negative $h$ moves left.
+
+:::graph Shifting y = x²
+f(x) = x^2; dashed
+y = f(x - h) + k
+h = 3; range=-6..6; step=1
+k = -2; range=-6..6; step=1
+window: -10..10, -6..8
+:::
+
 > **Trap:** $(x + 3)^2$ moves the graph **left**, not right. A plus sign inside the parentheses means left. This is the most-missed transformation fact.
 
 A sideways shift replaces **every** $x$ in the rule, not just the one in a square. With a line, that means distributing.
@@ -103,6 +113,15 @@ $$y = -(x^2 + 2x - 3)$$
 The minus sign flips **every** term:
 
 $$y = -x^2 - 2x + 3$$
+:::
+
+The dashed curve is $f(x) = x^2 - 2$, and the solid one is $a \cdot f(x)$. At $a = 3$ the $y$-intercept drops from $-2$ to $-6$: the whole output is tripled, not just the $x^2$ part. Drag $a$ between 0 and 1 to flatten it, then below 0 to flip it across the $x$-axis. Notice the $x$-intercepts never move, because $a \cdot 0 = 0$.
+
+:::graph Stretching and flipping
+f(x) = x^2 - 2; dashed
+y = a * f(x)
+a = 3; range=-3..3; step=0.5
+window: -12..12, -9..7
 :::
 
 :::try The graph of $f(x) = x^2 + 4$ is stretched vertically by a factor of 2. Which equation describes the new graph?
@@ -159,6 +178,16 @@ Write the inside as $x - h$: $x + 5 = x - (-5)$, so $h = -5$. The number outside
 The vertex is $(-5, -4)$. Since $a = 2$ is positive, it is the lowest point.
 
 Check: at $x = -5$ the square is 0, so $y = 2(0) - 4 = -4$. Any other $x$ makes the square positive, so $y$ is larger.
+:::
+
+Here is $y = a(x - h)^2 + k$ set to this example. Tap the lowest point: $(-5, -4)$. Then set $a = -2$, $h = -1$, $k = 3$ to get $g(x) = -2(x + 1)^2 + 3$ from the earlier example: the U flips and $(-1, 3)$ becomes the highest point. On the test you read the vertex straight from the formula, no graph needed; use this to build the habit.
+
+:::graph Vertex form
+y = a(x - h)^2 + k
+a = 2; range=-3..3; step=0.5
+h = -5; range=-6..6; step=1
+k = -4; range=-6..6; step=1
+window: -12..8, -7..7
 :::
 
 :::try If $f(x) = x^2$, which equation describes $g(x) = 3f(x - 2) - 1$?

@@ -22,8 +22,21 @@ function bisect(h: (x: number) => number, lo: number, hi: number): number {
   return (lo + hi) / 2;
 }
 
+/** True when h is (numerically) zero at every sample — e.g. f − g for two identical curves. */
+export function identicallyZero(h: (x: number) => number, x0: number, x1: number, n = 200): boolean {
+  let seen = 0;
+  for (let i = 0; i <= n; i++) {
+    const y = h(x0 + ((x1 - x0) * i) / n);
+    if (!finite(y)) continue;
+    if (Math.abs(y) > 1e-9) return false;
+    seen++;
+  }
+  return seen > n / 2;
+}
+
 /** Zeros of h on [x0, x1]: sign changes (excluding poles) plus touching zeros found as |h| minima ≈ 0. */
 export function zeros(h: (x: number) => number, x0: number, x1: number, n = 800): number[] {
+  if (identicallyZero(h, x0, x1)) return []; // the zero set is the whole interval, not points
   const out: number[] = [];
   const dx = (x1 - x0) / n;
   let px = x0;
@@ -64,6 +77,14 @@ export function turning(f: (x: number) => number, x0: number, x1: number, n = 80
     }
     pd = dd;
   }
+  return out;
+}
+
+/** Pairs of curves (by index) that are the same curve on the window. */
+export function coincident(fs: ((x: number) => number)[], x0: number, x1: number): [number, number][] {
+  const out: [number, number][] = [];
+  for (let i = 0; i < fs.length; i++)
+    for (let j = i + 1; j < fs.length; j++) if (identicallyZero((x) => fs[i](x) - fs[j](x), x0, x1)) out.push([i, j]);
   return out;
 }
 

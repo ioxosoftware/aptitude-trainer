@@ -99,6 +99,15 @@ Match the constants: $-4a = -12$, so $a = 3$.
 Check the $x$ terms: $4 - a = 4 - 3 = 1$, and the right side has $1x$. ✓
 :::
 
+"Equal for all $x$" means the two graphs are the same curve. Drag $a$: only at $a = 3$ does the dashed curve sit exactly on the solid one. Notice the dashed curve always crosses the $y$-axis at $-4a$; matching that to $-12$ is the quick constant-term check.
+
+:::graph Equal for every x
+y = x^2 + x - 12; label=x^2 + x - 12
+y = (x + 4)(x - a); dashed
+a = 0; range=-5..5; step=1
+window: -12..10, -13..3
+:::
+
 :::example If $(ax - 2)(x + 5) = 3x^2 + 13x - 10$ for all $x$, find $a$.
 Expand: $ax^2 + 5ax - 2x - 10 = ax^2 + (5a - 2)x - 10$.
 

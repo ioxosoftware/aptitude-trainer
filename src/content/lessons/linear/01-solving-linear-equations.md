@@ -108,6 +108,14 @@ $$x = 5$$
 Check: left side $3(9) - 4 = 23$. Right side $2(10) + 3 = 23$. ✓
 :::
 
+Each side of an equation can be drawn as a line, and the solution is where the two lines meet. Tap the grey dot where they cross: it sits at $x = 5$, at height 23, the value both sides share. (The test is solved by hand; the picture is only for understanding.)
+
+:::graph Two sides, one crossing
+y = 3(2x - 1) - 4; label=Left side
+y = 2(x + 5) + 3; label=Right side
+window: -2..12, 13..33
+:::
+
 :::try Solve $7x - 4 = 3x + 12$
 answer: $x = 4$
 verify: {"kind":"solveLinear","equation":"7x - 4 = 3x + 12"}
@@ -124,6 +132,15 @@ Distribute: $4x + 12 = 4x + k$.
 The $4x$ is the same on both sides, so the two sides match for every $x$ only if the numbers match too.
 
 So $k = 12$. Any other value of $k$ gives no solution.
+:::
+
+The same picture explains both special cases. Drag $k$: the lines $y = 4(x + 3)$ and $y = 4x + k$ have the same slope, so they never cross (no solution) until $k = 12$, when they land on top of each other and every $x$ works.
+
+:::graph When the x terms cancel
+y = 4(x + 3); label=Left side
+y = 4x + k; dashed; label=Right side
+k = 4; range=-8..20; step=1
+window: -8..4, -6..10
 :::
 
 ## Equations with fractions

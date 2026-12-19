@@ -63,6 +63,14 @@ $$y = mx + b$$
 
 So $y = 3x - 1$ has slope 3 and crosses the $y$-axis at $-1$.
 
+Drag $m$ and $b$ below. Notice that $m$ only tilts the line and $b$ only slides it up and down: the line always crosses the $y$-axis at $b$. Set $m$ to 0 for a flat line, or make it negative and watch the line fall from left to right.
+
+:::graph y = mx + b
+y = mx + b
+m = 3; range=-5..5; step=0.5
+b = -1; range=-8..8; step=1
+:::
+
 To write the equation of a line, you need $m$ and $b$. If you know the slope and one point, put the point's $x$ and $y$ into $y = mx + b$ and solve for $b$.
 
 :::example A line has slope 3 and passes through $(2, 5)$. Find its equation.
@@ -106,6 +114,13 @@ Slope: $\frac{9 - 5}{3 - 1} = \frac{4}{2} = 2$. Use $(1, 5)$: $5 = 2(1) + b$, so
 > **Tip:** On multiple choice, you can skip the algebra: plug both points into each answer choice. The right line works for both points.
 
 The **$x$-intercept** is where the line crosses the horizontal axis. Every point on that axis has $y = 0$, so set $y = 0$ and solve for $x$. For $y = 2x - 6$: $0 = 2x - 6$, so $x = 3$. The line crosses the $x$-axis at $(3, 0)$. Don't mix it up with the $y$-intercept, $-6$.
+
+Tap the grey dots where $y = 2x - 6$ crosses the axes: $(3, 0)$ on the $x$-axis and $(0, -6)$ on the $y$-axis.
+
+:::graph Two intercepts
+y = 2x - 6
+window: -6..10, -9..3
+:::
 
 ## Standard form to slope
 Lines are often written in **standard form**, $Ax + By = C$, such as $3x - 4y = 12$. To read the slope, solve for $y$ so the equation looks like $y = mx + b$.
@@ -158,6 +173,15 @@ The line is $y = -3x + 7$.
 :::
 
 > **Trap:** For perpendicular lines, do both steps: flip *and* change the sign. Students often do only one, getting $\frac{1}{2}$ or $-2$ instead of $-\frac{1}{2}$ for a slope of 2.
+
+Drag $m$ and watch the two lines stay at a square corner for every slope. The dashed line's slope is always $-\frac{1}{m}$: flipped *and* sign-changed. At $m = 2$ the other slope is $-\frac{1}{2}$.
+
+:::graph Perpendicular slopes
+y = mx; label=Slope m
+y = -x/m; dashed; label=Slope -1/m
+m = 2; range=-4..4; step=0.5
+window: -6..6, -5..5
+:::
 
 :::try What is the slope of a line perpendicular to $4x - 2y = 6$?
 answer: $-\frac{1}{2}$

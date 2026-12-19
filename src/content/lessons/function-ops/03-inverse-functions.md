@@ -58,6 +58,18 @@ $$f^{-1}(6) = \frac{6 + 6}{3} = \frac{12}{3} = 4$$
 We are back at 4, so the inverse works.
 :::
 
+On a graph, an inverse is a mirror image across the dashed line $y = x$, because it swaps every point $(x, y)$ to $(y, x)$. Drag $a$: the point $(a, f(a))$ on $f$ and the point $(f(a), a)$ on $f^{-1}$ always mirror each other. At $a = 4$ they are $(4, 6)$ and $(6, 4)$, just as in the check above.
+
+:::graph An inverse mirrors across y = x
+f(x) = 3x - 6; label=f
+g(x) = (x + 6)/3; label=f⁻¹
+y = x; dashed
+(a, f(a))
+(f(a), a)
+a = 4; range=2..5; step=1
+window: -6..14, -2..10
+:::
+
 > **Tip:** Undoing must go in reverse order. "Divide by 3, then add 6" gives $\frac{x}{3} + 6$, which is wrong. It is a favorite wrong choice.
 
 The list method also handles powers. The opposite of cubing is taking the **cube root**, written $\sqrt[3]{\phantom{x}}$: the number that cubes to what is inside, so $\sqrt[3]{8} = 2$ because $2 \cdot 2 \cdot 2 = 8$.

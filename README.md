@@ -20,6 +20,7 @@ Mobile-first, works offline (PWA), keeps all progress in `localStorage` on the d
 - **Review**: Leitner spaced repetition (1 → 3 → 7 → 14 days). Two correct answers in a row at the 14-day box retire a question. Includes a tally of your mistake types.
 - **Stats**: accuracy and average time by topic and reading skill, mock score history, and mistake types.
 - **More**: test date, daily minutes, theme, JSON export/import, resources.
+- **Graphs**: a Desmos-style interactive graph in 23 lessons (38 graphs) and a standalone Graph page. Edit equations, drag sliders, tap for intercepts, turning points and intersections, and see a values table. It uses its own lightweight engine, so it works offline with no API key.
 - Desktop keys: `1–4` / `A–D` answer, `Enter` check/next, `F` flag, `←/→` navigate (mock).
 
 ## UI stack (ioxosoftware standard)

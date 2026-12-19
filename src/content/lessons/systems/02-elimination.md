@@ -27,6 +27,14 @@ Put $x = 7$ into the first equation: $7 + y = 10$, so $y = 3$.
 The solution is $(7, 3)$. Check in the second: $7 - 3 = 4$. ✓
 :::
 
+Elimination finds where the two lines cross without drawing them. Tap the crossing of $x + y = 10$ (drawn as $y = 10 - x$) and $x - y = 4$ (drawn as $y = x - 4$): it is the same $(7, 3)$.
+
+:::graph Elimination finds the crossing
+y = 10 - x; label=x + y = 10
+y = x - 4; label=x - y = 4
+window: -2..14, -4..10
+:::
+
 :::try If $x + 2y = 11$ and $3x - 2y = 1$, what is the value of $y$?
 answer: $4$
 verify: {"kind":"system","eqs":["x + 2y = 11","3x - 2y = 1"],"ask":"y"}
@@ -147,6 +155,14 @@ If $k = 6$, the second equation says $3x + 6y = 9$. The same left side can't equ
 So $k = 6$.
 :::
 
+Drag $k$ and watch the second line turn. At $k = 6$ it is parallel to the first line and the crossing point disappears: no solution.
+
+:::graph Parallel means no solution
+y = (5 - x)/2; label=x + 2y = 5
+y = (9 - 3x)/k; dashed; label=3x + ky = 9
+k = 3; range=1..12; step=1
+:::
+
 :::try For what value of $k$ does the system $2x - y = 3$ and $6x + ky = 5$ have no solution?
 answer: $-3$
 verify: {"kind":"evaluate","expr":"(-1) * 6/2"}
@@ -161,6 +177,15 @@ The $y$ coefficient went from 5 to 15, so the multiple is 3. Multiply the whole 
 $$6x + 15y = 9$$
 
 The second equation must be exactly this, so $a = 6$ and $c = 9$. (With $a = 6$ but any other $c$, there would be no solution.)
+:::
+
+Here $a = 6$ already. Drag $c$: any value but 9 leaves two parallel lines. At $c = 9$ the dashed line lands exactly on the solid one, so every point on it is a solution.
+
+:::graph Same line means infinitely many
+y = (3 - 2x)/5; label=2x + 5y = 3
+y = (c - 6x)/15; dashed; label=6x + 15y = c
+c = 0; range=-15..30; step=3
+window: -6..6, -5..5
 :::
 
 ## Common mistakes

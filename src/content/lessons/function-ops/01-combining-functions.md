@@ -42,6 +42,19 @@ Add the outputs:
 $$(f + g)(3) = 7 + 9 = 16$$
 :::
 
+Each output is a height on a graph, so adding outputs means stacking heights. Drag $c$: the point on $f + g$ always sits exactly as high as the heights of $f$ and $g$ added together. At $c = 3$ those heights are 7 and 9, and the top point is at 16.
+
+:::graph Adding outputs stacks heights
+f(x) = 2x + 1
+g(x) = x^2
+y = f(x) + g(x); label=f + g
+(c, f(c)); label=f(c)
+(c, g(c)); label=g(c)
+(c, f(c) + g(c)); label=(f + g)(c)
+c = 3; range=0..3; step=1
+window: -16..16, -1..18
+:::
+
 :::example If $f(x) = x^2 - 4$ and $g(x) = x + 2$, find $\left(\frac{f}{g}\right)(4)$
 Find $f(4)$:
 
@@ -118,6 +131,15 @@ Last: $5 \cdot (-2) = -10$
 Add them and combine the middle terms:
 
 $$x^2 - 2x + 5x - 10 = x^2 + 3x - 10$$
+:::
+
+Tap the grey dots where the U-shaped product crosses the $x$-axis: they are at $x = -5$ and $x = 2$, exactly where $f$ or $g$ is 0. A product is 0 whenever one of its factors is 0, so the product's zeros are the zeros of $f$ and $g$.
+
+:::graph Multiplying two lines
+f(x) = x + 5; dashed
+g(x) = x - 2; dashed
+y = f(x) * g(x); label=f · g
+window: -16..13, -14..3
 :::
 
 > **Tip:** Check any expression answer by plugging in a small number. With $x = 1$: $f(1) \cdot g(1) = 6 \cdot (-1) = -6$, and $1 + 3 - 10 = -6$. They match. If two answer choices both match at $x = 1$, test $x = 2$ to break the tie.

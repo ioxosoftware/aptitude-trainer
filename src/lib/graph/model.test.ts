@@ -1,5 +1,5 @@
 import { compile, curveFn } from './model';
-import { keyPoints, nice, zeros, turning } from './analysis';
+import { coincident, keyPoints, nice, zeros, turning } from './analysis';
 
 describe('graph model', () => {
   it('classifies lines', () => {
@@ -35,5 +35,12 @@ describe('graph analysis', () => {
   it('finds intersections of two lines (a system)', () => {
     const pts = keyPoints([(x) => 2 * x + 1, (x) => -x + 7], -10, 10).filter((p) => p.kind === 'intersection');
     expect(pts.map((p) => [nice(p.x), nice(p.y)])).toEqual([['2', '5']]);
+  });
+  it('treats identical curves as coincident, not as hundreds of intersections', () => {
+    const f = (x: number) => 4 * (x + 3);
+    const g = (x: number) => 4 * x + 12;
+    expect(keyPoints([f, g], -10, 10).filter((p) => p.kind === 'intersection')).toEqual([]);
+    expect(coincident([f, g, (x: number) => x], -10, 10)).toEqual([[0, 1]]);
+    expect(zeros(() => 0, -10, 10)).toEqual([]);
   });
 });

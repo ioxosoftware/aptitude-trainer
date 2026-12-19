@@ -64,6 +64,15 @@ $$x < -4$$
 Check with $x = -5$ (inside the range): $7 - 2(-5) = 7 + 10 = 17$, and $17 > 15$ is true. ✓
 :::
 
+Here is why the flip happens. The left side, $7 - 2x$, is a line that goes *down* as $x$ grows, so it is above 15 only to the **left** of where it crosses, at $x = -4$. Drag $m$ (the number in front of $x$) to a positive value and watch the part above the dashed line switch to the right side. That switch is the flip.
+
+:::graph Why dividing by a negative flips the symbol
+y = mx + 7; label=Left side
+y = 15; dashed; label=Right side
+m = -2; range=-4..4; step=1
+window: -10..10, 5..25
+:::
+
 :::try Solve $-5x + 2 \ge 17$
 answer: $x \le -3$
 verify: {"kind":"inequality","inequality":"-5x + 2 >= 17"}

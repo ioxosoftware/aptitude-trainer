@@ -38,6 +38,24 @@ Short explanation shown after the learner taps "Show answer".
 :::
 ```
 
+Interactive graphs (rendered by `src/components/graph/Graph.tsx`; full syntax in `src/lib/graph/model.ts`):
+
+```md
+:::graph Moving the vertex
+y = a(x - h)^2 + k
+a = 1; range=-3..3; step=0.5
+h = 2; range=-6..6; step=1
+(2, 5); label=P
+y < -x + 4
+window: -10..10, -10..10
+:::
+```
+One line per entry: `y = …`, `f(x) = …` (reusable: `g(x) = f(x - 3)`), `x = 3`, `y < …` (shaded), points, sliders
+(`name = value; range=a..b; step=s`), options `; hidden`, `; dashed`, `; label=…`. Unknown letters become sliders.
+Without `window:` the graph uses square units; with it, the window is kept exactly (axes may use different scales).
+Introduce every graph with one sentence saying what to drag/tap and what to notice. Never put graphs in
+"Test-level practice". `npm test` compiles every graph line.
+
 Lines inside `:::try` **before** `answer:` are shown with the question (e.g. answer choices, a short passage);
 lines **after** it are the explanation revealed by "Show answer".
 

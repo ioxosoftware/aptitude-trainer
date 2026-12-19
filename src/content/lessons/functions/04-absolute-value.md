@@ -65,6 +65,16 @@ The vertex is $(3, 2)$, and it is the lowest point: at $x = 3$ the bars give 0, 
 The range is all numbers $\ge 2$.
 :::
 
+The graph starts at the example, $y = |x - 3| + 2$. Tap the vertex to read $(3, 2)$, then drag $h$ and $k$ to move it to $(h, k)$. Finally drag $a$ below 0: the V flips, the vertex becomes the highest point, and the range becomes all numbers $\le k$.
+
+:::graph The V of y = a|x − h| + k
+y = a|x - h| + k
+a = 1; range=-3..3; step=0.5
+h = 3; range=-6..6; step=1
+k = 2; range=-6..6; step=1
+window: -10..10, -6..8
+:::
+
 :::try What is the smallest value of $f(x) = 4|x + 1| - 6$?
 answer: $-6$
 verify: {"kind":"evaluate","expr":"4*abs(x+1)-6","vars":{"x":-1}}

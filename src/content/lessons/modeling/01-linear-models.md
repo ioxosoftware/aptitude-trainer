@@ -162,6 +162,14 @@ $$n = 25$$
 At 25 lamps the shop exactly covers its costs. Every lamp past 25 earns \$12 of profit.
 :::
 
+The graph puts lamps across and dollars up (the two axes use different scales). Revenue $18n$ starts at 0 and climbs steeply; cost $300 + 6n$ starts at \$300 and climbs slowly. Tap where they cross: $(25, 450)$, which is 25 lamps and \$450 either way. To the right of that point the revenue line is above the cost line, and the gap between them is profit.
+
+:::graph Break-even for the lamp shop
+y = 18x; label=Revenue
+y = 300 + 6x; label=Cost
+window: -4..40, -100..800
+:::
+
 :::try A company sells chairs for \$20 each. Each chair costs \$12 to make, and the company has \$500 in fixed costs. What is the profit from selling 100 chairs?
 answer: \$300
 verify: {"kind":"evaluate","expr":"20n-12n-500","vars":{"n":100}}
@@ -188,6 +196,14 @@ Divide by 3:
 $$v = 15$$
 
 At 15 visits both cost \$135. For more visits than that, Plan B is cheaper because its rate per visit is lower.
+:::
+
+Visits go across and dollars go up. Tap the crossing: $(15, 135)$, so 15 visits cost \$135 on either plan. Left of it Plan A's line is lower, so A is cheaper for few visits; right of it Plan B's line is lower, because it is less steep.
+
+:::graph Comparing two plans
+y = 15 + 8x; label=Plan A
+y = 60 + 5x; label=Plan B
+window: -3..30, -20..260
 :::
 
 :::try A gym charges members \$40 a year plus \$3 per class. Non-members pay \$8 per class. For how many classes is the cost the same?

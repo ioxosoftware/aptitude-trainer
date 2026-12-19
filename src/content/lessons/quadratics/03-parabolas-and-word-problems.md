@@ -18,6 +18,16 @@ The graph of $y = ax^2 + bx + c$ is a **parabola**: a symmetric U shape.
 - Where it crosses the $x$-axis ($y = 0$) are the **roots**, the solutions of $ax^2 + bx + c = 0$.
 - Where it crosses the $y$-axis ($x = 0$) is the point $(0, c)$.
 
+Try it: drag $a$ from positive to negative and the cup turns into a hill. Tap the grey dots for the vertex, the roots and the $y$-intercept; the $y$-intercept is always $(0, c)$. Raise $c$ far enough and the roots disappear.
+
+:::graph The parts of a parabola
+y = ax^2 + bx + c
+a = 1; range=-3..3; step=0.5
+b = -2; range=-6..6; step=1
+c = -3; range=-8..8; step=1
+window: -10..10, -8..6
+:::
+
 > **Tip:** Questions about "the greatest height," "the maximum profit" or "the smallest value" are all vertex questions.
 
 ## Finding the vertex
@@ -42,6 +52,15 @@ Vertex: $(3, -11)$. Since $a > 0$, this is a minimum: the smallest value of $y$ 
 Some equations are already in **vertex form**, $y = a(x - h)^2 + k$. Then the vertex is simply $(h, k)$. For example, $y = (x - 3)^2 + 5$ has its vertex at $(3, 5)$, so its minimum value is $5$. That's because $(x - 3)^2$ is never negative, so the smallest it can be is $0$, at $x = 3$.
 
 > **Trap:** In vertex form the sign of $h$ flips: $y = (x + 2)^2 - 1$ has vertex $(-2, -1)$, not $(2, -1)$.
+
+This graph starts as $y = (x + 2)^2 - 1$, which is $h = -2$ and $k = -1$; tap the vertex to see $(-2, -1)$. Drag $h$ and watch the vertex move right when $h$ is positive, the opposite of the sign you see in $(x - h)$. $k$ moves it up and down, and a negative $a$ turns it into a hill.
+
+:::graph Moving the vertex
+y = a(x - h)^2 + k
+a = 1; range=-3..3; step=0.5
+h = -2; range=-6..6; step=1
+k = -1; range=-8..8; step=1
+:::
 
 :::example Find the vertex and the maximum value of $y = -2(x + 1)^2 + 7$.
 Rewrite the inside to match $x - h$: $x + 1 = x - (-1)$, so $h = -1$. And $k = 7$.

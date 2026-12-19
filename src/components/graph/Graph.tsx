@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState, type PointerEvent as RPointerEven
 import { ExternalLinkIcon, EyeIcon, EyeOffIcon, MinusIcon, PlusIcon, RotateCcwIcon, Table2Icon, Trash2Icon, MaximizeIcon } from 'lucide-react';
 import { compile, curveFn, scopeOf, type Item, type Model } from '@/lib/graph/model';
 import { evaluate } from '@/lib/graph/expr';
-import { keyPoints, nice, type KeyPoint } from '@/lib/graph/analysis';
+import { coincident, keyPoints, nice, type KeyPoint } from '@/lib/graph/analysis';
 import { DEFAULT_VIEW, fitAspect, niceStep, pan, zoom, type View } from '@/lib/graph/view';
 import { buttonVariants } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -55,7 +55,9 @@ export function Graph({ lines: initial, title, view: initialView, size = 'compac
   const [hidden, setHidden] = useState<Set<number>>(new Set());
   const [wrapRef, width] = useWidth<HTMLDivElement>();
   const height = size === 'tall' ? Math.min(560, Math.round(width * 0.75)) : Math.min(380, Math.round(width * 0.7));
-  const startView = useMemo(() => fitAspect(initialView ?? DEFAULT_VIEW, width, height), [initialView, width, height]);
+  // An authored window is kept exactly (axes may have different scales, as in Desmos);
+  // the default view keeps square units.
+  const startView = useMemo(() => (initialView ? initialView : fitAspect(DEFAULT_VIEW, width, height)), [initialView, width, height]);
   const [view, setView] = useState<View>(startView);
   const [trace, setTrace] = useState<{ x: number; y: number; n: number } | null>(null);
   const [picked, setPicked] = useState<KeyPoint | null>(null);
@@ -64,7 +66,9 @@ export function Graph({ lines: initial, title, view: initialView, size = 'compac
   const dragged = useRef(false);
 
   // keep square units when the container resizes
-  useEffect(() => setView((v) => fitAspect(v, width, height)), [width, height]);
+  useEffect(() => {
+    if (!initialView) setView((v) => fitAspect(v, width, height));
+  }, [width, height, initialView]);
 
   const model: Model = useMemo(() => compile(lines, overrides), [lines, overrides]);
   const scope = scopeOf(model);
@@ -110,6 +114,13 @@ export function Graph({ lines: initial, title, view: initialView, size = 'compac
   const keys = useMemo(
     () =>
       keyPoints(curveFns, view.x0, view.x1).filter((p) => p.y >= view.y0 && p.y <= view.y1),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [model, view, hidden],
+  );
+
+  // curves that lie exactly on top of each other (e.g. a system with infinitely many solutions)
+  const same = useMemo(
+    () => coincident(curveFns, view.x0, view.x1),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [model, view, hidden],
   );
@@ -211,13 +222,15 @@ export function Graph({ lines: initial, title, view: initialView, size = 'compac
 
   // ---- grid ----
   const step = niceStep(view.x1 - view.x0, width < 420 ? 6 : 10);
+  const stepY = niceStep(view.y1 - view.y0, Math.max(4, Math.round(((width < 420 ? 6 : 10) * height) / width)));
   const gx: number[] = [];
   for (let x = Math.ceil(view.x0 / step) * step; x <= view.x1; x += step) gx.push(Math.round(x / step) * step);
   const gy: number[] = [];
-  for (let y = Math.ceil(view.y0 / step) * step; y <= view.y1; y += step) gy.push(Math.round(y / step) * step);
+  for (let y = Math.ceil(view.y0 / stepY) * stepY; y <= view.y1; y += stepY) gy.push(Math.round(y / stepY) * stepY);
   const ax = Math.min(Math.max(sx(0), 0), width); // y-axis screen x (clamped to edge)
   const ay = Math.min(Math.max(sy(0), 0), height);
   const fmt = (v: number) => (Math.abs(v) < 1e-9 ? '0' : nice(v));
+  const yLabelRoom = Math.max(...gy.map((y) => fmt(y).length), 1) * 6.5 + 6;
 
   // description for screen readers
   const desc = model.items
@@ -263,7 +276,7 @@ export function Graph({ lines: initial, title, view: initialView, size = 'compac
               </text>
             ))}
             {gy.filter((y) => y !== 0 && sy(y) > 10 && sy(y) < height - 8).map((y) => (
-              <text key={`ly${y}`} x={Math.max(ax - 5, 22)} y={sy(y) + 4} textAnchor="end">
+              <text key={`ly${y}`} x={Math.max(ax - 5, yLabelRoom)} y={sy(y) + 4} textAnchor="end">
                 {fmt(y)}
               </text>
             ))}
@@ -355,6 +368,12 @@ export function Graph({ lines: initial, title, view: initialView, size = 'compac
           </button>
         </div>
       </div>
+
+      {same.length > 0 && (
+        <p role="status" className="border-t bg-muted/40 px-3 py-2 text-sm">
+          {same.map(([i, j]) => `Curves ${(slots.get(curves[i].id) ?? 0) + 1} and ${(slots.get(curves[j].id) ?? 0) + 1}`).join('; ')} are the same line: they share every point, so there are infinitely many solutions.
+        </p>
+      )}
 
       {/* expression list */}
       <ol className="divide-y border-t" aria-label="Expressions">

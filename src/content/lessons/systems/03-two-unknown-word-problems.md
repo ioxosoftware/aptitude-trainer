@@ -91,6 +91,14 @@ $$a = 5$$
 They bought 5 adult tickets (and 3 child tickets). Check: $45 + 18 = 63$. ✓
 :::
 
+Each fact is a line. Here $x$ counts adult tickets and $y$ counts child tickets. Tap where the "how many" line meets the "how much" line: $(5, 3)$, 5 adult and 3 child tickets.
+
+:::graph Two facts, two lines
+y = 8 - x; label=a + c = 8
+y = (63 - 9x)/6; label=9a + 6c = 63
+window: -2..12, -2..10
+:::
+
 :::try A show sold 100 tickets. Adult tickets cost \$10 and student tickets cost \$6. Sales totaled \$760. How many student tickets were sold?
 answer: $60$
 verify: {"kind":"system","eqs":["x + y = 100","10x + 6y = 760"],"ask":"y"}

@@ -129,6 +129,16 @@ Multiply it out, $(x - 1)(x - 1)$:
 $$= x^2 - x - x + 1 = x^2 - 2x + 1$$
 :::
 
+Graph both orders and compare. $f(g(x)) = (x - 1)^2$ is the U moved **right** 1, but $g(f(x)) = x^2 - 1$ is the U moved **down** 1. Tap the two lowest points: $(1, 0)$ and $(0, -1)$. Same two functions, different order, different graph.
+
+:::graph f(g(x)) vs g(f(x))
+f(x) = x^2; dashed
+g(x) = x - 1; hidden
+y = f(g(x)); label=f(g(x))
+y = g(f(x)); label=g(f(x))
+window: -6..6, -3..5
+:::
+
 > **Trap:** $(x - 1)^2$ is **not** $x^2 - 1$ or $x^2 + 1$. Squaring a two-term group always produces a middle term.
 
 :::try If $f(x) = x^2 + 1$ and $g(x) = 2x$, which expression equals $f(g(x))$?

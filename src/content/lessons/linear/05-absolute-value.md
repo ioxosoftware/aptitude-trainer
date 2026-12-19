@@ -54,6 +54,15 @@ Second: $2x = -6$, so $x = -3$.
 Check: $|14 - 4| = 10$ ✓ and $|{-6} - 4| = |{-10}| = 10$ ✓. The solutions are $x = 7$ and $x = -3$.
 :::
 
+Graphed, $y = |2x - 4|$ is a V. A flat line $y = k$ hits it twice when $k$ is positive (tap the dots: $x = -3$ and $x = 7$ for $k = 10$), once at the tip when $k = 0$, and never when $k$ is negative. Drag $k$ to see all three cases of step 2.
+
+:::graph The V and a flat line
+y = |2x - 4|
+y = k; dashed
+k = 10; range=-2..12; step=1
+window: -10..14, -3..13
+:::
+
 When there is something outside the bars, clear it first with the balance method. Treat the whole $|\ldots|$ as one block.
 
 :::example Solve $3|x + 1| - 5 = 7$
@@ -112,6 +121,14 @@ Add 4 to all three parts:
 $$1 \le x \le 7$$
 
 Read it as distance: $x$ is within 3 of 4. The numbers from 1 to 7 are exactly those. ✓
+:::
+
+On a graph, $|x - 4| \le 3$ asks where the V is at or **below** the line $y = 3$. Tap the crossings at $x = 1$ and $x = 7$: the V dips under the line only between them, one piece in the middle. A "greater than" question asks where the V is *above* the line: the two outside pieces.
+
+:::graph Sandwich or two pieces
+y = |x - 4|
+y = 3; dashed
+window: -3..11, -2..7
 :::
 
 :::example Solve $|2x + 1| > 5$

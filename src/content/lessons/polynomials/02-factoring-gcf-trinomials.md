@@ -87,6 +87,16 @@ Pairs for 12: $1 \cdot 12$ (sum 13), $2 \cdot 6$ (sum 8), $3 \cdot 4$ (sum 7). â
 $$(x + 3)(x + 4)$$
 :::
 
+A preview of the Quadratics unit: the factored form shows where the graph crosses the $x$-axis. Drag $m$ and $n$ until the dashed curve $y = (x + m)(x + n)$ lands exactly on $y = x^2 + 7x + 12$. That happens at $m = 3$ and $n = 4$ (or the other way round). Then tap the crossings: $x = -3$ makes the factor $(x + 3)$ zero, and $x = -4$ makes $(x + 4)$ zero.
+
+:::graph Factors and crossings
+y = x^2 + 7x + 12; label=x^2 + 7x + 12
+y = (x + m)(x + n); dashed
+m = 1; range=-6..6; step=1
+n = 2; range=-6..6; step=1
+window: -8..3, -3..5
+:::
+
 :::example Factor $x^2 - x - 30$
 Need: multiply to $-30$, add to $-1$. Opposite signs, and the bigger one is negative.
 

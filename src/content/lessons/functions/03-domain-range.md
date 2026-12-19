@@ -54,6 +54,18 @@ Both $y = 2$ and $y = -2$ work, because $2^2 = 4$ and $(-2)^2 = 4$.
 One input gives two outputs, so it is **not** a function.
 :::
 
+Below, the sideways parabola $x = y^2$ is drawn as its top half $y = \sqrt{x}$ and its bottom half $y = -\sqrt{x}$. Drag $c$ to slide the vertical line $x = c$ across it. At $c = 4$ the line hits the graph at heights 2 and $-2$: one input, two outputs, so the graph fails the vertical line test.
+
+:::graph Vertical line test on x = y²
+y = sqrt(x); label=top half
+y = -sqrt(x); label=bottom half
+x = c; dashed
+(c, sqrt(c))
+(c, -sqrt(c))
+c = 4; range=0..9; step=1
+window: -3..10, -4..4
+:::
+
 ## Domain: which inputs are allowed
 The **domain** is the set of all inputs you are allowed to put into a function. Most rules accept every real number. On this test there are two things that shrink the domain:
 
@@ -136,6 +148,14 @@ Adding 3 to every output means the output is at least $0 + 3 = 3$.
 Every number from 3 upward can be reached (for example, $f(1) = 4$, $f(2) = 7$).
 
 The range is all real numbers $\ge 3$.
+:::
+
+Drag $c$ and watch the lowest point $(0, c)$ move. The whole U sits at or above that point, which is why the range of $x^2 + c$ is all numbers $\ge c$.
+
+:::graph Range of x² + c
+y = x^2 + c
+c = 3; range=-4..6; step=1
+window: -10..10, -4..8
 :::
 
 :::example What is the largest output of $f(x) = 7 - 2(x - 1)^2$?

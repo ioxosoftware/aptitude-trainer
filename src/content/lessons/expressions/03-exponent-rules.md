@@ -102,6 +102,16 @@ $$x^{-n} = \frac{1}{x^n} \qquad \left(\frac{a}{b}\right)^{-n} = \left(\frac{b}{a
 
 A negative exponent never makes a number negative. $3^{-2} = \frac{1}{3^2} = \frac{1}{9}$.
 
+You can see this on the graph of $y = b^x$, which starts at $b = 3$. Negative exponents are the inputs left of the $y$-axis: the point at $x = -2$ is $3^{-2} = \frac{1}{9} \approx 0.11$, small but still above the axis. Drag $b$ and notice that every curve passes through $(0, 1)$, because $b^0 = 1$, and none ever drops below the $x$-axis.
+
+:::graph Negative and zero exponents on y = bˣ
+y = b^x
+(0, 1); label=b⁰ = 1
+(-2, b^(-2)); label=b⁻²
+b = 3; range=1.5..5; step=0.5
+window: -4..4, -0.5..4.5
+:::
+
 :::example What is $7^0 + 3^{-1}$?
 $7^0 = 1$ and $3^{-1} = \frac{1}{3}$.
 

@@ -86,6 +86,13 @@ $x = 5$ or $x = -3$.
 Check $x = 5$: $25 = 10 + 15$. ✓
 :::
 
+The solutions are where the graph of $y = x^2 - 2x - 15$ crosses the $x$-axis, because there $y = 0$. Tap the two grey dots on the axis: $x = -3$ and $x = 5$. Each factor of $(x - 5)(x + 3)$ makes one crossing. (On the test you factor by hand; the graph just shows what the answers are.)
+
+:::graph Roots are x-axis crossings
+y = x^2 - 2x - 15
+window: -8..10, -12..4
+:::
+
 > **Trap:** Never set each factor equal to a number other than zero. From $x(x - 2) = 15$ you **cannot** say $x = 15$ or $x - 2 = 15$. Expand and move the $15$ over first.
 
 When there is no constant term, factor out $x$:

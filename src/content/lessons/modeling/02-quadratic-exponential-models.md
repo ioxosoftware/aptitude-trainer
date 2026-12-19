@@ -78,6 +78,13 @@ $$h(2) = -16(4) + 64(2) = -64 + 128 = 64$$
 The maximum height is 64 feet.
 :::
 
+Here $x$ is the time $t$ in seconds and $y$ is the height in feet (the axes use different scales). Tap the grey dots: the ball leaves the ground at $t = 0$, lands at $t = 4$, and peaks at $(2, 64)$, exactly halfway between, because the path is symmetric. On the test you will find these by factoring, without a calculator.
+
+:::graph The kicked ball, h(t) = −16t² + 64t
+y = -16x^2 + 64x
+window: -1..5, -10..80
+:::
+
 When the object starts **above** the ground, the times when $h = 0$ are often messy. Use the starting height instead: it is at height $s$ at $t = 0$, and once more on the way down.
 
 :::example A ball is thrown from a ledge with $h(t) = -16t^2 + 48t + 8$. What is its maximum height?
@@ -223,6 +230,14 @@ $$\begin{array}{c|c} x & y \\ \hline 0 & 3 \\ 1 & 7 \\ 2 & 11 \\ 3 & 15 \end{arr
 Differences: 4, 4, 4. Constant, so linear:
 
 $$y = 4x + 3$$
+:::
+
+Both tables start at 3 when $x = 0$. The line $4x + 3$ adds 4 each step, while the curve $3 \cdot 2^x$ doubles each step. Tap the grey dots where they cross: the line is ahead at first, but the doubling catches up a little before $x = 2$ and then pulls away fast. Repeated multiplying always overtakes adding in the long run.
+
+:::graph Linear vs exponential
+y = 3 * 2^x; label=exponential
+y = 4x + 3; label=linear
+window: -6..12, 0..14
 :::
 
 :::try Which equation fits this table? $\begin{array}{c|c} x & y \\ \hline 0 & 5 \\ 1 & 15 \\ 2 & 45 \\ 3 & 135 \end{array}$

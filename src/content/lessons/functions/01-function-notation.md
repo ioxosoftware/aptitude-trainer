@@ -138,6 +138,17 @@ $$x = 8$$
 Check: $f(8) = 2(8) - 5 = 16 - 5 = 11$. Correct.
 :::
 
+On a graph, solving $f(x) = 11$ means finding where the line $y = f(x)$ reaches height 11. Tap the grey dot where the two lines cross: it sits at $(8, 11)$. Then drag $k$ to ask a new question, like "for what $x$ is $f(x) = 3$?", and watch the crossing slide to the answer.
+
+:::graph Solving f(x) = k
+f(x) = 2x - 5
+y = k; dashed
+k = 11; range=-5..13; step=1
+window: -8..20, -4..14
+:::
+
+The input that solves $f(x) = k$ is always the $x$ of that crossing. On the test you will solve it by hand, as in the example; the picture shows what the algebra is finding.
+
 The same idea hides in other wordings:
 - "The point $(k, 10)$ is on the graph of $f$" means $f(k) = 10$. The first number of a point is the input, the second is the output.
 - "$f(2) = 11$" can be used to find a missing number in the rule.

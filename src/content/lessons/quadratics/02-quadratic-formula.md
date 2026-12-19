@@ -115,6 +115,14 @@ $4c = 144$, so $c = 36$.
 Check: $x^2 - 12x + 36 = (x - 6)^2$, a perfect square, with the single solution $x = 6$.
 :::
 
+Drag $c$ and watch the parabola $y = x^2 - 12x + c$ rise. Below $c = 36$ it crosses the $x$-axis twice (discriminant positive). At exactly $c = 36$ it just touches the axis at $x = 6$ (discriminant zero). Above 36 it never reaches the axis (discriminant negative): no real solutions.
+
+:::graph Two, one or no solutions
+y = x^2 - 12x + c
+c = 32; range=20..44; step=1
+window: -2..14, -6..8
+:::
+
 :::try What is the discriminant of $2x^2 - 3x + 5 = 0$?
 answer: $-31$
 verify: {"kind":"evaluate","expr":"(-3)^2 - 4*2*5"}

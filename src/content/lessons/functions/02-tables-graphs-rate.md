@@ -83,6 +83,18 @@ $$\frac{9 - 1}{3 - 1} = \frac{8}{2} = 4$$
 On average, the output rises 4 for each 1-unit step between $x = 1$ and $x = 3$. (Between $x = 0$ and $x = 1$ it would be $\frac{1 - 0}{1 - 0} = 1$, a different answer, because a curve is not equally steep everywhere.)
 :::
 
+The average rate of change is the slope of the straight line joining two points on the curve. Below, the dashed line joins the points at $x = a$ and $x = b$ on $y = x^2$, starting at $a = 1$, $b = 3$: it rises from $(1, 1)$ to $(3, 9)$, which is 8 up over 2 across, a slope of 4. Drag $a$ to 0 and $b$ to 1 and notice the joining line gets much flatter (slope 1), because the curve is less steep there.
+
+:::graph Average rate of change of x²
+y = x^2
+y = (a + b)(x - a) + a^2; dashed; label=joining line
+(a, a^2)
+(b, b^2)
+a = 1; range=-3..2; step=1
+b = 3; range=-2..3; step=1
+window: -9..11, -1..10
+:::
+
 ## Finding a linear rule from a table
 A **linear** function has the form
 
@@ -178,6 +190,15 @@ $$2x = 6$$
 $$x = 3, \text{ so the point is } (3, 0)$$
 
 The slope is 2, which is positive, so the line rises from left to right.
+:::
+
+Here is $y = mx + b$ set to the example. Tap the grey dots to see the intercepts $(0, -6)$ and $(3, 0)$. Then drag $m$ below 0 and notice the line now falls from left to right; drag $b$ and the whole line slides up or down, so the $y$-intercept is always $(0, b)$.
+
+:::graph Slope and intercepts
+y = mx + b
+m = 2; range=-4..4; step=0.5
+b = -6; range=-8..8; step=1
+window: -10..10, -8..4
 :::
 
 :::try At what value of $x$ does the graph of $f(x) = 5x + 10$ cross the $x$-axis?
