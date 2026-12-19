@@ -23,7 +23,7 @@ Count backward from test day (day 0).
 
 | Day | What to do |
 | --- | --- |
-| −7 to −6 | Take a **full mock test** under real timing on day −6. Review every mistake. |
+| −7 to −6 | Take a **full mock test** under real timing on day −6 (the **Practice** tab has mock exams). Review every mistake. |
 | −5 to −4 | Short sessions (30–45 minutes) on the **weak spots** the mock showed. Reread the matching lessons. |
 | −3 | Take a **second full mock** under real timing. Review mistakes, but do not panic over the score. |
 | −2 | Light review only: rules tables, key takeaways, a handful of practice questions. |
@@ -36,7 +36,7 @@ Why two mocks? The first shows you what to fix. The second, three days later, ch
 A mock is only useful if you learn from it. For each question you got wrong, or got right by guessing:
 
 1. **Rework it** without looking at the explanation.
-2. **Name the reason** you missed it: didn't know the rule, careless slip, misread the question, or ran out of time.
+2. **Name the reason** you missed it: didn't know the rule, careless slip, misread the question, or ran out of time. For reading, also name the trap you fell for: true but not in the passage, too strong, wrong paragraph, or answered from memory instead of going back to the text.
 3. **Fix the cause**, not just the question. A careless sign error calls for a habit (write every step), not more studying.
 
 > **Tip:** Keep a short "mistakes list" in a notebook. On day −2, reading that list is one of the best uses of your time.

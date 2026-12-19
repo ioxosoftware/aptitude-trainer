@@ -3,7 +3,7 @@ id: reading-4
 title: Inference questions
 unit: reading
 order: 4
-minutes: 11
+minutes: 17
 practice: reading
 ---
 Inference questions ask what the passage *suggests* rather than what it says outright. They feel harder than detail questions, but they follow strict rules, and the rules make them manageable.
@@ -70,7 +70,82 @@ This is a strong pattern, not a law. If the passage itself says "never," then "n
 - **C.** Supply houses never have the right parts.
 - **D.** Notebooks are the only way to remember part numbers.
 answer: B — avoiding return trips is presented as a benefit.
-If saving return trips is described as a benefit, those trips must be a cost, most likely in time. That is one small step. (A), (C) and (D) all use extreme words (every, must, never, only) that the passage does not support.
+If saving return trips is described as a benefit, those trips must be a cost, and every extra trip takes time. That is one small step. (A), (C) and (D) all use extreme words (every, must, never, only) that the passage does not support.
+:::
+
+## Common mistakes
+**1. Taking two steps instead of one.** Each extra step adds an assumption the passage never made.
+- Passage: "Furnace calls rose sharply in January."
+- Wrong: "The shop earns most of its money in January." (Needs assumptions about prices and other months.)
+- Right: "The shop handled more furnace calls in January than in the weeks just before." (That is what "rose" means.)
+
+**2. Treating "happened together" as "caused."**
+- Passage: "After the shop added a second van, complaints about late arrivals fell."
+- Wrong: "The second van ended late arrivals." The passage does not say why complaints fell, and "ended" is too strong.
+- Right: "Complaints about late arrivals fell after the second van was added."
+
+A passage can support a cause, though. If it rules out the other explanations (same staff, same number of calls, same season), the cause becomes the best-supported answer. Read for those details.
+
+**3. Rejecting an answer because it seems too obvious.** The right inference often feels like a near-restatement. That is because it is only one step away.
+- Wrong: skipping "Return trips can waste time" for a dramatic choice about supply houses.
+- Right: obvious-but-supported beats interesting-but-unsupported.
+
+**4. Using outside knowledge to fill a gap.**
+- Wrong: "Night crews are less alert," chosen because you know it from experience, when the passage only compares day and night costs.
+- Right: if you cannot point to a line, cross it off.
+
+**5. Missing a qualifier in the passage.** Words like *some*, *often* and *in two districts* limit what you can infer.
+- Passage: "*Some* line workers remain skeptical."
+- Wrong: "Line workers oppose the new approach."
+- Right: "Not all line workers are convinced."
+
+## Test-level practice
+Hard inference questions often hinge on what the passage *rules out*. Notice every detail that closes off another explanation.
+
+:::example Passage: "Trimming Smarter"
+*(1) For years, a regional utility trimmed trees along its power lines on a fixed five-year cycle: every line was trimmed once, in order, regardless of condition. Outages caused by falling branches stayed stubbornly high, and they were concentrated on a small number of circuits.*
+
+*(2) In 2019 the utility tried something different in two districts. Instead of following the cycle, crews used outage records and aerial photos to decide which lines to trim first, focusing on spans where fast-growing trees stood close to the wires. The total number of miles trimmed in those districts stayed about the same as before.*
+
+*(3) Over the next three years, tree-related outages in the two test districts fell by roughly a third. In the districts that stayed on the five-year cycle, they barely changed. Storms were neither more nor less frequent in the test districts than elsewhere during that period.*
+
+*(4) The utility has since expanded the approach to half of its service area. Some line workers remain skeptical. They point out that a tree passed over this year because it "looked fine" can still drop a limb in an ice storm, and that the old cycle, whatever its faults, guaranteed that no line went unchecked for more than five years.*
+:::
+
+:::try Using "Trimming Smarter": The passage most strongly suggests that the drop in outages in the test districts was mainly due to
+- **A.** trimming more miles of line than before
+- **B.** milder weather in the test districts
+- **C.** choosing which lines to trim based on where problems were most likely
+- **D.** replacing fast-growing trees with slower-growing ones
+answer: C — the passage rules out the other explanations.
+The one thing that changed in the test districts was *how lines were chosen*. The passage closes off the other two explanations on purpose.
+(A) is ruled out by P2: the miles trimmed "stayed about the same."
+(B) is ruled out by P3: storms were "neither more nor less frequent" in the test districts.
+(D) mixes up details. Fast-growing trees are what crews *focused on*; nothing says any trees were replaced.
+:::
+
+:::try Using "Trimming Smarter": The skeptical line workers in paragraph 4 would most likely agree that
+- **A.** the new approach has failed to reduce outages
+- **B.** under the new approach, some lines could go unchecked for more than five years
+- **C.** all trees near power lines should be removed
+- **D.** the utility should return to the five-year cycle in every district
+answer: B — they praise the old cycle for a guarantee the new approach lacks.
+They say the old cycle "guaranteed that no line went unchecked for more than five years." Raising that as a point in the old cycle's favor implies the new approach does not guarantee it. That is one small step.
+(A) is too strong. The workers question the method; they never dispute the drop in outages from P3.
+(C) is a leap. Nobody in the passage proposes removing trees.
+(D) is the closest trap. Being skeptical and naming a strength of the old cycle is not the same as wanting it back everywhere; "whatever its faults" even admits the old cycle had problems.
+:::
+
+:::try Using "Trimming Smarter": Which of the following can most reasonably be inferred about the fixed five-year cycle?
+- **A.** Most of the utility's circuits had frequent tree-related outages under it.
+- **B.** Under it, crews sometimes trimmed lines that were not causing problems.
+- **C.** It was abandoned because crews lacked the training to judge tree condition.
+- **D.** Tree-related outages were the utility's most common type of outage under it.
+answer: B — every line was trimmed "regardless of condition," yet outages came from a few circuits.
+Put two lines of P1 together: every line got trimmed no matter its condition, and the outages were concentrated on a small number of circuits. So some of the trimmed lines were not the problem ones. Two facts, one small step.
+(A) contradicts P1: outages were concentrated on "a small number of circuits."
+(C) invents a reason. The passage never explains why the utility changed, and it never mentions training.
+(D) compares tree outages with other kinds of outages, which the passage never discusses. "Stubbornly high" does not mean "the most common."
 :::
 
 ## Key takeaways
@@ -78,3 +153,4 @@ If saving return trips is described as a benefit, those trips must be a cost, mo
 - For each choice, point to the line that supports it. No line, no answer.
 - **Ignore outside knowledge.** True in real life is not the same as supported by the passage.
 - Be suspicious of **extreme words** like *always*, *never*, *all*, *only*, *must*.
+- "Happened together" is not "caused," unless the passage **rules out** the other explanations.

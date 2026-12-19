@@ -3,7 +3,7 @@ id: reading-5
 title: Vocabulary in context
 unit: reading
 order: 5
-minutes: 9
+minutes: 15
 practice: reading
 ---
 Vocabulary questions ask what a word means *in one particular sentence*. You do not need a big vocabulary to get them right. You need a reliable method.
@@ -72,8 +72,78 @@ answer: C — deal with.
 "Asked the crew to *deal with* the loose junction box" keeps the meaning. (A) and (D) come from the familiar meaning of a mailing address, which is the trap. (B) is another real meaning of *address* that does not fit this sentence.
 :::
 
+## Common mistakes
+**1. Choosing the familiar meaning without substituting.**
+- Sentence: "The plan was sound."
+- Wrong: "noisy," because that is the first meaning that comes to mind.
+- Right: substitute: "The plan was *reliable*." That keeps the meaning.
+
+**2. Choosing a word that fits the grammar but flips the meaning.** Several choices may sound fine in the sentence. Only one keeps the author's meaning.
+- Sentence: "Her praise was qualified: the work was neat, but two boxes were missing covers."
+- Wrong: "Her praise was *complete*." It reads smoothly but contradicts the "but."
+- Right: "Her praise was *limited*," which the "but" clause explains.
+
+**3. Ignoring the clue next door.** The sentences around the word usually define it for you.
+- Contrast clue: "At first he argued, *but* his partner took a more measured view." The word means the opposite of arguing: calm, careful.
+- Restatement clue: "The job was *arduous*, a long, back-breaking week of digging." The phrase after the comma explains the word.
+
+**4. Picking a choice because it fits the topic.** In a passage about electricity, *current* may still mean "present" ("current rules"), not "flow of charge."
+- Right: decide the meaning from the sentence, not from the subject of the passage.
+
+**5. Judging a phrase word by word.** For phrases like "asks more of" or "took the edge off," the meaning belongs to the whole phrase.
+- Wrong: "took the edge off" = removed a sharp edge.
+- Right: "took the edge off" = made less intense.
+
+## Test-level practice
+On harder vocabulary questions, two choices often fit the sentence's grammar. Use the clues around the word to decide which one keeps the meaning.
+
+:::example Passage: "One Morning, Not One Week"
+*(1) When the inspector reviewed the new wing of the clinic, her approval was qualified. The wiring itself was neat and matched the drawings, but she found that several fire-stopping seals, where cables pass through walls, had been left unfinished. Until they were completed, she said, the building could not be occupied.*
+
+*(2) The contractor's first reaction was to argue. The seals were a small item, the opening date was close, and the crew had already moved to another site. But the project manager took a more measured view. Fire-stopping exists to keep smoke and flame from traveling through the very holes that cables create, and a wall with open holes will not hold back a fire for as long as its rating promises. A missing seal is invisible on opening day and decisive on the day of a fire.*
+
+*(3) The crew returned the following morning. By noon the seals were in place, and the inspector signed off before the end of the day. The delay cost the contractor one morning; arguing could easily have cost a week.*
+:::
+
+:::try Using "One Morning, Not One Week": As used in paragraph 1, "qualified" most nearly means
+- **A.** officially licensed
+- **B.** limited by conditions
+- **C.** enthusiastic
+- **D.** unexpected
+answer: B — she approved the wiring, but with a condition.
+Substitute: "her approval was *limited by conditions*." The next two sentences explain the limit: the wiring was fine, *but* the seals were unfinished, and the building could not be occupied *until* they were done.
+(A) is the familiar meaning ("a qualified electrician"). It describes a person, and "her approval was officially licensed" makes no sense.
+(C) is the opposite of what the "but" clause shows.
+(D) has no clue in the passage supporting it.
+:::
+
+:::try Using "One Morning, Not One Week": As used in paragraph 2, "measured" most nearly means
+- **A.** calm and carefully considered
+- **B.** checked with a measuring tool
+- **C.** slow-moving
+- **D.** small in amount
+answer: A — the contrast with "argue" defines the word.
+"The contractor's first reaction was to argue. *But* the project manager took a more measured view." The "But" tells you the manager's view was the opposite of arguing, and the rest of the paragraph shows the manager thinking the problem through. Substitute: "a more *calm and carefully considered* view." It fits.
+(B) is the familiar meaning, and a view cannot be measured with a tape.
+(C) is tempting because "a measured pace" means steady and unhurried. But this sentence is about a way of thinking, and nothing in the passage is about speed.
+(D) comes from phrases like "a measured dose" and does not fit "view."
+:::
+
+:::try Using "One Morning, Not One Week": As used in paragraph 2, "decisive" most nearly means
+- **A.** quick to make decisions
+- **B.** critically important to the outcome
+- **C.** final and unchangeable
+- **D.** argumentative
+answer: B — on the day of a fire, the seal decides whether the wall holds.
+The sentence contrasts two days. On opening day the missing seal makes no visible difference; on the day of a fire it determines whether smoke and flame get through (the sentence before explains exactly that). Substitute: "invisible on opening day and *critically important to the outcome* on the day of a fire."
+(A) is the familiar meaning, which describes a person ("a decisive leader"). A seal cannot make decisions.
+(C) borrows from "a decisive victory," but nothing in the sentence is about being final.
+(D) pulls in the contractor's arguing from earlier in the paragraph. It is the right paragraph but the wrong idea.
+:::
+
 ## Key takeaways
 - "As used in" means **meaning in this sentence**, not the dictionary's first entry.
 - **Predict** a simple word, then **substitute each choice** into the sentence.
 - Keep the choice that leaves the sentence's meaning unchanged.
 - The word's **most common meaning is often the trap**.
+- Use the **clues next door**: a contrast word (*but*) or a restatement often defines the word for you.

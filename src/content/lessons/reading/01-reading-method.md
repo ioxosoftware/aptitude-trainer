@@ -3,23 +3,23 @@ id: reading-1
 title: A reading method for timed passages
 unit: reading
 order: 1
-minutes: 10
+minutes: 20
 practice: reading
 ---
 Reading for a test is different from reading for fun. This lesson gives you one simple, repeatable method so you never waste time wondering where to start.
 
 ## What the reading section looks like
-The reading section has 36 questions in 51 minutes. In practice that usually means several passages of roughly 300 to 400 words, each followed by about 6 questions. Every question has four choices, A to D.
+The reading section has 36 questions in 51 minutes, which is about 85 seconds per question. Every question has four choices, A to D, and each set of questions belongs to a passage you read first.
 
-That works out to a budget you can remember:
+Passage length and the number of questions per passage can vary. The practice passages in this app are about 300 to 400 words with 6 questions each, and that gives a budget you can remember:
 
 | Passage size | Questions | Time budget |
 | --- | --- | --- |
 | About 300–400 words | About 6 | About 8 to 9 minutes |
 
-Roughly 3 minutes go to reading the passage and about 5 to 6 minutes go to the questions, which is close to one minute per question.
+Roughly 3 minutes go to reading the passage and about 5 to 6 minutes go to the questions, which is close to one minute per question. If a passage on your test is longer or shorter, or has more or fewer questions, scale the budget: about 85 seconds for each question attached to it, reading time included.
 
-The questions come in a few repeating types: detail, main idea, inference, vocabulary in context, and author's purpose. Each type gets its own lesson in this unit. Detail questions are the biggest group, so they get the most attention.
+The questions come in a few repeating types: detail, main idea, inference, vocabulary in context, and author's purpose. Each type gets its own lesson in this unit. In this app's practice sets, detail questions are the biggest group, so they get the most attention.
 
 > **Tip:** Glance at the clock after each passage. If one passage took 11 minutes, make up the time on the next one rather than rushing a single question.
 
@@ -64,7 +64,7 @@ There are two common orders, and either can work:
 | **Passage-first** | Skim, read the passage, then answer the questions | Most people; you understand the whole thing before you start |
 | **Question-first** | Read the question stems (not the choices), then read the passage | Readers who lose focus; you know what to look for |
 
-A *question stem* is the question itself without the four answer choices. If you use question-first, read only the stems. Reading all 24 answer choices before the passage fills your head with wrong ideas, since three out of every four choices are wrong.
+A *question stem* is the question itself without the four answer choices. If you use question-first, read only the stems. Reading all the answer choices before the passage fills your head with wrong ideas, since three out of every four choices are wrong.
 
 Pick one approach and use it on every practice passage so it becomes automatic. If you are unsure, start with **passage-first plus skim**, the method in this lesson.
 
@@ -91,9 +91,129 @@ answer: B — go back to the paragraph named in the question.
 The question tells you exactly where to look. Reread that part, form your own answer, then match it to a choice. Choice C is the classic trap: real-life knowledge is not what the test is asking for.
 :::
 
+## Worked walk-through: one full passage
+Here is the whole method on one passage, step by step. Read the passage first, then follow how a careful test-taker handles it.
+
+:::example The passage: "Seeing Heat"
+*(1) Every connection in an electrical system resists the flow of current a little, and that resistance turns a small part of the current into heat. A healthy connection makes so little heat that no one notices. A connection that has loosened, corroded or been overloaded is different: it runs hotter, and the extra heat speeds up further damage. For years, the only sure way to find such a connection was to shut the equipment down, open it up and check every terminal by hand.*
+
+*(2) Infrared cameras changed that. These cameras detect heat rather than visible light and show it as an image in which warmer areas appear brighter. A technician can scan a running panel from a safe distance and spot a single terminal that is noticeably warmer than its neighbors. Because the equipment stays on, the problem shows up under the same load that caused it.*
+
+*(3) The camera does not replace judgment, however. A part can look hot simply because it carries more current than the parts around it, and shiny metal can reflect heat from somewhere else, making a cool part appear warm. Experienced technicians therefore compare similar parts carrying similar loads, such as the three connections on the same three-phase breaker, rather than reacting to every bright spot.*
+
+*(4) Many facilities now schedule an infrared survey once a year. The cost is modest compared with an unplanned shutdown, and a repair made during a planned outage is far cheaper than one made after a failure.*
+:::
+
+**Skim (20–30 seconds).** The first sentences give the map: P1 is about connections making heat, P2 says "infrared cameras changed that," P3 says the camera "does not replace judgment, however," and P4 is about yearly surveys. That already looks like *problem → solution → limits of the solution → recommendation*.
+
+**Read actively (about 2 minutes).** While reading, notice three things:
+
+- The turn word **however** opens P3. Turns are where questions like to aim, so circle it.
+- P3 gives **two reasons** a bright spot can mislead (more current; reflection), then **what experts do about it** (compare similar parts).
+- The author's attitude is **favorable but careful**: cameras are useful, but they need judgment.
+
+**Mark (a few words per paragraph).** On scratch paper:
+
+- P1: problem, hot connections; old way = shut down, check by hand
+- P2: IR camera, works while running
+- P3: HOWEVER, can mislead (load, reflection), so compare
+- P4: yearly survey, cheaper than failure
+
+Now the questions. For each one, the move is: find the spot, predict, then match.
+
+:::example Answering the five questions
+**Q1 (detail).** *According to paragraph 2, what is one advantage of scanning equipment while it is running?*
+Go to P2 (the note says "works while running"). The last sentence answers it. Prediction: the problem shows up under the real load. Pick the choice that says that, even if it uses different words such as "under normal operating conditions."
+
+**Q2 (vocabulary).** *As used in paragraph 4, "survey" most nearly means …*
+Reread the sentence: "schedule an infrared survey once a year." Cover the word and predict: an *inspection* or *check*. The familiar meaning, a questionnaire, is the trap; nobody fills out a form with an infrared camera.
+
+**Q3 (inference).** *A technician sees a bright spot on a shiny metal bar. Based on the passage, what would an experienced technician most likely do next?*
+The note for P3 says "can mislead, so compare." Prediction: check it against similar parts before deciding it is a problem. A choice like "shut the panel down immediately" is a leap the passage does not support.
+
+**Q4 (purpose).** *Why does the author mention shiny metal in paragraph 3?*
+Read the sentence before it: the camera "does not replace judgment." Shiny metal is an **example of how the image can mislead**. It is not there to teach anything about metal.
+
+**Q5 (main idea).** *Which best states the main idea?*
+Put the four notes together in one sentence: *Infrared cameras make it much easier to find overheating connections, but their images must be read with judgment.* A choice that only praises the cameras leaves out P3; a choice only about yearly surveys is one paragraph.
+:::
+
+Notice that every answer came from going back to a specific paragraph, and every prediction was made **before** reading the choices. That is the whole method.
+
+## Common mistakes
+These are the habits that cost the most points across every question type.
+
+**1. Answering from memory of the passage.** After one read, details blur.
+- Wrong: "I think it said the camera works from a distance, so A."
+- Right: go back to P2, reread the sentence, then choose.
+
+**2. Reading the choices before predicting.** Four plausible choices can talk you out of what the text said.
+- Wrong: read A to D, feel that two "sound right," pick one.
+- Right: say "the problem shows up under real load" in your head, then look for the choice that matches.
+
+**3. Memorizing on the first read.** Trying to hold every number and name slows you down and still fails.
+- Wrong: rereading P1 three times to remember the list "loosened, corroded or overloaded."
+- Right: note "P1: hot connections" and move on. You will look the list up if a question asks.
+
+**4. Letting one question eat the clock.**
+- Wrong: spending 3 minutes on a hard inference question, then rushing the last two easy detail questions.
+- Right: after about 90 seconds, eliminate, guess, note the number, move on.
+
+**5. Skipping the turn words.**
+- Wrong: summarizing the passage as "infrared cameras are great."
+- Right: notice "however" in P3; the author's real view includes the limits.
+
+## Test-level practice
+This passage is a little shorter than a real one. Give yourself about 4 minutes for the passage and all three questions.
+
+:::example Passage: "Toolbox Talks"
+*(1) Many crews begin the day with a short "toolbox talk," a five- to ten-minute meeting about the hazards of the work ahead. Critics call these talks a box to be checked: the same foreman reads the same warning about ladders for the fortieth time while workers stare at their phones. That criticism is often fair, but it describes a bad talk, not a useless idea.*
+
+*(2) The talks that work share a few features. They are about today's job, not hazards in general; a crew about to cut into an old ceiling hears where the shutoffs are and what the building survey found, not a general speech about hard hats. They also ask questions instead of only giving answers. When a foreman asks, "What's the one thing on this job most likely to hurt someone?", the newest apprentice sometimes names a hazard no one else had considered.*
+
+*(3) Some contractors now rotate the job of leading the talk among crew members. Leaders who prepare a talk tend to look harder at the day's risks, and listeners pay closer attention to a coworker than to a script. The meeting is no longer than before; it simply asks more of everyone in it.*
+:::
+
+:::try Using "Toolbox Talks": The author's main point is that
+- **A.** most criticism of toolbox talks is unfair
+- **B.** toolbox talks can be valuable when they focus on the day's work and involve the crew
+- **C.** toolbox talks should be made longer so that more hazards can be covered
+- **D.** toolbox talks work only when an experienced foreman leads them
+answer: B — specific, two-way talks are worth having.
+P1 says the criticism describes "a bad talk, not a useless idea," P2 describes what good talks do (today's job, questions), and P3 adds rotating leaders. (B) covers all three paragraphs.
+(A) is the tempting one, because the author defends the talks. But the author says the criticism is "often fair," so "most criticism is unfair" contradicts the text.
+(C) contradicts P3: "The meeting is no longer than before."
+(D) is close to the opposite of P3, which praises rotating the leader among crew members.
+:::
+
+:::try Using "Toolbox Talks": The example of the newest apprentice in paragraph 2 suggests that
+- **A.** apprentices usually understand job hazards better than foremen do
+- **B.** asking the crew questions can bring out information a one-way talk would miss
+- **C.** apprentices should lead every toolbox talk
+- **D.** new workers are the most likely to be injured on a job site
+answer: B — the question drew out a hazard nobody else had named.
+The example comes right after "They also ask questions instead of only giving answers," so it shows what asking questions can achieve. That is one small step.
+(A) is too strong: "sometimes names a hazard" is not "usually understands better."
+(C) is a leap. P3 mentions rotating the leader among crew members, not handing every talk to apprentices.
+(D) may be true in real life, but the passage never says it. Outside knowledge is not support.
+:::
+
+:::try Using "Toolbox Talks": As used in the last sentence, "asks more of" most nearly means
+- **A.** requests more questions from
+- **B.** demands more effort and attention from
+- **C.** takes more time from
+- **D.** collects more complaints from
+answer: B — the talk requires more involvement from everyone.
+Substitute: "it simply *demands more effort and attention from* everyone in it." That matches P3: leaders look harder at the risks, and listeners pay closer attention.
+(A) is the trap. P2 is about asking questions, so a literal reading of "asks" feels right, but the phrase "ask more of someone" means to require more from them.
+(C) contradicts the same sentence: "The meeting is no longer than before."
+(D) has no support anywhere in the passage.
+:::
+
 ## Key takeaways
 - Budget about **8 to 9 minutes** per passage of about 6 questions.
 - **Skim** first: title, first sentence of each paragraph, number the paragraphs.
 - **Read actively**: what is each paragraph doing, and where does the author change direction?
 - Choose **passage-first** or **question-first** and stick with it.
 - For each question: go back to the text, **predict**, then match. Never leave a question blank.
+- Never answer from memory of the passage: **find the line** first.

@@ -25,13 +25,13 @@ The rules about what to bring, such as photo ID, what you may wear or carry in, 
 Arriving early does more than prevent lateness. It gives your heart rate time to settle, so you start the first question calm instead of rushed.
 
 ## Using the break
-There is a short break between the math and reading sections. Use it to reset:
+The math and reading sections are timed separately, and there is normally a short break between them. Your instructions, or the person running the test, will tell you how long it is and what you may do during it. Use it to reset:
 
 - Stand up, stretch, roll your shoulders.
 - Drink some water, and have a snack if you are allowed to.
-- **Let the math section go.** You cannot return to it once reading starts, so there is nothing to gain from replaying questions in your head.
+- **Let the math section go.** Once reading starts, treat math as finished. There is nothing to gain from replaying questions in your head.
 
-Reading is a fresh section with a fresh score. Treat it that way.
+Reading is a fresh section with its own clock. Treat it that way.
 
 ## Breathing when nerves kick in
 Feeling nervous before a test is normal, and a little nervousness can actually sharpen focus. The trouble starts when it turns into a racing heart, shallow breathing and a blank mind. Slow breathing is the quickest way to turn it down, because long, slow breaths out signal your body to relax.
@@ -60,9 +60,11 @@ Every test-taker hits questions they cannot do. The danger is not the hard quest
 3. **Take one slow breath** before reading the next question.
 4. **Start the next question fresh.** One question is worth exactly the same as every other.
 
-> **Tip:** A hard question is not a sign you are failing. The test is designed so almost nobody gets everything right.
+> **Tip:** A hard question is not a sign you are failing. Hard questions are expected, and you do not need a perfect score to do well.
 
-If you finish a section early, go back to the questions you noted. In the last minute, make sure **every question has an answer**; there is no penalty for guessing.
+If you finish a section early, go back to the questions you noted. In the last minute, make sure **every question has an answer**; a wrong answer costs no more than a blank.
+
+In the reading section, a "hard question" is usually a choice between two close answers. Don't reread the whole passage: find the one word where the two choices differ, check that word against the text, and commit.
 
 ## Key takeaways
 - **What to bring is set by your testing site.** Follow your scheduling email; ask the site if unsure.

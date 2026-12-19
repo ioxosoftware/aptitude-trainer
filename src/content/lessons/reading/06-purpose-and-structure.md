@@ -3,7 +3,7 @@ id: reading-6
 title: Author's purpose and structure
 unit: reading
 order: 6
-minutes: 11
+minutes: 17
 practice: reading
 ---
 Purpose questions ask *why* the author wrote something, not *what* it says. Once you know the handful of jobs a sentence or paragraph can do, these become very predictable.
@@ -90,9 +90,81 @@ answer: B — problem and solution.
 P1 and P2 describe a problem (paper records get lost and are hard to search), P3 offers a solution (scheduling apps), and P4 supports the solution with results.
 :::
 
+## Common mistakes
+**1. Answering *what* instead of *why*.** A choice that correctly summarizes the detail is not the same as its purpose.
+- Question: Why does the author mention the metal-cased drill?
+- Wrong: "To say that drills have metal cases."
+- Right: "To give an example of the danger of an ungrounded outlet."
+
+**2. Right job, wrong target.** "To give an example" is only half an answer: an example *of what*?
+- Wrong: "To give an example of a common power tool."
+- Right: "To give an example of how a person could become the path for current."
+
+**3. Picking "persuade" for a passage that only explains.**
+- Wrong: calling a neutral explanation of how grounding works "an argument for rewiring old homes."
+- Right: choose *argue* or *persuade* only when the author clearly pushes a position, with words like *should*, *must* or *it is a mistake to*.
+
+**4. Making a small part do a big job.** One sentence rarely proves a whole case.
+- Wrong: "The drill example proves that all old homes are unsafe."
+- Right: "The drill example illustrates one danger."
+
+**5. Ignoring the signal word.** The signal word in front of a sentence often names its job.
+- "*However*, the camera does not replace judgment" introduces a limit, not a new example.
+- "*In other words*, …" restates or sums up; it does not add a new point.
+
+## Test-level practice
+Purpose questions get hard when every choice describes something *in* the passage. Ask what job the part does for the point around it.
+
+:::example Passage: "Cool Sun"
+*(1) Most people assume that solar panels work best on the hottest days of summer. In fact, the opposite is closer to the truth. Panels turn sunlight, not heat, into electricity, and as their temperature rises, their output falls. A typical panel loses roughly half a percent of its output for every degree Celsius above 25.*
+
+*(2) That loss adds up quickly. On a still July afternoon, the surface of a dark panel can reach 65°C, forty degrees above that reference point, which can cut its output by about a fifth. A cool, bright day in April may produce more power per hour than a scorching one in July, even though the July sun is higher in the sky.*
+
+*(3) Installers work around the problem in small ways. Leaving a gap of several inches between the panels and the roof lets air flow underneath and carry heat away, and panels mounted on open racks run cooler than panels set flat against the shingles.*
+
+*(4) None of this means that solar panels are a poor choice for hot climates. Sunny regions still produce far more solar power over a year than cloudy ones. It means only that heat is a cost to be managed, not a bonus.*
+:::
+
+:::try Using "Cool Sun": Why does the author mention a cool, bright day in April?
+- **A.** To suggest that spring is the best season to install solar panels
+- **B.** To illustrate that heat can lower a panel's output enough to outweigh stronger sunlight
+- **C.** To explain why the July sun is higher in the sky
+- **D.** To show that panels produce more power in April than in July over the whole month
+answer: B — the April day is a concrete case of the heat loss from P1 and P2.
+Read the sentence before it: "That loss adds up quickly," followed by the one-fifth cut in July. The April day shows the result: cooler panels can beat hotter ones even under weaker sun.
+(A) brings in installation timing, which the passage never discusses.
+(C) confuses content with purpose. The sun's height is mentioned only as a contrast ("even though…"); the author never explains it.
+(D) is the closest trap. The passage says "more power *per hour*" and "*may*"; it says nothing about a whole month's total, which also depends on day length and weather.
+:::
+
+:::try Using "Cool Sun": The main purpose of the last paragraph is to
+- **A.** argue that solar panels are a poor choice in hot climates
+- **B.** keep the reader from drawing too strong a conclusion from the earlier paragraphs
+- **C.** describe another way installers keep panels cool
+- **D.** introduce a new problem that solar panels face in sunny regions
+answer: B — it limits what the earlier paragraphs mean: "None of this means…"
+After three paragraphs about heat lowering output, a reader might decide panels are bad for hot places. P4 blocks that conclusion, which is signaled by "None of this means" and "It means only that."
+(A) is the very conclusion P4 rejects.
+(C) is the job of P3, not P4.
+(D) is backward. P4 points out an advantage of sunny regions, not a new problem.
+:::
+
+:::try Using "Cool Sun": The author's purpose in the passage as a whole is best described as
+- **A.** to persuade homeowners to install solar panels
+- **B.** to correct a common belief about heat and solar panels, and explain how the effect is managed
+- **C.** to compare solar power with other ways of producing electricity
+- **D.** to warn that high temperatures damage solar panels
+answer: B — P1 corrects the belief, P2 shows its size, P3 shows the fixes, P4 puts it in proportion.
+"Most people assume … In fact, the opposite is closer to the truth" is a classic *correct-a-belief* opening, and the rest of the passage explains and manages the effect.
+(A) goes too far. The author never urges anyone to buy panels; P4 only says they are not a poor choice for hot climates.
+(C) is not in the passage: no other energy source is mentioned.
+(D) twists the key detail. Heat lowers a panel's *output*; the passage never says heat *damages* the panel.
+:::
+
 ## Key takeaways
 - Purpose questions ask **why** something is there. The answer is usually a verb: *to explain, to illustrate, to contrast, to warn*.
 - To find a detail's purpose, **read the sentence before it**; the detail usually serves that point.
 - **Signal words** show how ideas connect: example, cause, result, contrast, addition, sequence.
 - Common passage patterns: **problem-solution, cause-effect, process, compare-contrast, claim-support**.
 - Choose "persuade" only when the author clearly **takes a side**.
+- A purpose answer must name the **job and its target** (an example *of what*), not just repeat what the detail says.

@@ -3,7 +3,7 @@ id: reading-3
 title: Main idea and best title
 unit: reading
 order: 3
-minutes: 10
+minutes: 16
 practice: reading
 ---
 Almost every passage comes with a question about the big picture: its main idea, its best title, or what it is "mostly about." These reward the skimming you already do.
@@ -21,7 +21,7 @@ These questions are worded in several ways, and they all ask the same thing:
 A good test: **could every paragraph fit under this sentence or title?** If yes, it is the main idea. If one or more paragraphs would not fit, it is not.
 
 ## Too broad, too narrow, or just right
-Wrong answers on main idea questions are almost always one of three kinds.
+Wrong answers on main idea questions are almost always one of three kinds. The table shows all three, plus what a correct answer looks like.
 
 | Wrong answer type | What it does | Example for a passage about checking ladders before use |
 | --- | --- | --- |
@@ -76,8 +76,77 @@ Sometimes the question asks for the main idea of a single paragraph: "Paragraph 
 
 > **Tip:** On a "best title" question, a title does not need to be catchy. Pick the one that is *accurate* for the whole passage.
 
+## Common mistakes
+**1. Taking the opening as the main idea.** Many passages start with a story, a bit of history, or a view the author is about to reject.
+- Wrong: a passage opens "Many people believe apprenticeship is outdated…" and you pick "Apprenticeship is outdated."
+- Right: watch for the turn ("That conclusion misses…"). The author's point comes after it.
+
+**2. Picking the most memorable detail.** A vivid fact is still one fact.
+- Wrong: "Medieval apprentices served seven years" as the main idea of a passage that only uses it as background.
+- Right: ask whether every paragraph fits under the choice. A single fact never covers them all.
+
+**3. Right topic, wrong attitude.** A choice can name the right subject but get the author's view wrong.
+- Wrong: "Infrared cameras find every overheating connection" for a passage that also warns that the images can mislead.
+- Right: "Infrared cameras help find overheating connections, though their images must be read carefully."
+
+**4. Going too broad because it "can't be wrong."**
+- Wrong: "Safety on the Job" for a passage about toolbox talks.
+- Right: the main idea should be as broad as the passage, and no broader.
+
+**5. Choosing the catchiest title.**
+- Wrong: "A Shocking Discovery" for a calm, explanatory passage.
+- Right: the accurate title wins, even if it is plain.
+
+## Test-level practice
+This passage is built to trap anyone who stops at the first paragraph. Make a one-line note for each paragraph before you answer.
+
+:::example Passage: "An Old Idea in a New Form"
+*(1) In medieval Europe, a boy who wanted to become a blacksmith or a weaver might live in his master's house for seven years, working for room and board while he learned the trade. The arrangement was often harsh, and an apprentice who ran away could be hunted down and returned. It is easy to look at that system and conclude that apprenticeship belongs to the past.*
+
+*(2) That conclusion misses what has survived. The central idea of the medieval system, that some skills are best learned by doing real work beside someone who has mastered it, is exactly what modern apprenticeships still rely on. An apprentice electrician today spends most of the week on actual job sites, earning a wage that rises as skills grow.*
+
+*(3) What has changed is everything around that core. Modern programs add classroom instruction in theory and code, set out in advance which skills must be learned, and end with a recognized credential that a worker can carry to any employer. The apprentice is protected by labor laws rather than bound to one household.*
+
+*(4) In other words, apprenticeship has not been replaced by schooling; it has absorbed schooling while keeping its oldest feature.*
+:::
+
+:::try Using "An Old Idea in a New Form": Which statement best expresses the main idea of the passage?
+- **A.** Medieval apprenticeships were much harsher than modern ones.
+- **B.** Modern apprenticeship keeps the old core of learning by working beside a skilled worker, while adding features such as classroom training.
+- **C.** Classroom instruction has replaced on-the-job learning in the trades.
+- **D.** Apprenticeship belongs to the past and has been replaced by schooling.
+answer: B — it matches P2 (what survived), P3 (what changed) and P4 (the summary).
+(A) is true according to P1 and P3, but it is a side comparison, not the point every paragraph supports. Too narrow.
+(C) reverses the last sentence: apprenticeship "has not been replaced by schooling."
+(D) is the view the author raises in P1 only to reject it in P2 ("That conclusion misses what has survived"). This is the opening-paragraph trap.
+:::
+
+:::try Using "An Old Idea in a New Form": Which title best fits the passage?
+- **A.** Life in a Medieval Master's House
+- **B.** How Apprenticeship Has Kept Its Core While Changing
+- **C.** The History of Work in Europe
+- **D.** Why Apprentices Should Attend Classes
+answer: B — it covers both what stayed (P2) and what changed (P3).
+(A) describes only P1, the background.
+(C) is far too broad: the passage is about apprenticeship only, not all work, and it is not mainly about Europe.
+(D) is too narrow (classes are one item in P3), and it turns an explanation into an argument the author never makes.
+:::
+
+:::try Using "An Old Idea in a New Form": Paragraph 3 is mainly about
+- **A.** the ways modern apprenticeship differs from the medieval system
+- **B.** the classroom subjects that apprentices study
+- **C.** why modern apprentices earn wages that rise over time
+- **D.** the feature that apprenticeship has kept since medieval times
+answer: A — "What has changed is everything around that core."
+Every sentence in P3 lists a change: classroom instruction, skills set out in advance, a credential, labor-law protection.
+(B) is one item from the list. Too narrow.
+(C) is a detail from P2, not P3. Wrong paragraph.
+(D) is the main idea of P2. The two paragraphs are a pair (what stayed, what changed), which is exactly why this choice is tempting.
+:::
+
 ## Key takeaways
 - The main idea is the point **every paragraph** supports.
 - Eliminate choices that are **too broad**, **too narrow**, or about **only one paragraph**.
 - Summarize the passage in one short sentence of your own before reading the choices.
 - Check the **last paragraph**; authors often restate their point there.
+- Get the author's **attitude** right too, and beware an opening view the author goes on to **reject**.
