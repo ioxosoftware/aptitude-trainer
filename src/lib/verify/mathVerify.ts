@@ -30,6 +30,39 @@ function sides(eq: string, splitter: RegExp): [string, string, string] {
   return [eq.slice(0, m.index), m[0], eq.slice(m.index + m[0].length)];
 }
 
+/** The one real root of h on [-1000, 1000], ignoring poles; throws if there are 0 or several. */
+function uniqueRoot(h: (x: number) => number): number {
+  const safe = (x: number) => {
+    try {
+      return h(x);
+    } catch {
+      return NaN;
+    }
+  };
+  const roots: number[] = [];
+  const step = 0.37; // irrational-ish step so sample points rarely hit a pole exactly
+  let x0 = -1000;
+  let y0 = safe(x0);
+  for (let x1 = x0 + step; x1 <= 1000; x1 += step) {
+    const y1 = safe(x1);
+    if (Number.isFinite(y0) && Number.isFinite(y1) && Math.sign(y0) !== Math.sign(y1)) {
+      let lo = x0;
+      let hi = x1;
+      for (let i = 0; i < 100; i++) {
+        const mid = (lo + hi) / 2;
+        if (Math.sign(safe(mid)) === Math.sign(safe(lo))) lo = mid;
+        else hi = mid;
+      }
+      const root = (lo + hi) / 2;
+      if (Math.abs(safe(root)) < 1e-6) roots.push(Math.round(root * 1e6) / 1e6); // a pole flips sign without a zero
+    }
+    x0 = x1;
+    y0 = y1;
+  }
+  if (roots.length !== 1) throw new Error(`equation has ${roots.length} real solutions in range`);
+  return roots[0];
+}
+
 export function computeExpected(spec: VerifySpec): Expected {
   switch (spec.kind) {
     case 'evaluate':
@@ -37,8 +70,14 @@ export function computeExpected(spec: VerifySpec): Expected {
     case 'solveLinear': {
       const v = spec.variable ?? 'x';
       const [l, , r] = sides(spec.equation, /=/);
-      const { slope, intercept } = linearCoeffs((x) => evalExpr(`(${l}) - (${r})`, { [v]: x }));
-      return { type: 'numbers', values: [-intercept / slope], ordered: true };
+      const h = (x: number) => evalExpr(`(${l}) - (${r})`, { [v]: x });
+      try {
+        const { slope, intercept } = linearCoeffs(h);
+        return { type: 'numbers', values: [-intercept / slope], ordered: true };
+      } catch {
+        // e.g. a proportion with the unknown in a denominator: find the single real root numerically
+        return { type: 'numbers', values: [uniqueRoot(h)], ordered: true };
+      }
     }
     case 'inequality': {
       const v = spec.variable ?? 'x';

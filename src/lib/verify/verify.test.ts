@@ -71,6 +71,9 @@ describe('verifyMath', () => {
   it('solves inequalities and flips direction on negative coefficients', () => {
     expect(computeExpected({ kind: 'inequality', inequality: '-2x + 3 < 9' })).toEqual({ type: 'ineq', ineq: { op: '>', value: -3 } });
   });
+  it('solves proportions with the unknown in a denominator', () => {
+    expect(computeExpected({ kind: 'solveLinear', equation: '15/6 = 40/w', variable: 'w' })).toEqual({ type: 'numbers', values: [16], ordered: true });
+  });
   it('solves systems and inverses', () => {
     expect(computeExpected({ kind: 'system', eqs: ['x+y=10', 'x-y=4'], ask: 'pair' })).toEqual({ type: 'numbers', values: [7, 3], ordered: true });
     expect(computeExpected({ kind: 'inverse', f: '3x-6', at: 9 })).toEqual({ type: 'numbers', values: [5], ordered: true });
