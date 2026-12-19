@@ -38,7 +38,7 @@ export interface Lesson extends LessonMeta {
 export function slugify(s: string): string {
   return s
     .toLowerCase()
-    .replace(/\$[^$]*\$/g, '')
+    .replace(/\$([^$]*)\$/g, (_, m: string) => ' ' + m.replace(/\\[a-z]+/g, ' ') + ' ') // keep letters/digits from math
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
 }

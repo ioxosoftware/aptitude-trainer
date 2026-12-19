@@ -65,7 +65,8 @@ describe('lesson parser', () => {
     expect(() => parseLesson('no frontmatter')).toThrow();
     expect(() => parseLesson(sample.replace('answer: $x = 7$', ''))).toThrow(/answer/);
   });
-  it('slugify drops math', () => {
-    expect(slugify('Why $x^2$ matters!')).toBe('why-matters');
+  it('slugify keeps letters from math', () => {
+    expect(slugify('Why $x^2$ matters!')).toBe('why-x-2-matters');
+    expect(slugify('Finding $f^{-1}(a)$ fast')).toBe('finding-f-1-a-fast');
   });
 });

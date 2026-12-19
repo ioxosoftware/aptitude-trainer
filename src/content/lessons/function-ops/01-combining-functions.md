@@ -1,0 +1,135 @@
+---
+id: function-ops-1
+title: Adding, subtracting, and multiplying functions
+unit: function-ops
+order: 1
+minutes: 11
+practice: function-ops
+---
+Two functions can be combined into a new one by adding, subtracting, multiplying or dividing their outputs. The notation is new, but the work is plain algebra you already know.
+
+## The notation
+When you see two function names joined by an operation inside parentheses, it means: find each output, then combine them.
+
+| Notation | Means |
+| --- | --- |
+| $(f + g)(x)$ | $f(x) + g(x)$ |
+| $(f - g)(x)$ | $f(x) - g(x)$ |
+| $(f \cdot g)(x)$ | $f(x) \cdot g(x)$ |
+| $\left(\frac{f}{g}\right)(x)$ | $\frac{f(x)}{g(x)}$, as long as $g(x) \ne 0$ |
+
+So $(f + g)(3)$ is just $f(3) + g(3)$.
+
+> **Trap:** $(f \cdot g)(x)$ means multiply the two **outputs**. It is not the same as putting one function inside the other. That is called composition and has its own lesson.
+
+## Combining at a number
+When the question gives a specific input, the fastest route is:
+1. Evaluate $f$ at that number.
+2. Evaluate $g$ at that number.
+3. Combine the two results with the operation.
+
+:::example If $f(x) = 2x + 1$ and $g(x) = x^2$, find $(f + g)(3)$
+Find $f(3)$:
+
+$$f(3) = 2(3) + 1 = 7$$
+
+Find $g(3)$:
+
+$$g(3) = 3^2 = 9$$
+
+Add the outputs:
+
+$$(f + g)(3) = 7 + 9 = 16$$
+:::
+
+:::example If $f(x) = x^2 - 4$ and $g(x) = x + 2$, find $\left(\frac{f}{g}\right)(4)$
+Find $f(4)$:
+
+$$f(4) = 16 - 4 = 12$$
+
+Find $g(4)$:
+
+$$g(4) = 4 + 2 = 6$$
+
+Divide:
+
+$$\left(\frac{f}{g}\right)(4) = \frac{12}{6} = 2$$
+:::
+
+:::try If $f(x) = 3x + 2$ and $g(x) = x - 4$, what is $(f - g)(5)$?
+answer: $16$
+verify: {"kind":"evaluate","expr":"(3*5+2)-(5-4)"}
+$f(5) = 17$ and $g(5) = 1$, so $(f - g)(5) = 17 - 1 = 16$.
+:::
+
+:::try If $f(x) = x + 3$ and $g(x) = 2x - 1$, what is $(f \cdot g)(-1)$?
+answer: $-6$
+verify: {"kind":"evaluate","expr":"(-1+3)*(2*(-1)-1)"}
+$f(-1) = 2$ and $g(-1) = -2 - 1 = -3$, so the product is $2 \cdot (-3) = -6$.
+:::
+
+## Adding and subtracting as expressions
+Some questions ask for the combined function as an expression, such as "which expression equals $(f - g)(x)$?" Write both rules, then combine **like terms** (terms with the same variable and the same power).
+
+Adding is straightforward. Subtracting needs care: put $g(x)$ in parentheses, because the minus sign applies to **every** term of $g$.
+
+:::example If $f(x) = 3x^2 + 2x - 1$ and $g(x) = x^2 - 4x + 6$, find $(f - g)(x)$
+Write it with parentheses:
+
+$$(3x^2 + 2x - 1) - (x^2 - 4x + 6)$$
+
+Distribute the minus sign. Every sign inside the second group flips:
+
+$$3x^2 + 2x - 1 - x^2 + 4x - 6$$
+
+Combine the $x^2$ terms: $3x^2 - x^2 = 2x^2$.
+
+Combine the $x$ terms: $2x + 4x = 6x$.
+
+Combine the numbers: $-1 - 6 = -7$.
+
+$$(f - g)(x) = 2x^2 + 6x - 7$$
+:::
+
+> **Trap:** The most common wrong answer comes from changing only the first sign of $g$. In the example, writing $-x^2 - 4x + 6$ instead of $-x^2 + 4x - 6$ gives a wrong choice that the test is sure to include.
+
+:::try If $f(x) = 5x - 3$ and $g(x) = 2x - 7$, which expression equals $(f - g)(x)$?
+answer: $3x + 4$
+verify: {"kind":"equivalent","expr":"(5x-3)-(2x-7)"}
+$(5x - 3) - (2x - 7) = 5x - 3 - 2x + 7 = 3x + 4$. Subtracting $-7$ is the same as adding 7.
+:::
+
+## Multiplying as an expression
+For $(f \cdot g)(x)$, multiply the two rules. Every term in the first group multiplies every term in the second. With two terms each, use **FOIL**: First, Outer, Inner, Last.
+
+:::example If $f(x) = x + 5$ and $g(x) = x - 2$, find $(f \cdot g)(x)$
+Write the product:
+
+$$(x + 5)(x - 2)$$
+
+First: $x \cdot x = x^2$
+
+Outer: $x \cdot (-2) = -2x$
+
+Inner: $5 \cdot x = 5x$
+
+Last: $5 \cdot (-2) = -10$
+
+Add them and combine the middle terms:
+
+$$x^2 - 2x + 5x - 10 = x^2 + 3x - 10$$
+:::
+
+> **Tip:** Check any expression answer by plugging in a small number. With $x = 1$: $f(1) \cdot g(1) = 6 \cdot (-1) = -6$, and $1 + 3 - 10 = -6$. They match.
+
+:::try If $f(x) = 2x$ and $g(x) = x - 4$, which expression equals $(f \cdot g)(x)$?
+answer: $2x^2 - 8x$
+verify: {"kind":"equivalent","expr":"2x(x-4)"}
+$2x(x - 4) = 2x \cdot x - 2x \cdot 4 = 2x^2 - 8x$.
+:::
+
+## Key takeaways
+- $(f + g)(x)$, $(f - g)(x)$, $(f \cdot g)(x)$ and $\left(\frac{f}{g}\right)(x)$ combine the **outputs** of $f$ and $g$.
+- At a number: evaluate each function first, then combine.
+- When subtracting, wrap $g(x)$ in parentheses and flip **every** sign inside.
+- When multiplying, every term times every term. Check with $x = 1$.
