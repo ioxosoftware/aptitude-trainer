@@ -3,7 +3,7 @@ id: systems-2
 title: Elimination
 unit: systems
 order: 2
-minutes: 23
+minutes: 26
 practice: systems
 ---
 Elimination is the second way to solve a system, and it is usually faster when both equations look like $ax + by = c$. You combine the two equations so that one letter cancels out.
@@ -64,6 +64,24 @@ The solution is $(2, 3)$. Check in the first: $6 + 12 = 18$. ✓
 answer: $3$
 verify: {"kind":"system","eqs":["5x + 2y = 16","3x + 2y = 12"],"ask":"y"}
 Subtract the second from the first: $2x = 4$, so $x = 2$. Then $5(2) + 2y = 16$, so $2y = 6$ and $y = 3$.
+:::
+
+Subtracting gets riskier when the other letter has negative coefficients. Put each subtraction in parentheses.
+
+:::example Solve $2x - 3y = 13$ and $2x + y = 1$
+Both have $2x$, so subtract the second equation from the first:
+
+$$(2x - 2x) + (-3y - y) = 13 - 1$$
+
+$-3y - y$ is $-4y$:
+
+$$-4y = 12$$
+
+$$y = -3$$
+
+Put $y = -3$ into $2x + y = 1$: $2x - 3 = 1$, so $2x = 4$ and $x = 2$.
+
+The solution is $(2, -3)$. Check in the first: $2(2) - 3(-3) = 4 + 9 = 13$. ✓
 :::
 
 ## Multiplying first
@@ -139,6 +157,22 @@ Add: $9x + 9y = 45$. Divide by 9: $x + y = 5$.
 :::
 
 > **Tip:** For $x - y$, **subtract** the equations instead. With $2x + y = 11$ and $x + 2y = 10$, subtracting gives $x - y = 1$ in one step.
+
+:::example If $5x + 2y = 21$ and $2x + 5y = 0$, what is $x - y$?
+Subtract the second equation from the first, term by term:
+
+$$(5x - 2x) + (2y - 5y) = 21 - 0$$
+
+$$3x - 3y = 21$$
+
+Divide every term by 3:
+
+$$x - y = 7$$
+
+(Solving fully gives $x = 5$ and $y = -2$, and $5 - (-2) = 7$. ✓)
+:::
+
+The shortcut works whenever adding or subtracting leaves the **same** number in front of $x$ and $y$. If it doesn't, for example $3x + y = 10$ and $x + 2y = 5$ (adding gives $4x + 3y$), solve the system the normal way.
 
 ## No solution or infinitely many
 Most systems have exactly one solution. Two special cases show up on the test:

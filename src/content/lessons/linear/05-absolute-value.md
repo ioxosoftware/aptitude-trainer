@@ -3,7 +3,7 @@ id: linear-5
 title: Absolute value equations and inequalities
 unit: linear
 order: 5
-minutes: 20
+minutes: 22
 practice: linear
 ---
 Absolute value turns one linear equation into two, and it is a favorite place for trap answers. This lesson shows the one idea behind it, distance, and the short method that follows from it.
@@ -173,6 +173,22 @@ answer: $23$
 verify: {"kind":"evaluate","expr":"20 + 3"}
 Unpack: $-3 \le I - 20 \le 3$. Add 20: $17 \le I \le 23$. The largest safe whole number is 23.
 :::
+
+To decide whether one measurement passes, you don't need the range at all: find how far it is from the target and compare with the allowed error.
+
+:::example A bag of fasteners is labeled 5 pounds and passes inspection if its weight $w$ is within 0.15 pound of the label. Write the inequality, give the range, and decide whether bags of 4.8 and 5.12 pounds pass.
+Target 5, allowed error 0.15:
+
+$$|w - 5| \le 0.15$$
+
+Unpack: $-0.15 \le w - 5 \le 0.15$. Add 5 to all three parts: $4.85 \le w \le 5.15$.
+
+4.8 pounds: $|4.8 - 5| = |{-0.2}| = 0.2$, which is more than 0.15. Fails.
+
+5.12 pounds: $|5.12 - 5| = 0.12$, which is at most 0.15. Passes.
+:::
+
+> **Trap:** "Within" includes the edges, so use $\le$. A bag of exactly 5.15 pounds passes.
 
 ## Common mistakes
 - **Keeping only one solution.** $|x| = 6$: wrong $x = 6$. Right: $x = 6$ or $x = -6$.

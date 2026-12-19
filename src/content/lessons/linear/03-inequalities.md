@@ -3,7 +3,7 @@ id: linear-3
 title: Inequalities
 unit: linear
 order: 3
-minutes: 21
+minutes: 25
 practice: linear
 ---
 An inequality is like an equation, except the answer is a whole range of numbers instead of one. You solve it almost exactly the same way, with one extra rule.
@@ -24,6 +24,29 @@ The **solution** of an inequality is every number that makes it true. On a numbe
 
 The same fact can be written two ways. $x > 4$ and $4 < x$ mean exactly the same thing: $x$ is bigger than 4. Answer choices sometimes use the second form, so read them carefully.
 
+:::example Read and test the inequality $-2 \ge x$
+Read it from $x$'s point of view. The wide side of $\ge$ faces the $-2$, so $-2$ is the bigger (or equal) amount: $x$ is at most $-2$. Turned around, it is
+
+$$x \le -2$$
+
+On a number line: a **filled** circle at $-2$ (it is included) and an arrow pointing **left**, toward the smaller numbers.
+
+Test some numbers in the original:
+- $x = -5$: is $-2 \ge -5$? Yes, $-2$ is to the right of $-5$. A solution. ✓
+- $x = -2$: is $-2 \ge -2$? Yes, "or equal." A solution. ✓
+- $x = 0$: is $-2 \ge 0$? No. ✗
+
+Careful with negatives: $-5$ is *less* than $-2$, even though 5 is bigger than 2. On the number line, farther left is always smaller.
+:::
+
+When you turn an inequality around, the symbol turns with it: $3 > x$ becomes $x < 3$. Both sides swap places, so the mouth still opens toward the same number.
+
+:::try A number line shows an open circle at 2 with the arrow pointing right. Write the inequality.
+answer: $x > 2$
+verify: {"kind":"inequality","inequality":"x > 2"}
+Open circle: 2 itself is not included, so no "or equal." Arrow to the right: bigger numbers. So $x > 2$ (or, written the other way, $2 < x$).
+:::
+
 ## Solving an inequality
 Solve an inequality exactly like an equation: add, subtract, multiply or divide both sides by the same number to get $x$ alone. The symbol stays the same, with one exception covered in the next section.
 
@@ -43,6 +66,34 @@ Check with a number in the range, like $x = 0$: $3(0) - 5 = -5$, and $-5 \le 13$
 answer: $x < 5$
 verify: {"kind":"inequality","inequality":"4x + 3 < 23"}
 Subtract 3: $4x < 20$. Divide by 4: $x < 5$.
+:::
+
+Distributing and fractions work exactly as they do in equations. As long as every multiplication or division is by a positive number, the symbol never changes.
+
+:::example Solve $2(x + 3) - 1 > 11$
+Distribute the 2:
+
+$$2x + 6 - 1 > 11$$
+
+Combine $6 - 1$:
+
+$$2x + 5 > 11$$
+
+Subtract 5:
+
+$$2x > 6$$
+
+Divide by positive 2 (no flip):
+
+$$x > 3$$
+
+Check inside the range with $x = 4$: $2(7) - 1 = 13$, and $13 > 11$ ✓. Check the edge, $x = 3$: $2(6) - 1 = 11$, and $11 > 11$ is false, which is why 3 itself is not included.
+:::
+
+:::try Solve $\frac{x}{2} - 1 \ge 3$
+answer: $x \ge 8$
+verify: {"kind":"inequality","inequality":"x/2 - 1 >= 3"}
+Add 1: $\frac{x}{2} \ge 4$. Multiply both sides by positive 2 (no flip): $x \ge 8$. Check $x = 10$: $5 - 1 = 4 \ge 3$. ✓
 :::
 
 > **Tip:** To check an inequality answer, test one number inside your range and one outside it. The inside number should make the original true; the outside number should make it false.

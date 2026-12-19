@@ -3,7 +3,7 @@ id: linear-4
 title: Slope and equations of lines
 unit: linear
 order: 4
-minutes: 24
+minutes: 28
 practice: linear
 ---
 A linear equation with two variables draws a straight line. The test asks you to find slopes, write the equation of a line, and spot parallel and perpendicular lines, all by hand.
@@ -21,6 +21,36 @@ The **slope** of a line tells you how steep it is. It is the **rise over the run
 | Undefined | Straight up and down (vertical), like $x = 2$ |
 
 The bigger the slope's size (ignoring its sign), the steeper the line. A slope of $-4$ is steeper than a slope of 2.
+
+Slope is a **rate of change**: how many units $y$ changes for each 1 unit of $x$. In a word problem it has units, like dollars per hour or gallons per minute, and you can find it from any two pairs of values.
+
+:::example A plumber's bill is \$95 for a 1-hour job and \$215 for a 4-hour job. The bill grows at a steady rate. What is the slope, and what does it mean?
+Treat the pairs as points (hours, dollars): $(1, 95)$ and $(4, 215)$.
+
+Rise (change in dollars): $215 - 95 = 120$.
+
+Run (change in hours): $4 - 1 = 3$.
+
+$$m = \frac{120}{3} = 40$$
+
+The slope is 40 dollars per hour: each extra hour adds \$40 to the bill.
+:::
+
+A table works the same way. When $x$ goes up by the same step each row, $y$ must change by the same amount each row for the points to lie on a line.
+
+:::example Find the slope from the table: $x = 0, 2, 4$ gives $y = 1, 7, 13$
+Each row, $x$ goes up 2 and $y$ goes up 6 ($7 - 1 = 6$, $13 - 7 = 6$).
+
+$$m = \frac{6}{2} = 3$$
+
+Divide by the step in $x$. The slope is 3, not 6.
+:::
+
+:::try A table shows $x = 1, 3, 5$ and $y = 10, 6, 2$. What is the slope of the line through these points?
+answer: $-2$
+verify: {"kind":"evaluate","expr":"(6 - 10)/(3 - 1)"}
+Each row, $x$ goes up 2 and $y$ goes down 4. Slope: $\frac{-4}{2} = -2$. The line falls from left to right.
+:::
 
 ## Slope from two points
 Given two points, the slope is the change in $y$ divided by the change in $x$:
@@ -144,6 +174,22 @@ answer: $-\frac{2}{5}$
 verify: {"kind":"evaluate","expr":"-2/5"}
 Subtract $2x$: $5y = -2x + 10$. Divide by 5: $y = -\frac{2}{5}x + 2$. The slope is $-\frac{2}{5}$.
 :::
+
+Watch the signs when the $y$ term is negative. You divide **every** term by that negative number.
+
+:::example What are the slope and $y$-intercept of $-4x - 2y = 10$?
+Add $4x$ to both sides:
+
+$$-2y = 4x + 10$$
+
+Divide every term by $-2$:
+
+$$y = -2x - 5$$
+
+The slope is $-2$ and the $y$-intercept is $-5$. Shortcut check: $-\frac{A}{B} = -\frac{-4}{-2} = -2$. ✓
+:::
+
+> **Tip:** If $B = 0$ (no $y$ term), as in $3x = 12$, the line is vertical: $x = 4$, slope undefined. If $A = 0$ (no $x$ term), as in $2y = 8$, it is horizontal: $y = 4$, slope 0.
 
 ## Parallel and perpendicular lines
 **Parallel** lines never meet. They have the **same slope**.
