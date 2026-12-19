@@ -26,7 +26,7 @@ Count backward from test day (day 0).
 | −7 to −6 | Take a **full mock test** under real timing on day −6 (the **Practice** tab has mock exams). Review every mistake. |
 | −5 to −4 | Short sessions (30–45 minutes) on the **weak spots** the mock showed. Reread the matching lessons. |
 | −3 | Take a **second full mock** under real timing. Review mistakes, but do not panic over the score. |
-| −2 | Light review only: rules tables, key takeaways, a handful of practice questions. |
+| −2 | Light review only: the rule sheets in each unit's review lesson, key takeaways, a handful of practice questions. |
 | −1 | Rest. At most 20 minutes of easy review. Prepare what you need for the morning. |
 | 0 | Test day. |
 

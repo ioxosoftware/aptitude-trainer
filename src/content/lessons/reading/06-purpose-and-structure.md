@@ -3,7 +3,7 @@ id: reading-6
 title: Author's purpose and structure
 unit: reading
 order: 6
-minutes: 17
+minutes: 19
 practice: reading
 ---
 Purpose questions ask *why* the author wrote something, not *what* it says. Once you know the handful of jobs a sentence or paragraph can do, these become very predictable.
@@ -17,6 +17,38 @@ These questions point to a part of the passage and ask what it is doing there:
 - "The primary purpose of the passage is to …"
 
 The answer is almost always a **verb phrase**: *to explain*, *to give an example of*, *to warn*, *to compare*, *to argue against*. Read the choices' first verbs; they tell you what job each choice claims the text is doing.
+
+**Purpose versus content.** A detail question asks *what* the text says. A purpose question asks *why* the author put it there. The same sentence can be the source of both:
+
+- What: "According to paragraph 2, what happened to the first test cable?" → *It melted.*
+- Why: "Why does the author describe what happened to the first test cable?" → *To show why the thicker cable was needed.*
+
+The verb-first method makes purpose questions faster: predict the **job** (one verb) and its **target** (what it serves), then scan the choices' opening verbs and cross off any with the wrong job before reading the rest of them.
+
+:::example Using the first verbs to eliminate
+Passage: *"Most people picture a power outage as a winter problem: ice on lines, falling branches. Yet in many regions, the highest demand on the grid now comes on summer afternoons, when air conditioners run at full power. Last July, one utility recorded its all-time peak demand on a day when the temperature reached 104°F. Planners now prepare for the summer peak as carefully as for winter storms."*
+
+Question: *Why does the author mention the utility's record on a 104°F day?*
+
+Predict before reading the choices: the sentence before it claims summer afternoons now bring the highest demand. The record is **evidence** for that claim. Job: *support*. Target: *the claim that summer brings peak demand*.
+
+Now scan the first verbs:
+- (A) "To **describe** how air conditioners work" → wrong job (and wrong target). Cross off.
+- (B) "To **support** the claim that summer afternoons can bring the highest demand" → matches. Keep.
+- (C) "To **argue** that utilities should build more power plants" → no argument is made. Cross off.
+- (D) "To **contrast** summer outages with winter outages" → the contrast is made in the sentences before; this sentence is evidence for one side. Cross off.
+
+Answer: (B).
+:::
+
+:::try Using the summer-demand passage: What is the purpose of the first sentence?
+- **A.** To present a common belief that the passage goes on to complicate
+- **B.** To prove that winter outages no longer happen
+- **C.** To give a technical definition of an outage
+- **D.** To argue that branches should be cut back from lines
+answer: A — it describes how "most people picture" outages, and the next sentence turns with "Yet."
+The job is *to present a belief*; the target is the summer-peak point that follows. (B) is far too strong: the passage never says winter outages stopped. (C) gives no definition. (D) treats a passing example (falling branches) as an argument.
+:::
 
 ## The jobs a detail can do
 A sentence, example or paragraph is in a passage for a reason. Usually it is one of these:

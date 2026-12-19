@@ -52,6 +52,7 @@ Most questions are short. What makes them hard is the time limit and the traps b
 2. Mark each section as read when you understand it, not just when you have scrolled past it. You can unmark it any time.
 3. Do every **Try it**. Cover the answer, work it on paper, then check.
 4. After a lesson, tap **Practice this topic** for questions in the same style as the test.
-5. The reading unit can be done alongside the math. Mix them if you get tired of one.
+5. Each skill unit ends with a **review lesson**: a one-page sheet of every rule or method in the unit plus two mixed practice sets. Use it to check yourself before moving on, and again in your final week.
+6. The reading unit can be done alongside the math. Mix them if you get tired of one.
 
 Practice drills and mock exams are in the **Practice** tab when you are ready to test yourself.

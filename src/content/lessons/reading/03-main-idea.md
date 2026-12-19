@@ -3,7 +3,7 @@ id: reading-3
 title: Main idea and best title
 unit: reading
 order: 3
-minutes: 16
+minutes: 21
 practice: reading
 ---
 Almost every passage comes with a question about the big picture: its main idea, its best title, or what it is "mostly about." These reward the skimming you already do.
@@ -20,6 +20,32 @@ These questions are worded in several ways, and they all ask the same thing:
 
 A good test: **could every paragraph fit under this sentence or title?** If yes, it is the main idea. If one or more paragraphs would not fit, it is not.
 
+It also helps to separate the **topic** from the **main idea**. The topic is what the passage is about, usually a few words ("night shifts on road crews"). The main idea is what the author *says about* that topic, a full sentence ("Night shifts cost more but cause less traffic disruption, so they make sense for busy roads"). Answer choices that only name the topic are usually too thin; the right one makes a point.
+
+:::example Applying the "every paragraph" test
+A passage has three paragraphs:
+
+- P1: Road crews that work at night avoid rush-hour traffic, so lanes can be closed with less disruption.
+- P2: Night work costs more, because of higher pay rates and the lighting the crews need.
+- P3: Many highway departments now schedule night work on their busiest roads and day work on quiet ones.
+
+Test two candidate main ideas:
+
+- *"Night work lets crews avoid rush-hour traffic."* P1 fits. P2 (cost) does not fit under it. P3 only partly fits. **Fails the test.**
+- *"Night road work has clear benefits and real costs, so departments use it where traffic makes it worthwhile."* P1 is the benefit, P2 is the cost, P3 is how departments decide. **Every paragraph fits.** This is the main idea.
+
+Notice that the first candidate is true and comes straight from the passage. That is what makes it a good trap.
+:::
+
+:::try Using the night-work paragraph summaries: Which is the topic of the passage, rather than its main idea?
+- **A.** Night road work
+- **B.** Night road work costs more but disrupts traffic less, so departments use it on busy roads.
+- **C.** Departments should never schedule road work during the day.
+- **D.** Lighting is the largest cost of night work.
+answer: A — a topic is a few words naming the subject; it makes no point.
+(B) is the main idea: a full statement about the topic that covers all three paragraphs. (C) contradicts P3 (day work on quiet roads). (D) is not stated: P2 names lighting as one of the costs, not the largest.
+:::
+
 ## Too broad, too narrow, or just right
 Wrong answers on main idea questions are almost always one of three kinds. The table shows all three, plus what a correct answer looks like.
 
@@ -33,6 +59,26 @@ Wrong answers on main idea questions are almost always one of three kinds. The t
 The "only one paragraph" trap is the most dangerous, because it is *true* and it uses words from the passage. It just isn't the whole story.
 
 > **Trap:** The first paragraph's topic is not always the main idea. Some passages open with a story or a background fact before reaching their real point.
+
+A quick way to judge size: picture the passage as a box. **Too broad** is a bigger box that the passage would only partly fill ("Workplace Safety" could hold a whole book). **Too narrow** is a smaller box that holds one item. **Just right** is the box that holds every paragraph with no large empty space.
+
+:::example Sorting four choices by size
+A passage has four paragraphs: P1, back injuries from lifting usually build up over many lifts rather than one; P2, lifting with bent knees and a straight back puts the load on the legs instead of the spine; P3, dollies and hand trucks remove most of the strain but only help if they are kept where the heavy items are; P4, a worker who plans every heavy lift, by technique or by tool, avoids most of these injuries.
+
+- "Health Hazards in Construction" → **too broad.** Noise, dust and falls would also belong in that box; this passage covers only lifting.
+- "Why You Should Bend Your Knees" → **too narrow.** One detail from P2.
+- "Keeping Hand Trucks Where They Are Needed" → **one paragraph.** P3 only.
+- "Lifting Without Hurting Your Back: Technique and Tools" → **just right.** P1 explains why, P2 and P3 cover the two ways, P4 gives the rule. Every paragraph fits.
+:::
+
+:::try A passage explains why concrete cracks as it dries, describes how control joints cut into a slab make it crack along straight lines instead of randomly, and ends with how far apart to space the joints. Which title is too broad?
+- **A.** Control Joints: Telling Concrete Where to Crack
+- **B.** Building Materials and Their Uses
+- **C.** How Far Apart to Space Control Joints
+- **D.** Why Concrete Cracks as It Dries
+answer: B — it would fit a whole book on materials; the passage is about one problem in concrete and one solution.
+(A) is just right: it covers the cause (cracking), the fix (joints) and the spacing advice. (C) is too narrow: only the last part. (D) covers only the opening explanation, not the joints that the rest of the passage is about.
+:::
 
 ## A quick method
 1. Look at your paragraph notes (or reread the first sentence of each paragraph).
@@ -73,6 +119,31 @@ Sometimes the question asks for the main idea of a single paragraph: "Paragraph 
 - Read the whole paragraph, not just its first sentence.
 - Find the point that every sentence in the paragraph supports.
 - Eliminate choices that describe only one sentence, or that belong to a different paragraph.
+
+Be careful with paragraphs that **turn**. If a paragraph starts with one idea and then says *however* or *but*, its main point is usually what comes after the turn, with the first part as setup.
+
+:::example Main idea of a paragraph with a turn
+Paragraph: *"Battery-powered tools have improved enormously in the last decade. A modern cordless drill can do work that once needed a cord, and many crews now carry few corded tools at all. However, batteries still struggle with tools that run continuously for long periods, such as large saws used for hours at a time, and crews doing that kind of work keep corded models on hand."*
+
+Sentence by sentence:
+- Sentence 1: batteries have improved (setup).
+- Sentence 2: an example of the improvement (still setup).
+- Sentence 3: **However**, batteries fall short for long continuous work, so corded tools stay.
+
+Which choice is the paragraph's main point?
+- "Cordless drills can now do the work of corded ones." One example from sentence 2. Too narrow.
+- "Battery tools have improved a great deal, but corded tools are still needed for long, continuous work." Covers the setup **and** the turn. Correct.
+- "Corded tools are better than battery tools." Ignores the setup and overstates the turn.
+:::
+
+:::try A paragraph reads: "Most apprentices dread the written exams at the end of each year. The exams are long, and they cover material from months earlier. Yet apprentices who review a little every week usually find that the exams hold few surprises, because almost every question repeats something practiced on the job." The paragraph is mainly about
+- **A.** why the year-end exams are long
+- **B.** how weekly review makes dreaded exams much more manageable
+- **C.** why apprentices dread exams
+- **D.** what kinds of questions appear on the exams
+answer: B — the turn at "Yet" carries the point; the first two sentences are setup.
+(A) and (C) describe only the setup before "Yet." (D) picks up a detail in the last sentence (questions repeat job practice) without the point about weekly review.
+:::
 
 > **Tip:** On a "best title" question, a title does not need to be catchy. Pick the one that is *accurate* for the whole passage.
 

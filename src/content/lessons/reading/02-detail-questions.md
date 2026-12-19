@@ -3,7 +3,7 @@ id: reading-2
 title: Detail questions
 unit: reading
 order: 2
-minutes: 18
+minutes: 20
 practice: reading
 ---
 Detail questions are the largest share of the reading section, and they are the most winnable: the answer is written in the passage. Your job is to find it fast and not get fooled by look-alike choices.
@@ -19,6 +19,35 @@ A detail question asks about one specific fact that the passage states directly.
 The key idea: **the answer is in the text.** You do not have to figure anything out or read between the lines. You only have to locate the right sentence and read it carefully.
 
 > **Tip:** Because the answer is stated, detail questions should be your fastest points. Aim for well under a minute each.
+
+Detail questions also come in a few special forms that are easy to miss, because they do not say "according to":
+
+- **Sequence:** "Which of the following happened first?" or "What does the worker do after…?"
+- **Condition:** "Under what circumstances…?" or "When should…?"
+- **Number:** "How many…?" or "About how long…?"
+
+All of these are answered by a line in the text, so they are detail questions too.
+
+The question that looks most like a detail question but is not one uses *suggests*, *implies*, *can be inferred*, or *most likely*. Those words mean the answer is **not** written out; it follows from what is written. That is an inference question (a later lesson), and it needs a different method.
+
+:::example Detail or not?
+Passage: *"The crew finished pulling wire on the third floor by noon on Tuesday. The inspector was scheduled for Thursday, but she called Wednesday morning to say she would arrive that afternoon. The foreman moved two electricians from the fourth floor to help close up the last boxes before she came."*
+
+Three stems on the same passage:
+
+- **"According to the passage, when did the inspector say she would arrive?"** Detail. The line says "that afternoon," meaning Wednesday afternoon. Find it and match.
+- **"Which happened first?"** Detail (sequence). Pulling wire finished Tuesday; the call came Wednesday morning. Both are stated.
+- **"The passage suggests that the foreman…"** Not a detail question. The passage never says *what prompted* the move, but putting two lines together (she is now coming a day early; he moves workers to finish "before she came") lets you infer that her change of plans is what made him shift the crew. That takes one step of reasoning, which is the mark of an inference.
+:::
+
+:::try Which of these question stems is a detail question?
+- **A.** "The passage suggests that the new schedule…"
+- **B.** "It can be inferred that most of the crew…"
+- **C.** "According to paragraph 3, how long does the coating take to dry?"
+- **D.** "The author would most likely agree that…"
+answer: C — "According to paragraph 3" plus a fact that will be written there.
+(A) and (B) use *suggests* and *can be inferred*, the signal words for inference. (D) asks you to extend the author's view, which is also inference. Only (C) points to a stated fact.
+:::
 
 ## Scan for keywords
 *Scanning* means moving your eyes over the text looking for one particular word or idea, without reading every sentence. It is how you find a phone number in a list.

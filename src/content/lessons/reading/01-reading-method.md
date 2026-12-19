@@ -3,7 +3,7 @@ id: reading-1
 title: A reading method for timed passages
 unit: reading
 order: 1
-minutes: 20
+minutes: 24
 practice: reading
 ---
 Reading for a test is different from reading for fun. This lesson gives you one simple, repeatable method so you never waste time wondering where to start.
@@ -19,7 +19,7 @@ Passage length and the number of questions per passage can vary. The practice pa
 
 Roughly 3 minutes go to reading the passage and about 5 to 6 minutes go to the questions, which is close to one minute per question. If a passage on your test is longer or shorter, or has more or fewer questions, scale the budget: about 85 seconds for each question attached to it, reading time included.
 
-The questions come in a few repeating types: detail, main idea, inference, vocabulary in context, and author's purpose. Each type gets its own lesson in this unit. In this app's practice sets, detail questions are the biggest group, so they get the most attention.
+The questions come in a few repeating types: detail, main idea, inference, vocabulary in context, and author's purpose. Each type gets its own lesson in this unit. In this app's practice sets, detail questions are the biggest group, so they get the most attention. Later lessons add timed practice, word parts (prefixes, roots and suffixes), tone and the author's point of view, and how to read each kind of passage, and the unit ends with a review lesson that puts every method on one page.
 
 > **Tip:** Glance at the clock after each passage. If one passage took 11 minutes, make up the time on the next one rather than rushing a single question.
 
@@ -56,6 +56,27 @@ Make a very short note per paragraph on scratch paper if you have it, two or thr
 
 > **Tip:** Do not try to memorize facts, numbers or names. You can always look them up again. Remember *where* things are, not *what* they say.
 
+:::example Active reading on one paragraph
+Paragraph: *"Many shops still store spare wire on open shelves. The spools look tidy, but sunlight through a window slowly breaks down some insulation, and a spool stored near the loading door gets soaked every time it rains. A closed cabinet costs little and solves both problems."*
+
+The three questions, answered while reading:
+
+- **What is this paragraph doing?** Sentence 1 sets up a common practice, sentence 2 names two problems with it, sentence 3 gives a fix. It is a small **problem → solution**.
+- **What is the author's attitude?** Mildly critical of open shelves ("look tidy, *but*…") and in favor of the cabinet ("costs little and solves both problems").
+- **Where does it turn?** At "but." The real point starts there: the tidy look hides damage.
+
+Note on scratch paper (say this is paragraph 2): **"P2: open shelves → sun, rain; cabinet fix."** A handful of words. If a question later asks what can damage stored wire, the note sends you straight back to this paragraph to read the details again.
+:::
+
+:::try Using the stored-wire paragraph: Which is the most useful scratch-paper note for it?
+- **A.** "Spools look tidy."
+- **B.** "Open shelves: sun + rain damage; cabinet = fix."
+- **C.** "Sunlight through a window slowly breaks down some insulation, and a spool near the loading door gets soaked."
+- **D.** "Wire."
+answer: B — short, and it captures the paragraph's job (problem and fix).
+(A) records the part the author turns away from at "but." (C) copies a whole sentence, which wastes time; you can reread the details when a question needs them. (D) is too vague to send you back to the right spot when several paragraphs are about wire.
+:::
+
 ## Question-first or passage-first?
 There are two common orders, and either can work:
 
@@ -67,6 +88,34 @@ There are two common orders, and either can work:
 A *question stem* is the question itself without the four answer choices. If you use question-first, read only the stems. Reading all the answer choices before the passage fills your head with wrong ideas, since three out of every four choices are wrong.
 
 Pick one approach and use it on every practice passage so it becomes automatic. If you are unsure, start with **passage-first plus skim**, the method in this lesson.
+
+How to choose: time yourself on two practice passages each way. Pick the approach that gives you more right answers within about 8 to 9 minutes, not the one that feels faster. And whichever you choose, you still **go back to the text** for every question; reading stems first only tells you what to watch for, it does not replace the lookup.
+
+:::example Question-first on one passage
+Suppose a passage has these six stems (choices not read yet):
+
+1. According to paragraph 2, why did the crew stop the pour?
+2. As used in paragraph 3, *set* most nearly means…
+3. The passage suggests that the foreman…
+4. Why does the author mention the weather report?
+5. Which of the following happened first?
+6. The passage is mainly about…
+
+In about 30 seconds, you jot a "watch list": **P2: reason for stopping; P3: the word *set*; foreman's attitude or actions; weather report; dates or order of events.** Questions 3 and 6 need the whole passage, so there is nothing specific to watch for them.
+
+Then you read the passage normally, and when you hit the weather report or the word *set*, you put a small mark next to it. When you return to the questions, the spots are already flagged.
+
+Notice what you did **not** do: read the 24 answer choices. Eighteen of them are wrong, and reading them first would plant wrong ideas before you have seen the passage.
+:::
+
+:::try You are using question-first. A stem reads: "According to the passage, which of the following is NOT a reason the shop changed suppliers?" What should go on your watch list?
+- **A.** Nothing; NOT questions cannot be prepared for.
+- **B.** "Reasons for changing suppliers," so you can mark each reason as you read and find the one missing from the choices later.
+- **C.** All four answer choices, memorized before reading.
+- **D.** "Supplier names," so you can find which supplier was chosen.
+answer: B — mark every stated reason while reading; later, the choice that is not among them is the answer.
+(A) gives up an easy head start: knowing a list of reasons is coming lets you flag each one. (C) is the trap this section warns about: reading choices before the passage. (D) watches for the wrong thing; the question is about reasons, not names.
+:::
 
 ## Answer from the text, then check the choices
 For each question:

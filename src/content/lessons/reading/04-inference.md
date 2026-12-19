@@ -3,7 +3,7 @@ id: reading-4
 title: Inference questions
 unit: reading
 order: 4
-minutes: 17
+minutes: 21
 practice: reading
 ---
 Inference questions ask what the passage *suggests* rather than what it says outright. They feel harder than detail questions, but they follow strict rules, and the rules make them manageable.
@@ -21,6 +21,33 @@ You can recognize these questions by words like:
 - "Based on the passage, which is most likely true?"
 
 > **Tip:** Think of yourself as a careful lawyer, not a storyteller. For every answer, ask: "What line in the passage proves this?"
+
+It helps to sort every statement about a passage into one of three bins:
+
+| Bin | Meaning | On an inference question |
+| --- | --- | --- |
+| **Stated** | The passage says it in so many words | Rarely the answer (that would be a detail question) but never wrong |
+| **Inferred** | Must be true, or is very nearly certain, given what is stated | **The answer** |
+| **Unsupported** | Might be true, but nothing in the passage requires it | Wrong, however reasonable it sounds |
+
+:::example Sorting statements into the three bins
+Passage: *"The supply house used to close at 5:00. Since March it has stayed open until 7:00 on weekdays, and the owner says the evening hours bring in about thirty customers a night, mostly contractors stopping by after their jobs end."*
+
+- "The supply house now closes at 7:00 on weekdays." **Stated.**
+- "The supply house is open later than it was before March." **Inferred.** Not written in those words, but it follows from "used to close at 5:00" plus "since March … until 7:00." One small step.
+- "Some contractors find it hard to reach the supply house before 5:00." **Inferred**, though a slightly bigger step: many customers come "after their jobs end," which suggests the old 5:00 closing came too early for them. It is supported by a line.
+- "The supply house earns more money since March." **Unsupported.** Thirty evening customers may or may not mean more total sales; daytime sales could have fallen. Nothing tells us.
+- "The owner plans to open on weekends next." **Unsupported.** Pure guess.
+:::
+
+:::try Using the supply-house passage: Which statement can be inferred?
+- **A.** The supply house is now open on Sundays.
+- **B.** Most of the evening customers arrive straight from a day's work.
+- **C.** The supply house will soon close at 9:00.
+- **D.** The evening hours were the owner's most profitable decision.
+answer: B — they are "mostly contractors stopping by after their jobs end."
+"Mostly" supports "most," and "stopping by after their jobs end" means they come from work. One short step; the right answer to an inference question often feels this close to the text. (A) and (C) are guesses about hours the passage never mentions. (D) brings in profit, which the passage never discusses, plus an extreme "most."
+:::
 
 ## One small step, not a leap
 A good inference combines two things the passage says, or follows directly from one thing it says.
@@ -50,6 +77,33 @@ Some passages are about trades, safety, health or science, subjects you may know
 A choice can be **true in the real world and still be wrong**, because the passage does not support it. The test asks what follows from *this text*.
 
 > **Trap:** If you catch yourself thinking "well, everybody knows that…", stop. Find the line in the passage, or cross the choice off.
+
+Outside knowledge causes two kinds of mistakes:
+
+1. **Choosing a true-in-life choice** that the passage never supports.
+2. **Rejecting the right choice** because it clashes with what you believe. If the passage says a newer method "has not reduced costs," then the right answer may say exactly that, even if you have heard otherwise. The passage is the only evidence that counts.
+
+:::example A choice that is true in life but wrong on the test
+Passage: *"The crew switched from aluminum to fiberglass ladders for all work near overhead lines. Fiberglass ladders are heavier than aluminum ones of the same height, and two workers complained about carrying them across the site. The foreman kept the change anyway, saying the extra weight was worth the reduced risk around the lines."*
+
+Question: *Which statement is best supported by the passage?*
+
+- (A) "Fiberglass does not conduct electricity the way metal does." This is true in real life, and it is probably the reason for the change. But the passage never says it. It only says "reduced risk around the lines." **Unsupported by this passage.**
+- (B) "The foreman judged that safety near the lines mattered more than convenience." Supported: he kept the change despite complaints about weight, "saying the extra weight was worth the reduced risk." **Correct.**
+- (C) "Aluminum ladders are the safest choice." Nothing supports it, and it contradicts the reason for the switch.
+- (D) "Most of the crew disliked the new ladders." Only "two workers" complained; "most" goes too far.
+
+The tempting choice, (A), is tempting **because** you know it is true. That is the trap.
+:::
+
+:::try A passage says: "When the shop began requiring a photo of every finished panel before the cover went on, callbacks for loose connections dropped from about one a week to about one a month. Technicians said the photos made them double-check their work." Which statement is best supported?
+- **A.** Photos are the best way to prevent electrical fires.
+- **B.** After the photo rule, the shop had fewer callbacks for loose connections.
+- **C.** Loose connections are the most common cause of callbacks in every shop.
+- **D.** The technicians resented the photo rule.
+answer: B — "dropped from about one a week to about one a month."
+(A) may sound like good real-world advice, but the passage says nothing about fires or about "the best way." (C) jumps from one shop to "every shop" and adds "most common." (D) contradicts the technicians' own explanation, which is neutral to positive.
+:::
 
 ## Watch out for extreme words
 Strong, absolute words make a statement harder to prove. A passage would have to say something very strong to back them up.

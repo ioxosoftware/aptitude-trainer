@@ -3,7 +3,7 @@ id: reading-5
 title: Vocabulary in context
 unit: reading
 order: 5
-minutes: 15
+minutes: 17
 practice: reading
 ---
 Vocabulary questions ask what a word means *in one particular sentence*. You do not need a big vocabulary to get them right. You need a reliable method.
@@ -17,6 +17,38 @@ The wording is almost always the same:
 Notice "as used in" and "most nearly." The test is not asking for the dictionary definition. It is asking which choice means the same thing **in that sentence**.
 
 Many English words have several meanings. *Sound* can mean a noise, or it can mean solid and reliable ("a sound plan"). The sentence decides which one is meant.
+
+Vocabulary questions come in three common forms:
+
+- **A familiar word used in a less familiar way** (*sound*, *run*, *address*). This is the most common form, and the familiar meaning is the trap.
+- **A harder word** you may not know well (*arduous*, *transient*). Clues in nearby sentences, and word parts (covered in a later lesson), carry you.
+- **A phrase** ("took the edge off," "asks more of"). The meaning belongs to the whole phrase, not to each word.
+
+Answer choices are usually all real meanings of the word, which is why reading the choices alone never settles it. Only the sentence does.
+
+:::example One word, four meanings, one sentence
+Sentence: *"Before the drywall goes up, the crew will run new cable from the panel to the kitchen."*
+
+*Run* has many meanings. Four of them:
+
+- move fast on foot ("run to the truck")
+- operate or manage ("run the business")
+- flow ("water runs downhill")
+- lay or install along a path ("run cable through the wall")
+
+Read the sentence with each: "the crew will *move fast on foot* new cable" (nonsense); "will *manage* new cable" (odd); "will *flow* new cable" (nonsense); "will *lay* new cable from the panel to the kitchen" (fits, and "from … to" describes a path).
+
+All four were real meanings of *run*. The sentence picked one.
+:::
+
+:::try A sentence reads: "The new hire was a quick study; by Friday she could wire a three-way switch without help." As used here, "a quick study" most nearly means
+- **A.** a short written report
+- **B.** someone who learns fast
+- **C.** a brief period of school
+- **D.** a fast inspection
+answer: B — the rest of the sentence shows her learning a task within a week.
+This is a phrase question: "study" alone suggests schoolwork or a report, which is why (A) and (C) tempt. The clue after the semicolon ("by Friday she could … without help") shows the phrase describes a person who picks things up fast. (D) has no support in the sentence.
+:::
 
 ## The substitution method
 This is the most dependable method for vocabulary questions, and it takes about 30 seconds.
