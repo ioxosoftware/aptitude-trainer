@@ -7,6 +7,7 @@ import { UNITS } from '../src/content/units';
 import { MATH_TOPICS } from '../src/data/types';
 import type { Block } from '../src/lib/lessons/parse';
 import { checkAnswer } from '../src/lib/verify/mathVerify';
+import { tryChoices } from '../src/lib/lessons/tryChoices';
 
 function* walk(blocks: Block[]): Generator<Block> {
   for (const b of blocks) {
@@ -106,5 +107,17 @@ describe('course content', () => {
             if (!ok) wrong.push(`${l.id}: "${b.prompt}" answer ${b.answer} does not match ${JSON.stringify(b.verify)}`);
           }
     expect(wrong).toEqual([]);
+  });
+
+  it('every multiple-choice Try-it has a key that resolves to exactly one of its choices', () => {
+    const bad: string[] = [];
+    for (const l of LESSONS)
+      for (const s of l.sections)
+        for (const b of walk(s.blocks))
+          if (b.type === 'try') {
+            const lettered = b.body.some((x) => x.type === 'ul' && x.items.some((it) => /^\*\*[A-D][.)]\*\*/.test(it)));
+            if (lettered && !tryChoices(b)) bad.push(`${l.id}: "${b.prompt.slice(0, 60)}" answer "${b.answer.slice(0, 40)}"`);
+          }
+    expect(bad).toEqual([]);
   });
 });

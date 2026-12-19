@@ -3,7 +3,7 @@ id: expressions-1
 title: Variables, terms, and evaluating
 unit: expressions
 order: 1
-minutes: 11
+minutes: 17
 practice: expressions
 ---
 Algebra is arithmetic with some numbers replaced by letters. This lesson sets up the vocabulary used in the rest of the course and shows you how to plug numbers into an expression without sign mistakes.
@@ -19,7 +19,7 @@ The parts of $4x^2 - 7x + 5$:
 | coefficient | the number multiplying a variable | $4$ and $-7$ |
 | constant | a term with no variable | $5$ |
 
-A term's sign belongs to it: the middle term is $-7x$, not $7x$.
+A term's sign belongs to it: the middle term is $-7x$, not $7x$. Signs **inside** parentheses do not split terms: $3(x + 2) - 5$ has two terms, $3(x + 2)$ and $-5$.
 
 **Hidden multiplication:** a number next to a letter, or next to parentheses, means multiply. $3x$ means $3 \times x$, $ab$ means $a \times b$, and $2(x + 1)$ means $2 \times (x + 1)$. A variable on its own, like $x$, has a coefficient of 1.
 
@@ -52,6 +52,20 @@ Add: $15 - 8 = 7$.
 answer: $-23$
 verify: {"kind":"evaluate","expr":"5x - 2y","vars":{"x":-3,"y":4}}
 $5(-3) - 2(4) = -15 - 8 = -23$.
+:::
+
+With several variables and powers, the parentheses habit matters even more. Write the substituted line in full before you calculate anything.
+
+:::example Evaluate $a^2 - 2ab - b^3$ when $a = -2$ and $b = -3$.
+Substitute with parentheses:
+
+$$(-2)^2 - 2(-2)(-3) - (-3)^3$$
+
+Exponents: $(-2)^2 = 4$ and $(-3)^3 = -27$ (odd power stays negative).
+
+Multiply: $2(-2)(-3) = 12$ (two negatives make a positive).
+
+$$4 - 12 - (-27) = 4 - 12 + 27 = 19$$
 :::
 
 ## Squares of negative numbers
@@ -112,6 +126,78 @@ Top: $2(1) - (-3) = 2 + 3 = 5$. Bottom: $1 + (-3) = -2$. So $\frac{5}{-2} = -\fr
 :::
 
 > **Tip:** A negative divided by a positive (or the other way round) is negative. Put the minus sign in front of the whole fraction: $\frac{5}{-2} = -\frac{5}{2}$.
+
+## Common mistakes
+| Mistake | Wrong | Right |
+| --- | --- | --- |
+| Substituting without parentheses | $2x^2$ at $x = -3$: $2 \cdot -3^2 = -18$ | $2(-3)^2 = 2 \cdot 9 = 18$ |
+| Squaring the coefficient too | $2x^2$ at $x = 3$: $(2 \cdot 3)^2 = 36$ | only $x$ is squared: $2 \cdot 9 = 18$ |
+| Losing a double negative | $-x$ at $x = -5$ is $-5$ | $-(-5) = 5$ |
+| Reversing "less than" | "4 less than $y$" is $4 - y$ | $y - 4$ |
+| Dividing only part of the top | $\frac{6 + 4}{2} = 3 + 4 = 7$ | $\frac{10}{2} = 5$ |
+
+## Test-level practice
+:::try If $x = -2$ and $y = 3$, what is the value of $\dfrac{x^3 - y^2}{xy + 1}$?
+- **A.** $\frac{17}{5}$
+- **B.** $-\frac{17}{5}$
+- **C.** $\frac{1}{5}$
+- **D.** $-\frac{17}{7}$
+answer: $\frac{17}{5}$
+verify: {"kind":"evaluate","expr":"(x^3 - y^2)/(x*y + 1)","vars":{"x":-2,"y":3}}
+Top: $(-2)^3 - (3)^2 = -8 - 9 = -17$.
+
+Bottom: $(-2)(3) + 1 = -6 + 1 = -5$.
+
+$\frac{-17}{-5} = \frac{17}{5}$, positive because both are negative. **(A)**
+
+(B) drops one of the two negative signs. (C) takes $(-2)^3$ as $+8$: $\frac{8 - 9}{-5} = \frac{1}{5}$. (D) takes $xy$ as $+6$, so the bottom becomes $7$.
+:::
+
+:::try What is the value of $-x^2 - 3x(x - y)$ when $x = -1$ and $y = 2$?
+- **A.** $-8$
+- **B.** $8$
+- **C.** $-10$
+- **D.** $10$
+answer: $-10$
+verify: {"kind":"evaluate","expr":"-x^2 - 3x*(x - y)","vars":{"x":-1,"y":2}}
+Substitute: $-(-1)^2 - 3(-1)\big((-1) - 2\big)$.
+
+$-(-1)^2 = -1$ (square first, then the minus in front).
+
+$(-1) - 2 = -3$, and $-3(-1)(-3) = -9$ (three negatives: negative).
+
+$-1 + (-9) = -10$. **(C)**
+
+(A) reads $-x^2$ as $+1$: $1 - 9 = -8$. (B) gets the sign of $-3x(x - y)$ wrong: $-1 + 9 = 8$.
+:::
+
+:::try Which expression means "the square of the sum of $a$ and $b$, decreased by twice their product"?
+- **A.** $a^2 + b^2 - 2ab$
+- **B.** $(a + b)^2 - 2ab$
+- **C.** $a + b^2 - 2ab$
+- **D.** $2ab - (a + b)^2$
+answer: $(a + b)^2 - 2ab$
+verify: {"kind":"equivalent","expr":"(a + b)^2 - 2ab"}
+"The sum of $a$ and $b$" is $a + b$. "The square of the sum" squares the whole sum: $(a + b)^2$. "Decreased by twice their product" subtracts $2ab$. **(B)**
+
+(A) is "the sum of the squares", a different thing: check with $a = 1$, $b = 2$. (B) gives $9 - 4 = 5$, (A) gives $1 + 4 - 4 = 1$. (D) subtracts in the wrong order.
+:::
+
+:::try The formula $F = \frac{9}{5}C + 32$ changes a temperature in degrees Celsius, $C$, to degrees Fahrenheit, $F$. What is $F$ when $C = -15$?
+- **A.** $-59$
+- **B.** $5$
+- **C.** $59$
+- **D.** $-27$
+answer: $5$
+verify: {"kind":"evaluate","expr":"9/5*(-15) + 32"}
+Substitute: $\frac{9}{5}(-15) + 32$.
+
+Multiply: $-15 \div 5 = -3$, and $9 \times (-3) = -27$.
+
+Add: $-27 + 32 = 5$. **(B)**
+
+(A) subtracts 32 instead of adding it. (C) drops the negative sign of $C$. (D) forgets to add 32.
+:::
 
 ## Key takeaways
 - Terms are separated by $+$ and $-$, and each term keeps its own sign.

@@ -3,7 +3,7 @@ id: expressions-2
 title: Simplifying: like terms and distributing
 unit: expressions
 order: 2
-minutes: 12
+minutes: 18
 practice: expressions
 ---
 To simplify an expression is to rewrite it in a shorter form that always has the same value. Two tools do almost all the work: combining like terms and the distributive property.
@@ -93,6 +93,18 @@ Combine: $8x - 3x = 5x$ and $-12 + 6 = -6$.
 $$5x - 6$$
 :::
 
+A **plain minus sign** in front of parentheses is the same as multiplying by $-1$. Every sign inside flips, even though no number is written.
+
+:::example Simplify $5 - (2x - 7) + 3x$.
+The minus in front means $-1$ times each term: $-1 \cdot 2x = -2x$ and $-1 \cdot (-7) = +7$.
+
+$$5 - 2x + 7 + 3x$$
+
+Combine: $-2x + 3x = x$ and $5 + 7 = 12$.
+
+$$x + 12$$
+:::
+
 > **Trap:** The most common mistake in this whole unit is $-4(x - 2) = -4x - 8$. The last sign must flip: it is $+8$.
 
 :::try Simplify $2(3x + 4) - 5(x - 1)$.
@@ -138,6 +150,78 @@ Divide each term by 5: $\frac{10x}{5} = 2x$ and $\frac{15}{5} = 3$. Result: $2x 
 answer: $3x^2 - 2x$
 verify: {"kind":"equivalent","expr":"3x(x - 2) + 4x"}
 Distribute: $3x^2 - 6x + 4x$. Combine the $x$ terms: $3x^2 - 2x$.
+:::
+
+## Common mistakes
+| Mistake | Wrong | Right |
+| --- | --- | --- |
+| Flipping only the first sign | $-(x - 3) = -x - 3$ | $-x + 3$ |
+| Distributing to the first term only | $4(x + 5) = 4x + 5$ | $4x + 20$ |
+| Combining unlike terms | $3x + 2x^2 = 5x^3$ | already simplest: $2x^2 + 3x$ |
+| Treating $x \cdot x$ like $x + x$ | $x(x + 3) = 2x + 3x$ | $x^2 + 3x$ |
+| Dividing only one term | $\frac{6x + 9}{3} = 2x + 9$ | $2x + 3$ |
+
+## Test-level practice
+:::try Simplify: $3(2x - 1) - (4 - x) + 2(x - 5)$
+- **A.** $7x - 17$
+- **B.** $9x - 12$
+- **C.** $9x - 17$
+- **D.** $5x - 17$
+answer: $9x - 17$
+verify: {"kind":"equivalent","expr":"3(2x - 1) - (4 - x) + 2(x - 5)"}
+Distribute each group: $3(2x - 1) = 6x - 3$, $-(4 - x) = -4 + x$, and $2(x - 5) = 2x - 10$.
+
+$$6x - 3 - 4 + x + 2x - 10$$
+
+$x$ terms: $6x + x + 2x = 9x$. Constants: $-3 - 4 - 10 = -17$. **(C)**
+
+(A) writes $-(4 - x)$ as $-4 - x$. (B) forgets to multiply the $-5$ by 2. Check with $x = 1$: the original is $3 - 3 - 8 = -8$, and $9 - 17 = -8$.
+:::
+
+:::try Simplify: $2x(x - 3) - x(5 - 2x)$
+- **A.** $-11x$
+- **B.** $4x^2 - x$
+- **C.** $2x^2 - 11x$
+- **D.** $4x^2 - 11x$
+answer: $4x^2 - 11x$
+verify: {"kind":"equivalent","expr":"2x(x - 3) - x(5 - 2x)"}
+$2x(x - 3) = 2x^2 - 6x$.
+
+$-x(5 - 2x) = -5x + 2x^2$ (the $-x$ times $-2x$ is $+2x^2$).
+
+$$2x^2 - 6x - 5x + 2x^2 = 4x^2 - 11x$$
+
+**(D)**. (A) misses the sign flip on $-2x$ and gets $2x^2 - 2x^2 = 0$. (B) writes $-x \cdot 5$ as $+5x$. (C) drops the second $x^2$ term.
+:::
+
+:::try Simplify: $\dfrac{12x^2 - 8x}{4x}$ (for $x \neq 0$)
+- **A.** $3x^2 - 2x$
+- **B.** $3x - 2$
+- **C.** $3x - 8x$
+- **D.** $12x^2 - 2$
+answer: $3x - 2$
+verify: {"kind":"equivalent","expr":"(12x^2 - 8x)/(4x)"}
+Divide **each** term by $4x$: $\frac{12x^2}{4x} = 3x$ and $\frac{8x}{4x} = 2$.
+
+Result: $3x - 2$. **(B)**
+
+(A) divides by 4 but forgets the $x$. (C) and (D) each divide only one of the two terms.
+:::
+
+:::try Simplify: $\frac{2}{3}(9x - 6) - \frac{1}{4}(8x + 12)$
+- **A.** $4x - 1$
+- **B.** $4x - 7$
+- **C.** $8x - 7$
+- **D.** $4x + 7$
+answer: $4x - 7$
+verify: {"kind":"equivalent","expr":"(2/3)(9x - 6) - (1/4)(8x + 12)"}
+$\frac{2}{3} \cdot 9x = 6x$ and $\frac{2}{3} \cdot (-6) = -4$.
+
+$-\frac{1}{4} \cdot 8x = -2x$ and $-\frac{1}{4} \cdot 12 = -3$.
+
+$$6x - 4 - 2x - 3 = 4x - 7$$
+
+**(B)**. (A) gives the 3 the wrong sign ($-4 + 3$). (C) adds the $x$ terms ($6x + 2x$), forgetting the minus sign reaches the $8x$ too.
 :::
 
 ## Key takeaways

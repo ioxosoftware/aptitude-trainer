@@ -3,7 +3,7 @@ id: start-1
 title: How the aptitude test works
 unit: start
 order: 1
-minutes: 6
+minutes: 8
 ---
 Before you learn any math, know exactly what you are training for. Everything in this course points at this one test.
 
@@ -19,6 +19,22 @@ Math comes first, then a short break, then reading. Once reading starts you cann
 
 > **Tip:** About 85 seconds per question in both sections. That is the pace number to remember.
 
+## What the math section covers
+"Algebra & Functions" sounds narrow, but the questions range from plain number skills to functions. Expect a mix like this (the exact blend changes from test form to test form):
+
+| Kind of question | Example | Unit in this course |
+| --- | --- | --- |
+| Arithmetic without a calculator | $\frac{3}{4} \div \frac{9}{8}$, 30% off a price | Number skills |
+| Simplifying and evaluating | $4(x - 3) - 2x$, $2^{-3}$ | Expressions & exponents |
+| Solving equations and inequalities | $3x - 7 = 2x + 5$ | Linear equations |
+| Two equations at once | $x + y = 10$ and $x - y = 4$ | Systems |
+| Multiplying and factoring | $(x + 3)(x - 5)$, $x^2 - 9$ | Polynomials, quadratics |
+| Functions | $f(2)$ when $f(x) = x^2 - 1$ | Functions, function operations |
+| Word problems | rates, costs, percent | Modeling and throughout |
+| Number series | $3, 7, 15, 31, \ldots$ | Number series |
+
+Most questions are short. What makes them hard is the time limit and the traps built into the wrong answers, not advanced math.
+
 ## What is and isn't allowed
 - **No calculator** in the math section. You get scratch paper. Every question is built so it can be done by hand.
 - **Reading is "from the passage only."** The right answer is always supported by the text, even if you know something different from real life.
@@ -26,7 +42,8 @@ Math comes first, then a short break, then reading. Once reading starts you cann
 
 ## Scoring and guessing
 - There is **no penalty for guessing**. A blank answer and a wrong answer both score zero, so **never leave a question blank**.
-- If a retake is needed, the wait is about 6 months. The goal is to pass on the first try, which is why you are preparing properly.
+- Your result is usually reported as a score from 1 to 9 (a "stanine"). Many programs treat 4 as the minimum, but many also rank applicants, so a higher score can move you up the list. Your local program (JATC) sets its own rules, so ask them.
+- If a retake is needed, the usual wait is about 6 months (again, confirm with your local). The goal is to pass well on the first try, which is why you are preparing properly.
 
 > **Tip:** When time is almost up, fill in every unanswered question with the same letter. Each blind guess is a 1-in-4 chance.
 

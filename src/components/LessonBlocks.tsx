@@ -2,6 +2,8 @@ import katex from 'katex';
 import { useMemo, useState } from 'react';
 import type { Block } from '../lib/lessons/parse';
 import { MathText } from './MathText';
+import { ChoiceList } from './ChoiceList';
+import { tryChoices } from '../lib/lessons/tryChoices';
 
 function DisplayMath({ tex }: { tex: string }) {
   const html = useMemo(() => katex.renderToString(tex, { throwOnError: false, displayMode: true }), [tex]);
@@ -10,33 +12,57 @@ function DisplayMath({ tex }: { tex: string }) {
 
 function TryIt({ block }: { block: Extract<Block, { type: 'try' }> }) {
   const [open, setOpen] = useState(false);
+  const [chosen, setChosen] = useState<number | null>(null);
+  const mc = useMemo(() => tryChoices(block), [block]);
+  const answered = mc ? chosen !== null : open;
   return (
     <div className="rounded-xl border-2 border-dashed border-blue-300 p-3 dark:border-blue-800">
       <p className="mb-1 text-xs font-bold tracking-wide text-blue-700 uppercase dark:text-blue-300">Try it</p>
       <MathText text={block.prompt} className="block text-lg" />
-      {block.body.length > 0 && (
+      {(mc ? mc.rest : block.body).length > 0 && (
         <div className="mt-2">
-          <LessonBlocks blocks={block.body} />
+          <LessonBlocks blocks={mc ? mc.rest : block.body} />
         </div>
       )}
-      {open ? (
-        <div className="mt-3 space-y-2 border-t border-slate-200 pt-3 dark:border-slate-700">
-          <p className="font-semibold">
-            Answer: <MathText text={block.answer} />
-          </p>
+      {mc && (
+        <div className="mt-3">
+          <ChoiceList choices={mc.choices} selected={chosen} reveal={chosen !== null ? mc.correct : undefined} onSelect={(i) => chosen === null && setChosen(i)} disabled={chosen !== null} />
+        </div>
+      )}
+      {answered ? (
+        <div className="mt-3 space-y-2 border-t border-slate-200 pt-3 dark:border-slate-700" aria-live="polite">
+          {mc && (
+            <p className={`font-bold ${chosen === mc.correct ? 'text-green-700 dark:text-green-400' : 'text-red-700 dark:text-red-400'}`}>
+              {chosen === mc.correct ? 'Correct!' : `Not quite. The answer is ${'ABCD'[mc.correct]}.`}
+            </p>
+          )}
+          {!mc && (
+            <p className="font-semibold">
+              Answer: <MathText text={block.answer} />
+            </p>
+          )}
           <LessonBlocks blocks={block.blocks} />
-          <button type="button" className="text-sm text-slate-600 underline dark:text-slate-400" onClick={() => setOpen(false)}>
-            Hide answer
+          <button
+            type="button"
+            className="text-sm text-slate-600 underline dark:text-slate-400"
+            onClick={() => {
+              setOpen(false);
+              setChosen(null);
+            }}
+          >
+            {mc ? 'Try again' : 'Hide answer'}
           </button>
         </div>
       ) : (
-        <button
-          type="button"
-          onClick={() => setOpen(true)}
-          className="mt-3 min-h-11 w-full rounded-lg bg-blue-50 font-semibold text-blue-800 hover:bg-blue-100 dark:bg-blue-950 dark:text-blue-200"
-        >
-          Work it out, then show answer
-        </button>
+        !mc && (
+          <button
+            type="button"
+            onClick={() => setOpen(true)}
+            className="mt-3 min-h-11 w-full rounded-lg bg-blue-50 font-semibold text-blue-800 hover:bg-blue-100 dark:bg-blue-950 dark:text-blue-200"
+          >
+            Work it out, then show answer
+          </button>
+        )
       )}
     </div>
   );

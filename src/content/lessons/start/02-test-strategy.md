@@ -3,7 +3,7 @@ id: start-2
 title: Test-taking strategy
 unit: start
 order: 2
-minutes: 9
+minutes: 15
 ---
 Knowing the math is half the job. The other half is using your 46 minutes well, so that one hard question never costs you three easy ones.
 
@@ -39,7 +39,7 @@ Always put down a guess *before* you skip. If time runs out before you come back
 ## Plug the answer choices back in
 Multiple choice gives you a gift: the right answer is sitting on the page. When solving looks hard, **test the choices** in the original question and see which one works.
 
-This works best when the choices are plain numbers and the question asks for a single value. Start with a middle choice. If it is too big, you also know which way to go next.
+This works best when the choices are plain numbers and the question asks for a single value. If the choices are listed in order, start with one of the middle two. When it fails, the result often tells you whether you need a bigger or smaller number, so you can skip straight to the right side and test at most one or two more.
 
 :::example Which value of $x$ solves $2(x + 3) = 5x - 9$? (A) $3$ (B) $4$ (C) $5$ (D) $6$
 Try (C), $x = 5$.
@@ -55,6 +55,48 @@ Both sides match, so the answer is (C). No algebra needed.
 answer: $x = 5$
 verify: {"kind":"solveLinear","equation":"3x-4=2x+1"}
 Test (B): left side $3 \cdot 5 - 4 = 11$, right side $2 \cdot 5 + 1 = 11$. They match, so the answer is (B).
+:::
+
+Plugging in works on word problems too. Test each choice against **every** condition in the question.
+
+:::example The sum of three consecutive whole numbers is 84. What is the largest of the three? (A) $27$ (B) $28$ (C) $29$ (D) $30$
+"Consecutive" means one after another, like 5, 6, 7.
+
+Try (C), $29$, as the largest. The three numbers are $27, 28, 29$, and $27 + 28 + 29 = 84$. It works.
+
+Notice that (A), $27$, is also sitting there: it is the *smallest* of the three. Plugging in made you check what the question actually asked for.
+:::
+
+:::try A rental costs \$40 plus \$15 per hour. The total bill was \$100. How many hours was the rental?
+- **A.** 3
+- **B.** 4
+- **C.** 5
+- **D.** 6
+answer: $4$
+verify: {"kind":"solveLinear","equation":"40 + 15h = 100","variable":"h"}
+Test (B): $40 + 15 \cdot 4 = 40 + 60 = 100$. That matches, so the answer is (B). If you picked (D), you probably divided $100 \div 15$ and rounded, forgetting the fixed \$40.
+:::
+
+**Choices that are expressions.** When the question asks "which expression is equivalent to...", plug in **your own** number for $x$. Pick something small but not $0$ or $1$ (those make too many choices look alike); $x = 2$ or $x = 3$ works well. Work out the original with that number, then each choice. The right choice gives the same value.
+
+:::example Which expression is equivalent to $2(x - 3) - (x - 5)$? (A) $x - 11$ (B) $x - 1$ (C) $3x - 1$ (D) $x + 1$
+Pick $x = 2$.
+
+Original: $2(2 - 3) - (2 - 5) = 2(-1) - (-3) = -2 + 3 = 1$.
+
+Choices at $x = 2$: (A) $2 - 11 = -9$. (B) $2 - 1 = 1$. (C) $6 - 1 = 5$. (D) $2 + 1 = 3$.
+
+Only (B) gives $1$, so the answer is (B). If two choices had matched, you would try a second number to separate them.
+:::
+
+:::try Which expression is equivalent to $3(x + 2) - 2(x - 1)$?
+- **A.** $x + 4$
+- **B.** $x + 8$
+- **C.** $5x + 4$
+- **D.** $x + 5$
+answer: $x + 8$
+verify: {"kind":"equivalent","expr":"3(x + 2) - 2(x - 1)"}
+Plug in $x = 2$: $3(4) - 2(1) = 12 - 2 = 10$. Choices: (A) $6$, (B) $10$, (C) $14$, (D) $7$. Only (B) matches. Choice (A) is what you get if you forget that $-2 \times -1 = +2$.
 :::
 
 > **Tip:** Plugging in also works as a check. If you solved an equation, put your answer back into it before you choose.
@@ -75,6 +117,39 @@ Round: $0.48$ is about $0.5$ and $205$ is about $200$.
 Half of $200$ is $100$.
 
 Only (B) is near $100$. (The exact value is $98.4$, but you never needed it.)
+:::
+
+Elimination and estimation work best together. Here the wrong choices are built from the mistakes people actually make.
+
+:::example A \$250 tool is on sale for 18% off. What is the sale price? (A) \$45 (B) \$205 (C) \$232 (D) \$295
+**Eliminate by size.** A discount makes the price go down, so (D) \$295 is out.
+
+(A) \$45 is far too small: that is about the *amount taken off*, not what you pay.
+
+**Estimate.** 18% is a bit less than 20%, and 20% of \$250 is \$50. So the sale price is a bit more than $250 - 50 = 200$.
+
+(C) \$232 is only \$18 off, which is about 7%, not 18%. That leaves (B).
+
+Check: 18% of 250 is $25 + 20 = 45$ (10% is 25, 8% is 20), and $250 - 45 = 205$.
+:::
+
+:::try A crew used 3.9 rolls of cable, each 51.2 meters long, and cut it into pieces 0.49 meters long. Which is closest to the number of pieces?
+- **A.** 40
+- **B.** 100
+- **C.** 400
+- **D.** 4,000
+answer: (C) 400
+Round: $3.9 \approx 4$, $51.2 \approx 50$, $0.49 \approx 0.5$. Total cable $\approx 4 \times 50 = 200$ meters. Dividing by $0.5$ doubles it: about $400$ pieces. The choices are 10 times apart, so rounding cannot mislead you. (The exact value is about $407.5$.) If you chose (B), you multiplied by $0.5$ instead of dividing by it.
+:::
+
+:::try A \$64 jacket is marked down 35%. What is the sale price?
+- **A.** \$22.40
+- **B.** \$29.00
+- **C.** \$41.60
+- **D.** \$86.40
+answer: \$41.60
+verify: {"kind":"evaluate","expr":"64*0.65"}
+Eliminate first: (D) is higher than the starting price, and (A) is the amount taken off (35% of 64). Estimate: about a third off \$64 leaves a bit more than \$40, so (C). Exact: 10% is 6.40, so 30% is 19.20 and 5% is 3.20, total off \$22.40, and $64 - 22.40 = 41.60$. (B) is \$64 minus \$35, treating the percent as dollars.
 :::
 
 ## Use scratch paper well

@@ -3,7 +3,7 @@ id: arithmetic-2
 title: Fractions
 unit: arithmetic
 order: 2
-minutes: 14
+minutes: 20
 practice: arithmetic
 ---
 Without a calculator, fractions show up everywhere: in arithmetic questions, in algebra answers, and in word problems. This lesson rebuilds the four operations on fractions from the ground up.
@@ -70,6 +70,18 @@ verify: {"kind":"evaluate","expr":"2/3 + 3/4"}
 LCD is 12. $\frac{2}{3} = \frac{8}{12}$ and $\frac{3}{4} = \frac{9}{12}$. Sum: $\frac{17}{12}$ (or $1\frac{5}{12}$).
 :::
 
+**Mixed numbers** are easiest to add or subtract as improper fractions. That way you never have to "borrow" when the second fraction is bigger than the first.
+
+:::example $3\frac{1}{4} - 1\frac{2}{3}$
+Change both to improper fractions: $3\frac{1}{4} = \frac{13}{4}$ and $1\frac{2}{3} = \frac{5}{3}$.
+
+LCD of 4 and 3 is 12: $\frac{13}{4} = \frac{39}{12}$ and $\frac{5}{3} = \frac{20}{12}$.
+
+$$\frac{39}{12} - \frac{20}{12} = \frac{19}{12} = 1\frac{7}{12}$$
+
+Quick sense check: about $3.25 - 1.67$, which is about $1.6$. And $1\frac{7}{12}$ is about $1.6$.
+:::
+
 The sign rules from the last lesson still apply.
 
 :::try $-\frac{2}{3} - \left(-\frac{5}{6}\right)$
@@ -126,7 +138,7 @@ Bottom: $\frac{3}{12} + \frac{1}{12} = \frac{4}{12} = \frac{1}{3}$.
 Divide: $\frac{1}{6} \div \frac{1}{3} = \frac{1}{6} \times \frac{3}{1} = \frac{3}{6} = \frac{1}{2}$.
 :::
 
-**Comparing fractions.** To tell which of two fractions is bigger, **cross-multiply**: multiply each top by the other bottom. The fraction whose top gave the bigger product is bigger.
+**Comparing fractions.** To tell which of two positive fractions is bigger, **cross-multiply**: multiply each top by the other bottom. The fraction whose top gave the bigger product is bigger. (This is a shortcut for rewriting both over the common denominator $8 \times 5$; it works for positive fractions, which is what the test uses.)
 
 :::example Which is greater, $\frac{5}{8}$ or $\frac{3}{5}$?
 $5 \times 5 = 25$ (top of the first times bottom of the second).
@@ -137,6 +149,76 @@ $25 > 24$, so $\frac{5}{8}$ is greater.
 :::
 
 > **Tip:** Compare to $\frac{1}{2}$ for a quick check. A fraction is more than half when its top is more than half its bottom: $\frac{4}{7}$ is more than half, $\frac{4}{9}$ is less.
+
+## Common mistakes
+| Mistake | Wrong | Right |
+| --- | --- | --- |
+| Adding the denominators | $\frac{1}{2} + \frac{1}{3} = \frac{2}{5}$ | $\frac{3}{6} + \frac{2}{6} = \frac{5}{6}$ |
+| Multiplying mixed numbers part by part | $2\frac{1}{2} \times 2\frac{1}{2} = 4\frac{1}{4}$ | $\frac{5}{2} \times \frac{5}{2} = \frac{25}{4} = 6\frac{1}{4}$ |
+| Flipping the wrong fraction | $\frac{2}{3} \div \frac{4}{5} = \frac{3}{2} \times \frac{4}{5} = \frac{6}{5}$ | flip the second: $\frac{2}{3} \times \frac{5}{4} = \frac{5}{6}$ |
+| Cancelling across a plus sign | $\frac{2 + 3}{2 + 5} = \frac{3}{5}$ | add first: $\frac{5}{7}$. Only cancel factors that multiply. |
+| Ignoring order of operations | $\frac{1}{2} + \frac{1}{3} \times \frac{3}{4} = \frac{5}{6} \times \frac{3}{4} = \frac{5}{8}$ | multiply first: $\frac{1}{2} + \frac{1}{4} = \frac{3}{4}$ |
+
+## Test-level practice
+:::try $2\frac{1}{3} \div 1\frac{3}{4} + \frac{1}{6} = $
+- **A.** $\frac{11}{12}$
+- **B.** $\frac{3}{2}$
+- **C.** $\frac{5}{9}$
+- **D.** $\frac{4}{3}$
+answer: $\frac{3}{2}$
+verify: {"kind":"evaluate","expr":"(7/3)/(7/4) + 1/6"}
+Improper fractions: $2\frac{1}{3} = \frac{7}{3}$ and $1\frac{3}{4} = \frac{7}{4}$.
+
+Divide first (order of operations): $\frac{7}{3} \times \frac{4}{7} = \frac{4}{3}$ (the 7s cancel).
+
+Add: $\frac{4}{3} + \frac{1}{6} = \frac{8}{6} + \frac{1}{6} = \frac{9}{6} = \frac{3}{2}$. **(B)**
+
+(A) comes from flipping the first fraction instead of the second: $\frac{3}{7} \times \frac{7}{4} = \frac{3}{4}$, plus $\frac{1}{6}$ is $\frac{11}{12}$. (C) comes from adding tops and bottoms: $\frac{4 + 1}{3 + 6}$. (D) forgets to add the $\frac{1}{6}$.
+:::
+
+:::try $\dfrac{\frac{5}{6} - \frac{1}{3}}{\frac{3}{4} - \frac{1}{2}} = $
+- **A.** $\frac{1}{8}$
+- **B.** $\frac{1}{2}$
+- **C.** $2$
+- **D.** $\frac{2}{3}$
+answer: $2$
+verify: {"kind":"evaluate","expr":"(5/6 - 1/3)/(3/4 - 1/2)"}
+Top: $\frac{5}{6} - \frac{2}{6} = \frac{3}{6} = \frac{1}{2}$.
+
+Bottom: $\frac{3}{4} - \frac{2}{4} = \frac{1}{4}$.
+
+Divide: $\frac{1}{2} \div \frac{1}{4} = \frac{1}{2} \times 4 = 2$. **(C)**
+
+(A) multiplies top and bottom instead of dividing. (B) divides the bottom by the top.
+:::
+
+:::try A 96-foot roll of wire is used on two days. On Monday, $\frac{1}{4}$ of the roll is used. On Tuesday, $\frac{2}{3}$ of **what was left** is used. How many feet remain?
+- **A.** $8$
+- **B.** $24$
+- **C.** $48$
+- **D.** $72$
+answer: $24$
+verify: {"kind":"evaluate","expr":"96*(3/4)*(1/3)"}
+Monday: $\frac{1}{4}$ of 96 is 24, so $96 - 24 = 72$ feet are left.
+
+Tuesday: $\frac{2}{3}$ of 72 is $72 \div 3 \times 2 = 48$ used, so $72 - 48 = 24$ feet remain. **(B)**
+
+(A) takes $\frac{2}{3}$ of the whole 96 feet (64), not of what was left: $96 - 24 - 64 = 8$. (C) is the amount used on Tuesday. (D) is what was left after Monday only.
+:::
+
+:::try $\frac{3}{4}$ of a number is 27. What is $\frac{2}{3}$ of the same number?
+- **A.** $18$
+- **B.** $24$
+- **C.** $36$
+- **D.** $20\frac{1}{4}$
+answer: $24$
+verify: {"kind":"evaluate","expr":"(2/3)*(27/(3/4))"}
+Find the number first. If $\frac{3}{4}$ of it is 27, then $\frac{1}{4}$ of it is $27 \div 3 = 9$, and the whole number is $4 \times 9 = 36$.
+
+$\frac{2}{3}$ of 36 is $36 \div 3 \times 2 = 24$. **(B)**
+
+(A) is $\frac{2}{3}$ of 27, skipping the first step. (C) is the number itself, the answer to a different question. (D) is $\frac{3}{4}$ of 27.
+:::
 
 ## Key takeaways
 - Simplify by dividing top and bottom by a common factor.

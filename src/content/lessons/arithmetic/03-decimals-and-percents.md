@@ -3,7 +3,7 @@ id: arithmetic-3
 title: Decimals and percents
 unit: arithmetic
 order: 3
-minutes: 15
+minutes: 21
 practice: arithmetic
 ---
 Decimals and percents are the language of prices, raises, and discounts, so they show up in word problems constantly. Here is how to handle them quickly by hand.
@@ -158,6 +158,92 @@ The sale price is 75% of the original: $0.75 \times \text{original} = 60$. Since
 :::
 
 The same idea answers "15 is 30% of what number?": $0.3 \times n = 15$, so $n = 15 \div 0.3 = 150 \div 3 = 50$.
+
+The third kind of question asks **what percent** one number is of another. Divide the part by the whole, then change the result to a percent.
+
+:::example 18 is what percent of 72?
+Part over whole: $\frac{18}{72}$.
+
+Simplify: divide top and bottom by 18 to get $\frac{1}{4}$.
+
+$\frac{1}{4} = 25\%$.
+:::
+
+> **Tip:** All three kinds are the same equation, $\text{part} = \text{percent} \times \text{whole}$. Write it down, fill in the two numbers you know, and solve for the third.
+
+:::try 21 is what percent of 60?
+answer: $35\%$
+verify: {"kind":"evaluate","expr":"21/60*100"}
+$\frac{21}{60}$: divide by 3 to get $\frac{7}{20}$, then multiply top and bottom by 5 to get $\frac{35}{100} = 35\%$.
+:::
+
+## Common mistakes
+| Mistake | Wrong | Right |
+| --- | --- | --- |
+| Miscounting decimal places | $0.4 \times 0.2 = 0.8$ | two places in total: $0.08$ |
+| Moving the point only one place | $5\% = 0.5$ | $5\% = 0.05$ |
+| Dividing by the new amount | \$40 to \$50 is $\frac{10}{50} = 20\%$ | divide by the original: $\frac{10}{40} = 25\%$ |
+| Adding back-to-back percents | 20% off, then 10% off, is 30% off | $100 \to 80 \to 72$: only 28% off |
+| Undoing a raise by subtracting | after a 20% raise to \$36: $36 \times 0.8 = 28.80$ | $36 \div 1.2 = 30$ |
+
+## Test-level practice
+:::try A \$240 panel is marked 25% off. Then 8% sales tax is added to the sale price. What is the final cost?
+- **A.** \$180.00
+- **B.** \$194.40
+- **C.** \$199.20
+- **D.** \$259.20
+answer: \$194.40
+verify: {"kind":"evaluate","expr":"240*0.75*1.08"}
+Sale price: you pay 75% of 240. $\frac{3}{4} \times 240 = 180$.
+
+Tax: 8% of 180. 10% is 18 and 1% is 1.80, so 8% is $18 - 2(1.80) = 14.40$.
+
+Total: $180 + 14.40 = 194.40$. **(B)**
+
+(A) forgets the tax. (C) treats the two changes as one change of $-25\% + 8\% = -17\%$ of the original price. (D) adds tax to the full price and forgets the discount.
+:::
+
+:::try After a 15% pay cut, a worker earns \$25.50 an hour. What was the hourly wage before the cut?
+- **A.** \$21.68
+- **B.** \$29.33
+- **C.** \$30.00
+- **D.** \$40.50
+answer: \$30.00
+verify: {"kind":"evaluate","expr":"25.5/0.85"}
+After a 15% cut, the worker keeps 85%: $0.85 \times \text{old} = 25.50$.
+
+$\text{old} = 25.50 \div 0.85 = 2550 \div 85 = 30$. **(C)**
+
+Check: 15% of 30 is 4.50, and $30 - 4.50 = 25.50$.
+
+(B) adds 15% of \$25.50 back on, but the 15% was taken from the old wage, not the new one. (A) takes another 15% off.
+:::
+
+:::try The number of open jobs on a site board fell from 120 to 90. What was the percent decrease?
+- **A.** $25\%$
+- **B.** $30\%$
+- **C.** $33\frac{1}{3}\%$
+- **D.** $75\%$
+answer: $25\%$
+verify: {"kind":"evaluate","expr":"(120-90)/120*100"}
+Change: $120 - 90 = 30$. Divide by the **original**, 120: $\frac{30}{120} = \frac{1}{4} = 25\%$. **(A)**
+
+(C) divides by the new amount, 90. (B) treats the drop of 30 as 30%. (D) is $\frac{90}{120}$, the percent that is *left*.
+:::
+
+:::try $\dfrac{0.36 \times 0.5}{0.012} = $
+- **A.** $0.15$
+- **B.** $1.5$
+- **C.** $15$
+- **D.** $150$
+answer: $15$
+verify: {"kind":"evaluate","expr":"0.36*0.5/0.012"}
+Top: $36 \times 5 = 180$, with $2 + 1 = 3$ decimal places, so $0.180 = 0.18$.
+
+Divide: move both points three places right so you divide by a whole number. $0.18 \div 0.012 = 180 \div 12 = 15$. **(C)**
+
+Sense check: $0.012$ is about $0.01$, and dividing by $0.01$ multiplies by 100. $0.18 \times 100 = 18$, close to 15, so (C) is the only choice of the right size.
+:::
 
 ## Key takeaways
 - Multiplying decimals: multiply as whole numbers, then count decimal places. Dividing: move both points until you divide by a whole number.
