@@ -3,7 +3,7 @@ id: arithmetic-3
 title: Decimals and percents
 unit: arithmetic
 order: 3
-minutes: 21
+minutes: 27
 practice: arithmetic
 ---
 Decimals and percents are the language of prices, raises, and discounts, so they show up in word problems constantly. Here is how to handle them quickly by hand.
@@ -53,6 +53,20 @@ Move both points two places: $480 \div 6 = 80$.
 - **Decimal to fraction:** write it over 10, 100, or 1000 and simplify. $0.65 = \frac{65}{100} = \frac{13}{20}$.
 - **Fraction to decimal:** divide top by bottom, or rewrite with a bottom of 100. $\frac{3}{20} = \frac{15}{100} = 0.15$.
 
+A fraction whose bottom doesn't go evenly into 100 needs **long division**. Put a decimal point and zeros after the top number, and divide.
+
+:::example Write $\frac{3}{8}$ as a decimal and as a percent.
+Divide $3.000$ by 8: 8 goes into 30 three times (24), remainder 6. Into 60 seven times (56), remainder 4. Into 40 five times, remainder 0.
+
+$$\frac{3}{8} = 0.375$$
+
+Point two places right: $37.5\%$.
+
+Shortcut: $\frac{3}{8} = 3 \times \frac{1}{8} = 3 \times 0.125 = 0.375$.
+:::
+
+Percents can also be **more than 100** or **less than 1**. The rule doesn't change: move the point two places left. $250\% = 2.5$, and $0.4\% = 0.004$ (not $0.4$). To turn a percent into a fraction, write it over 100 and simplify: $12.5\% = \frac{12.5}{100} = \frac{125}{1000} = \frac{1}{8}$.
+
 These come up so often that it pays to know them by heart:
 
 | Fraction | Decimal | Percent |
@@ -72,6 +86,12 @@ verify: {"kind":"evaluate","expr":"0.45"}
 $0.45 = \frac{45}{100}$. Divide top and bottom by 5: $\frac{9}{20}$.
 :::
 
+:::try Write $\frac{7}{40}$ as a percent.
+answer: $17.5\%$
+verify: {"kind":"evaluate","expr":"7/40*100"}
+$7 \div 40$: 40 into 70 once (40), remainder 30; into 300 seven times (280), remainder 20; into 200 five times. So $\frac{7}{40} = 0.175 = 17.5\%$. (Or: $\frac{7}{40} = \frac{17.5}{100}$, multiplying top and bottom by 2.5.)
+:::
+
 ## Finding a percent of a number
 In percent problems, **"of" means multiply**. So "25% of 64" means $0.25 \times 64$, or $\frac{1}{4} \times 64 = 16$.
 
@@ -88,10 +108,26 @@ $100\%$ of 35 is 35. $10\%$ is 3.5, so $20\%$ is 7.
 $35 + 7 = 42$.
 :::
 
+:::example What is $35\%$ of $80$? What is $0.5\%$ of $300$?
+**35% of 80:** 10% is 8, so 30% is 24. 5% is half of 10%, so 4. Together: $24 + 4 = 28$.
+
+**0.5% of 300:** 1% is 3, and 0.5% is half of 1%, so $1.5$.
+
+Check the first: $0.35 \times 80 = 28$. Check the second: $0.005 \times 300 = 1.5$.
+:::
+
+> **Trap:** $0.5\%$ is half of **one percent**, not half. $0.5\%$ of 300 is 1.5, while $50\%$ of 300 is 150.
+
 :::try What is $15\%$ of $60$?
 answer: $9$
 verify: {"kind":"evaluate","expr":"0.15*60"}
 10% of 60 is 6. 5% is half of that, 3. Together: $6 + 3 = 9$.
+:::
+
+:::try What is $45\%$ of $220$?
+answer: $99$
+verify: {"kind":"evaluate","expr":"0.45*220"}
+10% is 22, so 40% is 88. 5% is 11. Together: $88 + 11 = 99$. (Or 50% is 110, minus 5% which is 11: $110 - 11 = 99$.)
 :::
 
 > **Tip:** $x\%$ of $y$ equals $y\%$ of $x$. So 8% of 50 is the same as 50% of 8, which is 4.
@@ -175,6 +211,45 @@ $\frac{1}{4} = 25\%$.
 answer: $35\%$
 verify: {"kind":"evaluate","expr":"21/60*100"}
 $\frac{21}{60}$: divide by 3 to get $\frac{7}{20}$, then multiply top and bottom by 5 to get $\frac{35}{100} = 35\%$.
+:::
+
+## Tax, tips, commission, and simple interest
+These everyday percent questions all use "percent of" from earlier in this lesson. The only new thing is knowing whether the percent is **added on**, **taken off**, or is the whole answer.
+
+- **Sales tax and tips** are added on: total $=$ price $\times (1 + \text{rate})$. With 6% tax, multiply by $1.06$.
+- **Commission** is a percent of sales that a worker earns. It is often paid on top of a base salary.
+- **Simple interest** is a percent of the starting amount (the **principal**), paid for each year:
+
+$$I = P \times r \times t$$
+
+Here $P$ is the principal, $r$ the yearly rate as a decimal, and $t$ the time **in years**. Interest that is added to the balance and then earns interest itself (compound interest) is covered in the modeling unit.
+
+:::example A salesperson earns \$500 a week plus 4% commission on sales. One week the sales are \$6,500. What is the week's pay?
+Commission: 1% of 6,500 is 65, so 4% is $4 \times 65 = 260$.
+
+Pay: $500 + 260 = 760$ dollars.
+:::
+
+:::example \$2,400 is borrowed at 5% simple interest per year for 3 years. How much interest is owed, and what is the total repaid?
+$I = P \times r \times t = 2400 \times 0.05 \times 3$.
+
+5% of 2,400: 10% is 240, so 5% is 120. That is one year. Three years: $120 \times 3 = 360$.
+
+Interest: \$360. Total repaid: $2400 + 360 = 2760$ dollars.
+:::
+
+> **Trap:** Time must be in **years**. 18 months is $1.5$ years, and 9 months is $0.75$ years. Using $t = 18$ makes the interest 12 times too big.
+
+:::try How much simple interest does \$1,500 earn at 4% per year for 18 months?
+answer: \$90
+verify: {"kind":"evaluate","expr":"1500*0.04*1.5"}
+18 months is $1.5$ years. One year: 4% of 1,500 is $15 \times 4 = 60$. For $1.5$ years: $60 \times 1.5 = 90$ dollars.
+:::
+
+:::try A \$48 meal gets an 18% tip. What is the total with the tip?
+answer: \$56.64
+verify: {"kind":"evaluate","expr":"48*1.18"}
+10% of 48 is 4.80, 1% is 0.48. 18% is $4.80 + 8 \times 0.48 = 4.80 + 3.84 = 8.64$. (Or $20\% - 2\% = 9.60 - 0.96 = 8.64$.) Total: $48 + 8.64 = 56.64$.
 :::
 
 ## Common mistakes

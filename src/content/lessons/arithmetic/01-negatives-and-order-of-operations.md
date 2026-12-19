@@ -3,7 +3,7 @@ id: arithmetic-1
 title: Negative numbers and order of operations
 unit: arithmetic
 order: 1
-minutes: 18
+minutes: 21
 practice: arithmetic
 ---
 Sign mistakes and doing steps in the wrong order cause more wrong answers on this test than hard math does. This lesson gets both under control.
@@ -75,6 +75,28 @@ verify: {"kind":"evaluate","expr":"(-6)*(-5)/(-3)"}
 Three negatives, so the answer is negative. Sizes: $6 \times 5 = 30$, then $30 \div 3 = 10$. Answer $-10$.
 :::
 
+A fraction bar is a division, so the same counting rule works for a fraction with negatives on the top and bottom: count **all** the negative signs, top and bottom together.
+
+:::example $\dfrac{(-18)(4)}{(-3)(-8)}$
+Count the negatives: $-18$ on top, $-3$ and $-8$ on the bottom. Three in all, which is odd, so the answer is negative.
+
+Sizes: top $18 \times 4 = 72$, bottom $3 \times 8 = 24$.
+
+$72 \div 24 = 3$, so the answer is $-3$.
+:::
+
+A negative fraction can show its sign in any one of three places, and they all mean the same number:
+
+$$-\frac{3}{4} = \frac{-3}{4} = \frac{3}{-4}$$
+
+A negative on the top **and** the bottom cancels out: $\frac{-3}{-4} = \frac{3}{4}$. Answer choices are usually written with the sign out in front, so move it there.
+
+:::try $\dfrac{(-6)(-10)}{-4} \div (-5)$
+answer: $3$
+verify: {"kind":"evaluate","expr":"((-6)*(-10)/(-4))/(-5)"}
+Four negatives (even), so the answer is positive. Sizes: $6 \times 10 = 60$, $60 \div 4 = 15$, $15 \div 5 = 3$. Answer $3$.
+:::
+
 ## Order of operations
 When an expression has several operations, everyone has to agree which to do first, or the same problem would have different answers. The agreed order is:
 
@@ -138,6 +160,28 @@ $-2^2 = -4$ (the exponent touches only the $2$). $(-3)^2 = 9$. So $-4 + 9 = 5$.
 :::
 
 > **Tip:** When you see $-x^2$ style expressions, say it out loud as "negative of ... squared". It stops you from squaring the minus sign.
+
+The same rule matters when you **substitute** a negative number for a letter, which happens on almost every algebra question. Always put the substituted number in parentheses. Then the exponent applies to the whole negative number, and any minus sign in front of the letter stays outside.
+
+:::example If $x = -3$, find the value of $-x^2 + 2x$.
+Substitute with parentheses:
+
+$$-(-3)^2 + 2(-3)$$
+
+Exponent first: $(-3)^2 = 9$, so $-(-3)^2 = -9$. The minus sign in front was outside the square.
+
+Multiply: $2(-3) = -6$.
+
+$$-9 + (-6) = -15$$
+
+If you treated $-x^2$ as $(-x)^2 = 9$, you would get $9 - 6 = 3$, a typical wrong choice.
+:::
+
+:::try If $x = -2$, find the value of $x^3 - x^2$.
+answer: $-12$
+verify: {"kind":"evaluate","expr":"(-2)^3 - (-2)^2"}
+Substitute with parentheses: $(-2)^3 - (-2)^2 = -8 - 4 = -12$. Note $(-2)^2 = 4$, and the minus sign in front of $x^2$ then makes it $-4$.
+:::
 
 ## Common mistakes
 | Mistake | Wrong | Right |

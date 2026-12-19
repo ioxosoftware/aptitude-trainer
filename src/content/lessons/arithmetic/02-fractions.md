@@ -3,7 +3,7 @@ id: arithmetic-2
 title: Fractions
 unit: arithmetic
 order: 2
-minutes: 20
+minutes: 26
 practice: arithmetic
 ---
 Without a calculator, fractions show up everywhere: in arithmetic questions, in algebra answers, and in word problems. This lesson rebuilds the four operations on fractions from the ground up.
@@ -39,10 +39,34 @@ A **mixed number** like $2\frac{1}{2}$ means $2 + \frac{1}{2}$. An **improper fr
 - **Mixed to improper:** multiply the whole number by the denominator, add the numerator, keep the denominator. $2\frac{1}{2} = \frac{2 \times 2 + 1}{2} = \frac{5}{2}$.
 - **Improper to mixed:** divide. $\frac{17}{5}$: 5 goes into 17 three times with 2 left over, so $\frac{17}{5} = 3\frac{2}{5}$.
 
+Why the first rule works: each whole is $\frac{2}{2}$, so 2 wholes are $\frac{4}{2}$. Add the extra half and you have $\frac{5}{2}$.
+
+:::example Write $5\frac{4}{7}$ as an improper fraction, and $\frac{23}{6}$ as a mixed number.
+**Mixed to improper:** 5 wholes are $5 \times 7 = 35$ sevenths. Add the 4 sevenths: $35 + 4 = 39$.
+
+$$5\frac{4}{7} = \frac{39}{7}$$
+
+**Improper to mixed:** $23 \div 6 = 3$ with remainder $5$ (because $3 \times 6 = 18$ and $23 - 18 = 5$). The remainder becomes the new top.
+
+$$\frac{23}{6} = 3\frac{5}{6}$$
+
+Check: $3 \times 6 + 5 = 23$. It works.
+:::
+
+**Negative mixed numbers.** The minus sign applies to the **whole** mixed number: $-2\frac{1}{3}$ means $-\left(2 + \frac{1}{3}\right) = -\frac{7}{3}$. Convert the number as if it were positive, then put the minus sign in front.
+
+> **Trap:** $-2\frac{1}{3}$ is not $-2 + \frac{1}{3}$ (that would be $-\frac{5}{3}$). Both parts are negative.
+
 :::try Write $3\frac{3}{4}$ as an improper fraction.
 answer: $\frac{15}{4}$
 verify: {"kind":"evaluate","expr":"3 + 3/4"}
 $3 \times 4 = 12$, plus $3$ is $15$. Keep the denominator: $\frac{15}{4}$.
+:::
+
+:::try Write $-3\frac{2}{5}$ as an improper fraction.
+answer: $-\frac{17}{5}$
+verify: {"kind":"evaluate","expr":"-(3 + 2/5)"}
+Convert $3\frac{2}{5}$: $3 \times 5 + 2 = 17$, so $\frac{17}{5}$. The minus sign covers the whole number: $-\frac{17}{5}$.
 :::
 
 ## Adding and subtracting fractions
@@ -138,6 +162,12 @@ Bottom: $\frac{3}{12} + \frac{1}{12} = \frac{4}{12} = \frac{1}{3}$.
 Divide: $\frac{1}{6} \div \frac{1}{3} = \frac{1}{6} \times \frac{3}{1} = \frac{3}{6} = \frac{1}{2}$.
 :::
 
+:::try $\dfrac{\frac{3}{5} + \frac{1}{10}}{\frac{7}{20}}$
+answer: $2$
+verify: {"kind":"evaluate","expr":"(3/5 + 1/10)/(7/20)"}
+Top: $\frac{6}{10} + \frac{1}{10} = \frac{7}{10}$. Divide by the bottom: $\frac{7}{10} \times \frac{20}{7} = \frac{20}{10} = 2$.
+:::
+
 **Comparing fractions.** To tell which of two positive fractions is bigger, **cross-multiply**: multiply each top by the other bottom. The fraction whose top gave the bigger product is bigger. (This is a shortcut for rewriting both over the common denominator $8 \times 5$; it works for positive fractions, which is what the test uses.)
 
 :::example Which is greater, $\frac{5}{8}$ or $\frac{3}{5}$?
@@ -149,6 +179,55 @@ $25 > 24$, so $\frac{5}{8}$ is greater.
 :::
 
 > **Tip:** Compare to $\frac{1}{2}$ for a quick check. A fraction is more than half when its top is more than half its bottom: $\frac{4}{7}$ is more than half, $\frac{4}{9}$ is less.
+
+To put **several** fractions in order, compare each to a benchmark like $\frac{1}{2}$ or 1 first, then use cross-multiplying only on the close pairs. Another reliable way: change each to a decimal.
+
+:::example Put $\frac{3}{7}$, $\frac{5}{9}$, and $\frac{4}{5}$ in order from least to greatest.
+Against $\frac{1}{2}$: $\frac{3}{7}$ is less than half (3 is less than 3.5). $\frac{5}{9}$ is more than half (5 is more than 4.5). $\frac{4}{5}$ is more than half.
+
+So $\frac{3}{7}$ is the smallest. Compare the other two: $5 \times 5 = 25$ and $4 \times 9 = 36$. $25 < 36$, so $\frac{5}{9} < \frac{4}{5}$.
+
+Order: $\frac{3}{7}, \frac{5}{9}, \frac{4}{5}$.
+:::
+
+:::try Which is greater, $\frac{7}{9}$ or $\frac{4}{5}$?
+answer: $\frac{4}{5}$
+verify: {"kind":"evaluate","expr":"max(7/9, 4/5)"}
+Cross-multiply: $7 \times 5 = 35$ and $4 \times 9 = 36$. $36 > 35$, so $\frac{4}{5}$ is greater (but only just: $0.8$ versus $0.777\ldots$).
+:::
+
+## Fraction word problems: finding the whole
+Many word problems give you a **part** and the fraction it represents, and ask for the whole. The relationship is always
+
+$$\text{part} = \text{fraction} \times \text{whole}$$
+
+To find the whole, go through **one unit fraction**: if $\frac{3}{8}$ of something is 24, then $\frac{1}{8}$ of it is $24 \div 3 = 8$, and the whole ($\frac{8}{8}$) is $8 \times 8 = 64$. This is the same as dividing by the fraction: $24 \div \frac{3}{8} = 24 \times \frac{8}{3} = 64$.
+
+:::example 24 feet of cable is $\frac{3}{8}$ of a full roll. How long is a full roll?
+$\frac{3}{8}$ of the roll is 24 feet, so $\frac{1}{8}$ of the roll is $24 \div 3 = 8$ feet.
+
+The whole roll is 8 eighths: $8 \times 8 = 64$ feet.
+
+Check: $\frac{3}{8}$ of 64 is $64 \div 8 \times 3 = 24$. Correct.
+:::
+
+When a problem takes a fraction **of what is left**, work in stages, or multiply the fractions that remain.
+
+:::example A \$900 budget: $\frac{1}{3}$ is spent on materials, then $\frac{1}{4}$ of the **remaining** money on tools. How much is left?
+Materials: $\frac{1}{3}$ of 900 is 300. Left: $900 - 300 = 600$.
+
+Tools: $\frac{1}{4}$ of 600 is 150. Left: $600 - 150 = 450$.
+
+Shortcut: after the first step $\frac{2}{3}$ remains, and after the second $\frac{3}{4}$ of that remains. $\frac{2}{3} \times \frac{3}{4} = \frac{1}{2}$, and half of \$900 is \$450.
+:::
+
+> **Trap:** Adding $\frac{1}{3} + \frac{1}{4} = \frac{7}{12}$ and taking that from \$900 gives \$375, which is wrong. The $\frac{1}{4}$ is of the \$600 left, not of the \$900.
+
+:::try After $\frac{5}{12}$ of a spool of wire is used, 35 feet remain. How long was the full spool?
+answer: $60$
+verify: {"kind":"solveLinear","equation":"7/12*L = 35","variable":"L"}
+If $\frac{5}{12}$ is used, then $\frac{7}{12}$ remains, and that is 35 feet. So $\frac{1}{12}$ is $35 \div 7 = 5$ feet, and the full spool is $12 \times 5 = 60$ feet.
+:::
 
 ## Common mistakes
 | Mistake | Wrong | Right |

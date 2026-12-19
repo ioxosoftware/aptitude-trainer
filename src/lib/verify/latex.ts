@@ -43,6 +43,8 @@ export function latexToAscii(input: string): string {
   s = s.replace(/\\text\{([^}]*)\}/g, ' $1 ');
   s = s.replace(/\\mathrm\{([^}]*)\}/g, ' $1 ');
   s = s.replace(/\\[dt]?frac/g, '\\frac');
+  // a whole number written right before a numeric fraction is a mixed number: 5\frac{7}{8} = 5 + 7/8
+  s = s.replace(/(\d+)\s*\\frac\{(\d+)\}\{(\d+)\}/g, '(($1)+($2)/($3))');
   s = replaceBraced(s, '\\frac', 2, ([a, b]) => `((${a})/(${b}))`);
   s = replaceBraced(s, '\\sqrt', 1, ([a]) => `sqrt(${a})`);
   s = s.replace(/\^\{([^{}]*)\}/g, '^($1)');

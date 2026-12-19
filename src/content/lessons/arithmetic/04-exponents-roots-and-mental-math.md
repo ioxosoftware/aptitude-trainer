@@ -3,7 +3,7 @@ id: arithmetic-4
 title: Exponents, square roots, and mental math
 unit: arithmetic
 order: 4
-minutes: 20
+minutes: 24
 practice: arithmetic
 ---
 Powers and roots appear in almost every algebra topic on the test, and quick mental multiplication saves seconds on every question. This lesson covers the number facts worth knowing cold.
@@ -27,6 +27,21 @@ A **perfect square** is a whole number times itself. Learn these up to $15^2$. T
 
 Useful cubes: $2^3 = 8$, $3^3 = 27$, $4^3 = 64$, $5^3 = 125$. Useful powers of 2: $2^4 = 16$, $2^5 = 32$, $2^6 = 64$.
 
+:::example $3^4 - 4^3$
+Write each power out if you don't know it by heart.
+
+$3^4 = 3 \times 3 \times 3 \times 3 = 9 \times 9 = 81$.
+
+$4^3 = 4 \times 4 \times 4 = 16 \times 4 = 64$.
+
+$81 - 64 = 17$. Notice that $3^4$ and $4^3$ are different: swapping the base and the exponent changes the value. Likewise $2^5 = 32$ but $5^2 = 25$.
+:::
+
+Two facts help you spot (or rule out) perfect squares fast:
+
+- A perfect square can only end in 0, 1, 4, 5, 6, or 9. A number ending in 2, 3, 7, or 8 is **never** a perfect square, so 1,227 can't be one.
+- To square a number ending in 5, multiply the tens part by the next whole number up and write 25 after it. $35^2$: $3 \times 4 = 12$, so $1{,}225$. This works because $(10n + 5)^2 = 100n(n + 1) + 25$.
+
 To raise a **fraction** to a power, raise the top and the bottom separately:
 
 $$\left(\frac{2}{5}\right)^3 = \frac{2^3}{5^3} = \frac{8}{125}$$
@@ -35,6 +50,12 @@ $$\left(\frac{2}{5}\right)^3 = \frac{2^3}{5^3} = \frac{8}{125}$$
 answer: $5$
 verify: {"kind":"evaluate","expr":"2^5 - 3^3"}
 $2^5 = 32$ and $3^3 = 27$. $32 - 27 = 5$.
+:::
+
+:::try $45^2$
+answer: $2025$
+verify: {"kind":"evaluate","expr":"45^2"}
+Tens part 4, times the next number up, 5: $4 \times 5 = 20$. Write 25 after it: $2{,}025$. Check: $45^2 = 40^2 + 2(40)(5) + 5^2 = 1600 + 400 + 25 = 2025$.
 :::
 
 ## Square roots
@@ -57,6 +78,24 @@ $\sqrt{0.25} = 0.5$ and $\sqrt{0.09} = 0.3$. $0.5 + 0.3 = 0.8$.
 > **Trap:** $\sqrt{9 + 16}$ is not $3 + 4$. Add first (the root is a grouping symbol): $\sqrt{25} = 5$.
 
 > **Trap:** $\sqrt{0.9}$ is not $0.3$. Only $0.09$ has root $0.3$, because $0.3 \times 0.3 = 0.09$.
+
+**Roots of fractions:** take the root of the top and of the bottom. $\sqrt{\frac{9}{16}} = \frac{3}{4}$, because $\frac{3}{4} \times \frac{3}{4} = \frac{9}{16}$.
+
+**Estimating a root that isn't whole:** find the two perfect squares on either side. The root lies between their roots, closer to the nearer one.
+
+:::example Between which two whole numbers is $\sqrt{90}$? About how big is it?
+The perfect squares around 90 are $81 = 9^2$ and $100 = 10^2$.
+
+So $\sqrt{90}$ is between 9 and 10. 90 is 9 above 81 and 10 below 100, almost halfway, so $\sqrt{90}$ is about $9.5$ (the true value is $9.49$).
+
+Use this to throw out choices: if a question's answer is $\sqrt{90}$ and a choice says 45 or 30, it is far too big.
+:::
+
+:::try $\sqrt{\frac{25}{36}} + \sqrt{\frac{1}{4}}$
+answer: $\frac{4}{3}$
+verify: {"kind":"evaluate","expr":"sqrt(25/36) + sqrt(1/4)"}
+$\sqrt{\frac{25}{36}} = \frac{5}{6}$ and $\sqrt{\frac{1}{4}} = \frac{1}{2} = \frac{3}{6}$. Sum: $\frac{8}{6} = \frac{4}{3}$.
+:::
 
 ## Simplifying square roots
 When a number is not a perfect square, you can still pull out any perfect square factor. This works because roots split over multiplication: $\sqrt{a \times b} = \sqrt{a} \times \sqrt{b}$.
