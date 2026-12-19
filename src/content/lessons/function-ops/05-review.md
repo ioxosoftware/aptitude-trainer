@@ -126,7 +126,7 @@ If you chose B, you shifted down 3 instead. If you chose C, you replaced only th
 - **C.** $7$
 - **D.** $30$
 answer: $12$
-verify: {"kind":"evaluate","expr":"7 + 5"}
+verify: {"kind":"evaluate","expr":"((4*7 - 3) + 3)/4 + (4*((5 + 3)/4) - 3)"}
 A function and its inverse undo each other, so $g(f(7)) = 7$ and $f(g(5)) = 5$. The sum is $12$ (**A**). (Long way: $f(7) = 25$ and $g(25) = \frac{25 + 3}{4} = 7$; $g(5) = \frac{5 + 3}{4} = 2$ and $f(2) = 5$.)
 
 If you chose B, you added $f(7) + g(5) = 25 + 2$, stopping after one step each. If you chose C, you found only the first part. If you chose D, you added $f(7) + f(g(5))$.
@@ -139,7 +139,7 @@ If you chose B, you added $f(7) + g(5) = 25 + 2$, stopping after one step each. 
 - **D.** $x^2 + 1$
 answer: $x^2 - 1$
 verify: {"kind":"equivalent","expr":"(x-1)^2+2(x-1)"}
-Put $(x - 1)$ in for **every** $x$ in $f$: $f(x - 1) = (x - 1)^2 + 2(x - 1) = x^2 - 2x + 1 + 2x - 2 = x^2 - 1$ (**A**). Check with $x = 1$: $g(1) = 0$, $f(0) = 0$, and $1 - 1 = 0$. ✓
+Put $(x - 1)$ in for **every** $x$ in $f$: $f(x - 1) = (x - 1)^2 + 2(x - 1) = x^2 - 2x + 1 + 2x - 2 = x^2 - 1$ (**A**). Check with $x = 2$: $g(2) = 1$, $f(1) = 3$, and $4 - 1 = 3$. ✓ (Avoid $x = 1$ here: it gives $0$ for both A and C.)
 
 If you chose B, you found $g(f(x)) = x^2 + 2x - 1$, the other order. If you chose C, you squared $(x - 1)$ as $x^2 - 1$, dropping the middle term. If you chose D, you replaced only the first $x$: $(x - 1)^2 + 2x$.
 :::
@@ -175,7 +175,7 @@ If you chose B, you flipped only the first sign of $g$. If you chose C, you adde
 - **C.** $g(x) = 6x - 10$
 - **D.** $g(x) = 4x - 10$
 answer: $g(x) = 3x - 5$
-verify: {"kind":"equivalent","expr":"3x-5"}
+verify: {"kind":"equivalent","expr":"((6x-7)-3)/2"}
 $f$ doubles its input and adds 3, so $f(g(x)) = 2g(x) + 3$. Set that equal to $6x - 7$: $2g(x) = 6x - 10$, so $g(x) = 3x - 5$ (**A**). Check: $2(3x - 5) + 3 = 6x - 7$. ✓
 
 If you chose B, you added 3 instead of subtracting it. If you chose C, you subtracted 3 but forgot to divide by 2. If you chose D, you subtracted $f(x) = 2x + 3$ from $6x - 7$, which isn't how composition works.
@@ -211,7 +211,7 @@ If you chose B, you dropped the minus sign: $9 + 1$. If you chose C, you used $x
 - **C.** $4.5$
 - **D.** $1.5$
 answer: $3$
-verify: {"kind":"inverse","f":"2x+4","at":10}
+verify: {"kind":"inverse","f":"2x+1+3","at":10}
 Up 3 adds 3 to the output: $g(x) = 2x + 1 + 3 = 2x + 4$. Now $g^{-1}(10)$ is the input that gives 10: $2x + 4 = 10$, so $x = 3$ (**A**). Check: $g(3) = 10$. ✓
 
 If you chose B, you computed $g(10)$. If you chose C, you used $f$ instead of $g$: $2x + 1 = 10$. If you chose D, you found $f^{-1}(10) = 4.5$ and then subtracted 3, moving the wrong way.
@@ -219,7 +219,7 @@ If you chose B, you computed $g(10)$. If you chose C, you used $f$ instead of $g
 
 ## Key takeaways
 - $(f \pm g)$, $(f \cdot g)$, $\left(\frac{f}{g}\right)$ combine **outputs**. Subtracting: flip every sign of $g$. Dividing: $g(x) \ne 0$.
-- $f(g(x))$: inside first. The order matters, and both orders are always offered as choices.
+- $f(g(x))$: inside first. The order matters, and both orders are usually offered as choices.
 - $f^{-1}$ undoes $f$; it is not $\frac{1}{f}$. For one value, solve $f(x) = a$. $f$ and $f^{-1}$ cancel each other.
 - Outside changes move the graph up/down/stretch/flip as they look; inside changes move it left/right the **opposite** way.
 - Check any expression answer by plugging in $x = 1$.

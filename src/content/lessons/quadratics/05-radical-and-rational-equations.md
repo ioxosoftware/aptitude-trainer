@@ -50,13 +50,13 @@ Check: $\sqrt{12 - 1} = \sqrt{11}$ and $\sqrt{4 + 7} = \sqrt{11}$. ✓
 
 :::try Solve $\sqrt{3x + 4} = 5$.
 answer: $x = 7$
-verify: {"kind":"solveLinear","equation":"3x+4=25"}
+verify: {"kind":"solveLinear","equation":"sqrt(3x+4)=5"}
 Square both sides: $3x + 4 = 25$. Subtract 4: $3x = 21$. So $x = 7$. Check: $\sqrt{21 + 4} = \sqrt{25} = 5$. ✓
 :::
 
 :::try Solve $\sqrt{x - 5} + 4 = 7$.
 answer: $x = 14$
-verify: {"kind":"solveLinear","equation":"x-5=9"}
+verify: {"kind":"solveLinear","equation":"sqrt(x-5)+4=7"}
 Isolate: $\sqrt{x - 5} = 3$. Square: $x - 5 = 9$, so $x = 14$. Check: $\sqrt{9} + 4 = 7$. ✓
 :::
 
@@ -106,7 +106,7 @@ Only $x = 3$ works.
 
 :::try Solve $\sqrt{x + 2} = x$.
 answer: $x = 2$
-verify: {"kind":"evaluate","expr":"(1 + sqrt(1 + 8))/2"}
+verify: {"kind":"solveLinear","equation":"sqrt(x+2)=x"}
 Square: $x + 2 = x^2$, so $x^2 - x - 2 = 0$ and $(x - 2)(x + 1) = 0$. Check $x = 2$: $\sqrt{4} = 2$. ✓ Check $x = -1$: $\sqrt{1} = 1 \ne -1$. ✗ So $x = 2$ only.
 :::
 
@@ -153,7 +153,7 @@ Check: $\frac{3}{6} = \frac{1}{2}$ and $\frac{5}{10} = \frac{1}{2}$. ✓
 
 :::try Solve $\frac{5}{x} - \frac{1}{2} = 2$.
 answer: $x = 2$
-verify: {"kind":"solveLinear","equation":"10 - x = 4x"}
+verify: {"kind":"solveLinear","equation":"5/x-1/2=2"}
 Excluded: $x \ne 0$. LCD $2x$. Multiply every term: $10 - x = 4x$, so $10 = 5x$ and $x = 2$. Check: $\frac{5}{2} - \frac{1}{2} = 2$. ✓
 :::
 
@@ -202,7 +202,7 @@ Excluded: $x \ne 0$. Multiply by $x$: $x^2 - 8 = 2x$, so $x^2 - 2x - 8 = 0$ and 
 
 :::try Solve $\frac{x^2}{x + 3} = \frac{9}{x + 3}$.
 answer: $x = 3$
-verify: {"kind":"evaluate","expr":"sqrt(9)"}
+verify: {"kind":"solveLinear","equation":"x^2/(x+3)=9/(x+3)"}
 Excluded: $x \ne -3$. Multiply by $x + 3$: $x^2 = 9$, so $x = \pm 3$. But $x = -3$ makes the denominators $0$, so it is thrown out. Only $x = 3$.
 :::
 
@@ -220,7 +220,7 @@ Excluded: $x \ne -3$. Multiply by $x + 3$: $x^2 = 9$, so $x = \pm 3$. But $x = -
 - **C.** $x = -1$
 - **D.** $x = 1$ and $x = -6$
 answer: $x = 6$
-verify: {"kind":"evaluate","expr":"(5 + sqrt(25 + 24))/2"}
+verify: {"kind":"solveLinear","equation":"sqrt(x+10)=x-2"}
 Square both sides: $x + 10 = x^2 - 4x + 4$. Standard form: $x^2 - 5x - 6 = 0$, so $(x - 6)(x + 1) = 0$ and $x = 6$ or $x = -1$.
 
 Check $x = 6$: $\sqrt{16} = 4$ and $6 - 2 = 4$. ✓ Check $x = -1$: $\sqrt{9} = 3$ but $-1 - 2 = -3$. ✗ So only $x = 6$ (**A**).
@@ -234,7 +234,7 @@ If you chose B, you skipped the check and kept the extraneous answer. If you cho
 - **C.** $-1$
 - **D.** $1$
 answer: $-7$
-verify: {"kind":"solveLinear","equation":"4(x+1)=3(x-1)"}
+verify: {"kind":"solveLinear","equation":"4/(x-1)=3/(x+1)"}
 Excluded: $x \ne 1$ and $x \ne -1$. Cross-multiply: $4(x + 1) = 3(x - 1)$, so $4x + 4 = 3x - 3$ and $x = -7$ (**A**). Check: $\frac{4}{-8} = -\frac{1}{2}$ and $\frac{3}{-6} = -\frac{1}{2}$. ✓
 
 If you chose B, you paired each numerator with its own denominator, $4(x - 1) = 3(x + 1)$; cross-multiplying pairs each numerator with the **other** denominator. If you chose C or D, those are the excluded values: each makes a denominator $0$.
@@ -246,7 +246,7 @@ If you chose B, you paired each numerator with its own denominator, $4(x - 1) = 
 - **C.** $x = -2$
 - **D.** There is no solution.
 answer: $x = -6$
-verify: {"kind":"solveLinear","equation":"3x + 6 = 2x"}
+verify: {"kind":"solveLinear","equation":"3/x+x/(x+2)=1"}
 Excluded: $x \ne 0$ and $x \ne -2$. The LCD is $x(x + 2)$. Multiply every term:
 
 $3(x + 2) + x \cdot x = x(x + 2)$, so $3x + 6 + x^2 = x^2 + 2x$.

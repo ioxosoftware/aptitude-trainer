@@ -108,7 +108,7 @@ If you chose A, you computed $f(13)$ instead of solving $f(x) = 13$. If you chos
 - **C.** $12$
 - **D.** $-2$
 answer: $8$
-verify: {"kind":"evaluate","expr":"10 + (-2)*1"}
+verify: {"kind":"evaluate","expr":"10 + (2 - 10)/(3 - (-1)) * (0 - (-1))"}
 Slope: $\frac{2 - 10}{3 - (-1)} = \frac{-8}{4} = -2$. From $x = -1$ to $x = 0$ is one step right, so the output drops by 2: $f(0) = 10 - 2 = 8$ (**A**). Check: $f(x) = -2x + 8$ gives $f(3) = 2$. ✓
 
 If you chose B, you read $f(-1)$. If you chose C, you stepped the wrong way. If you chose D, you gave the slope.
@@ -169,7 +169,7 @@ If you chose B, you computed $10 - 2$ on top. If you chose C, you forgot to divi
 - **C.** $-14$
 - **D.** $3$
 answer: $22$
-verify: {"kind":"evaluate","expr":"3*(-3)^2 - 5"}
+verify: {"kind":"evaluate","expr":"((7 + 5)/2^2)*(-3)^2 - 5"}
 Find $a$: $a(4) - 5 = 7$, so $4a = 12$ and $a = 3$. Then $f(-3) = 3(-3)^2 - 5 = 27 - 5 = 22$ (**A**).
 
 If you chose B, you computed $(-3)^2$ as $-9$. If you chose C, you multiplied $3 \cdot (-3)$ without squaring. If you chose D, you stopped at $a$.
@@ -204,7 +204,7 @@ If you chose A, you gave only the extra visits. If you chose B, you divided the 
 - **C.** $x = 9$
 - **D.** $x = 18$
 answer: $x = 4.5$
-verify: {"kind":"solveLinear","equation":"9 - 2x = 0"}
+verify: {"kind":"solveLinear","equation":"9 + (5 - 9)/(2 - 0)*x = 0"}
 The $y$-intercept is $(0, 9)$. Slope: $\frac{5 - 9}{2 - 0} = -2$ (negative, as "decreasing" says). Rule: $f(x) = -2x + 9$. Set it to 0: $2x = 9$, so $x = 4.5$ (**A**).
 
 If you chose B, you lost the sign when solving. If you chose C, you gave the $y$-intercept. If you chose D, you flipped the slope fraction (change in $x$ over change in $y$ gives $-\frac{1}{2}$).
@@ -216,7 +216,7 @@ If you chose B, you lost the sign when solving. If you chose C, you gave the $y$
 - **C.** $2$
 - **D.** $0$
 answer: $3$
-verify: {"kind":"evaluate","expr":"6/2"}
+verify: {"kind":"evaluate","expr":"6/sqrt(24/6)"}
 From $x = 1$ to $x = 3$ the output is multiplied by $b$ twice: $b^2 = \frac{24}{6} = 4$, so $b = 2$. Going back one step from $x = 1$ divides by $b$: $f(0) = \frac{6}{2} = 3$ (**A**). Check: $3 \cdot 2^3 = 24$. ✓
 
 If you chose B, you gave $f(1)$. If you chose C, you gave $b$. If you chose D, you thought $b^0 = 0$; any nonzero number to the power $0$ is $1$, so $f(0) = a$.
@@ -225,6 +225,6 @@ If you chose B, you gave $f(1)$. If you chose C, you gave $b$. If you chose D, y
 ## Key takeaways
 - Evaluate with parentheses around the input; "$f(x) = k$" means solve; a point $(a, b)$ means $f(a) = b$.
 - Slope and average rate: $\frac{\Delta y}{\Delta x}$ in the same order. $f(0)$ is the starting value $b$.
-- Domain: no zero denominators (two of them when there's an $x^2$), nothing negative under a root. Range: a square is never negative.
+- Domain: no zero denominators (solving $x^2 = k$ for them gives two, $\pm$), nothing negative under a root. Range: a square is never negative.
 - Absolute value: isolate, then split into two cases. Piecewise: pick one piece by its condition.
 - Described graphs: sketch the points; max/min **values** are heights. Exponentials: $a$ is the $y$-intercept, $b$ is the multiplier per step.

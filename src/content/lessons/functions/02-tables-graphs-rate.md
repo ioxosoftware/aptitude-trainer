@@ -38,7 +38,7 @@ $$f(3) - f(0) = 6 - (-1) = 7$$
 
 :::try Using the first table in this section ($x = 1, 2, 3, 4$ with outputs $5, 9, 13, 17$), what is $f(4) - f(1)$?
 answer: $12$
-verify: {"kind":"evaluate","expr":"17-5"}
+verify: {"kind":"evaluate","expr":"(4*4 + 1) - (4*1 + 1)"}
 $f(4) = 17$ and $f(1) = 5$, so $f(4) - f(1) = 17 - 5 = 12$.
 :::
 

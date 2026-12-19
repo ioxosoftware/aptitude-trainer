@@ -281,7 +281,7 @@ If you chose A, you gave the $x$-coordinate of the vertex. If you chose B, you a
 - **C.** $14$
 - **D.** $-6$
 answer: $4$
-verify: {"kind":"evaluate","expr":"3^2 - 5"}
+verify: {"kind":"evaluate","expr":"(x-3)^2-5","vars":{"x":0}}
 Since the number in front of $x^2$ is 1, the vertex form is $y = (x - 3)^2 - 5$. Multiply out: $x^2 - 6x + 9 - 5 = x^2 - 6x + 4$. So $c = 4$ (**B**). (Quick check: $c$ is the $y$-intercept, and $(0 - 3)^2 - 5 = 4$.)
 
 If you chose A, you used the vertex's $y$-value as $c$; that is only true when the vertex is on the $y$-axis. If you chose C, you computed $9 - (-5)$. If you chose D, you found $b$ instead of $c$.

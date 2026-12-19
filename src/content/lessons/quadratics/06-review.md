@@ -124,7 +124,7 @@ If you chose A, you gave the $x$-coordinate. If you chose C, you gave the $y$-in
 - **C.** $x = 3$ and $x = 8$
 - **D.** There is no solution.
 answer: $x = 8$
-verify: {"kind":"evaluate","expr":"(11 + sqrt(121 - 96))/2"}
+verify: {"kind":"solveLinear","equation":"sqrt(x+1)=x-5"}
 Square both sides: $x + 1 = x^2 - 10x + 25$, so $x^2 - 11x + 24 = 0$ and $(x - 3)(x - 8) = 0$.
 
 Check $x = 8$: $\sqrt{9} = 3$ and $8 - 5 = 3$. ✓ Check $x = 3$: $\sqrt{4} = 2$ but $3 - 5 = -2$. ✗ So only $x = 8$ (**A**).
