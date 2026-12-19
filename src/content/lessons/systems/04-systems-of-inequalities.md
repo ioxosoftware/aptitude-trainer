@@ -163,7 +163,7 @@ Hours: "at least 30" is $a + b \ge 30$. Pay: \$15 per hour at A plus \$25 per ho
 
 :::try Using the contractor's limits above ($x + y \le 20$ and $30x + 20y \le 500$), suppose she buys exactly 18 fixtures. What is the greatest number that can be LED?
 answer: $14$
-verify: {"kind":"evaluate","expr":"(500 - 20*18)/10"}
+verify: {"kind":"solveLinear","equation":"30x + 20(18 - x) = 500"}
 With 18 fixtures, $y = 18 - x$. Budget: $30x + 20(18 - x) \le 500$, so $30x + 360 - 20x \le 500$, $10x \le 140$, $x \le 14$. Check: 14 LED and 4 standard cost $420 + 80 = 500$. ✓
 :::
 
@@ -249,7 +249,7 @@ If you chose A, you ignored the required rough-ins ($52 \div 4$). If you chose B
 - **C.** $-\frac{5}{2}$
 - **D.** $0$
 answer: $-\frac{3}{2}$
-verify: {"kind":"evaluate","expr":"1/2 + (-2)"}
+verify: {"kind":"system","eqs":["0*x + y = (12 - 3*0)/(-6)","4x + y = (12 - 3*4)/(-6)"],"ask":"sum"}
 Infinitely many solutions means both equations are the same line. Solve the first for $y$: $-6y = -3x + 12$, so $y = \frac{1}{2}x - 2$. So $a = \frac{1}{2}$ and $b = -2$, and $a + b = \frac{1}{2} - 2 = -\frac{3}{2}$.
 
 If you chose B, you got $b = +2$ by not dividing the 12 by a *negative* 6. If you chose C, you got the slope's sign wrong, $a = -\frac{1}{2}$. If you chose D, you used the slope 2 (run over rise) with $b = -2$.

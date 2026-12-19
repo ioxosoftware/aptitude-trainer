@@ -141,7 +141,7 @@ If you chose B, you moved $x$ terms to the left ($-5x \ge -20$) and forgot to fl
 - **C.** $\frac{2}{5}$
 - **D.** $-\frac{5}{2}$
 answer: $\frac{2}{5}$
-verify: {"kind":"evaluate","expr":"2/5"}
+verify: {"kind":"evaluate","expr":"-1/(-5/2)"}
 Solve for $y$: $2y = -5x + 8$, so $y = -\frac{5}{2}x + 4$. The slope is $-\frac{5}{2}$. Flip and change the sign: $\frac{2}{5}$.
 
 If you chose D, you gave the slope of the line itself. If you chose A, you flipped but kept the negative sign. If you chose B, you changed the sign but didn't flip.
@@ -153,7 +153,7 @@ If you chose D, you gave the slope of the line itself. If you chose A, you flipp
 - **C.** $6$
 - **D.** $14$
 answer: $8$
-verify: {"kind":"evaluate","expr":"6 - (-1) + 1"}
+verify: {"kind":"evaluate","expr":"floor((7 + 5)/2) - ceil((-7 + 5)/2) + 1"}
 Sandwich: $-7 \le 2x - 5 \le 7$. Add 5 to all three parts: $-2 \le 2x \le 12$. Divide by 2: $-1 \le x \le 6$. Both ends are included, so the integers are $-1, 0, 1, 2, 3, 4, 5, 6$: eight of them.
 
 If you chose A, you subtracted the ends ($6 - (-1) = 7$) instead of counting; when both ends are included, add 1. If you chose C, you counted only 1 through 6, missing $-1$ and 0. If you chose D, you counted the 14 units of width of $2x - 5$'s range rather than solving for $x$.
@@ -165,7 +165,7 @@ If you chose A, you subtracted the ends ($6 - (-1) = 7$) instead of counting; wh
 - **C.** $y = x + 7$
 - **D.** $y = x + 11$
 answer: $y = x + 3$
-verify: {"kind":"equivalent","expr":"x + 3"}
+verify: {"kind":"equivalent","expr":"(-1/((1 - 9)/(6 - (-2))))*(x - (-2 + 6)/2) + (9 + 1)/2"}
 Midpoint: $\left(\frac{-2 + 6}{2}, \frac{9 + 1}{2}\right) = (2, 5)$. Slope of the segment: $\frac{1 - 9}{6 - (-2)} = \frac{-8}{8} = -1$. Perpendicular slope: flip and change sign, 1. Point-slope through $(2, 5)$: $y - 5 = 1(x - 2)$, so $y = x + 3$. Check: $2 + 3 = 5$. ✓
 
 If you chose A, you wrote the segment's own line ($y - 5 = -1(x - 2)$). If you chose C, you used $(x + 2)$ instead of $(x - 2)$ for the point. If you chose D, you went through the endpoint $(-2, 9)$ instead of the midpoint.
@@ -203,7 +203,7 @@ If you chose A, you found the *additional* hours and stopped. If you chose C, yo
 - **C.** $\frac{7}{2}$
 - **D.** $-\frac{7}{2}$
 answer: $\frac{7}{2}$
-verify: {"kind":"evaluate","expr":"2 + 3/2"}
+verify: {"kind":"solveLinear","equation":"2 = (3/2)*(-1) + b","variable":"b"}
 Put the point into $y = \frac{3}{2}x + b$: $2 = \frac{3}{2}(-1) + b = -\frac{3}{2} + b$. Add $\frac{3}{2}$: $b = 2 + \frac{3}{2} = \frac{7}{2}$.
 
 If you chose A, you used $x = +1$, getting $2 = \frac{3}{2} + b$. If you chose B, you gave the slope. If you chose D, you made a sign slip when moving $-\frac{3}{2}$ across.
@@ -217,7 +217,7 @@ If you chose A, you used $x = +1$, getting $2 = \frac{3}{2} + b$. If you chose B
 answer: B — $(3, -2)$
 A: $0 < 12$ ✓. B: $6 - 3(-2) = 6 + 6 = 12$, and $12 < 12$ is **false**. The point is on the boundary, which is dashed for $<$. C: $12 - 3 = 9 < 12$ ✓. D: $-4 - 3(-5) = -4 + 15 = 11 < 12$ ✓.
 
-If you chose D, you computed $-3(-5)$ as $-15$. If you chose C, you multiplied $3 \times 1$ as $-3 \times -1$. If you chose A, you may have assumed the boundary passes through the origin. It doesn't: $0 < 12$ is true, so the origin is a solution.
+If you chose D, you made a sign slip on $2(-2)$, writing it as $+4$: $4 + 15 = 19$, which is not less than 12. If you chose C, you multiplied $3 \times 1$ as $-3 \times -1$. If you chose A, you may have assumed the boundary passes through the origin. It doesn't: $0 < 12$ is true, so the origin is a solution.
 :::
 
 :::try The equation $a(x + 2) - 3 = 5x + b$ is true for every value of $x$. What is $a + b$?
@@ -226,7 +226,7 @@ If you chose D, you computed $-3(-5)$ as $-15$. If you chose C, you multiplied $
 - **C.** $18$
 - **D.** $7$
 answer: $12$
-verify: {"kind":"evaluate","expr":"5 + (2*5 - 3)"}
+verify: {"kind":"system","eqs":["x*(0 + 2) - 3 = 5*0 + y","x*(1 + 2) - 3 = 5*1 + y"],"ask":"sum"}
 Distribute: $ax + 2a - 3 = 5x + b$. For it to hold for every $x$ (infinitely many solutions), the $x$ terms must match, $a = 5$, and the numbers must match, $b = 2a - 3 = 10 - 3 = 7$. So $a + b = 12$.
 
 If you chose B, you forgot the $-3$ ($b = 10$). If you chose C, you added the 3 instead of subtracting ($b = 13$). If you chose D, you gave $b$ alone.

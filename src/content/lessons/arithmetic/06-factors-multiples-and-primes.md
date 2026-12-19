@@ -37,7 +37,7 @@ That is 6 pairs, so $12$ factors: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60.
 
 :::try How many factors does 48 have?
 answer: $10$
-verify: {"kind":"evaluate","expr":"10"}
+verify: {"kind":"evaluate","expr":"(4 + 1) * (1 + 1)"}
 Pairs: $1 \times 48$, $2 \times 24$, $3 \times 16$, $4 \times 12$, $6 \times 8$. (5 doesn't divide 48, and $7 \times 7 = 49$ is past 48, so stop.) Five pairs make 10 factors.
 :::
 

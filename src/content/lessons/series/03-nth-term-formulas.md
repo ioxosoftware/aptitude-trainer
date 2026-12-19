@@ -40,7 +40,7 @@ You can also simplify the formula once. For $7, 11, 15, \ldots$: $a_n = 7 + (n -
 
 :::try What is the 50th term of $3, 10, 17, 24, \ldots$?
 answer: $346$
-verify: {"kind":"evaluate","expr":"3+49*7"}
+verify: {"kind":"evaluate","expr":"3 + (50 - 1)*(10 - 3)"}
 $d = 7$, and there are 49 steps from term 1 to term 50: $3 + 49 \times 7 = 3 + 343 = 346$.
 :::
 
@@ -81,7 +81,7 @@ Check the sign pattern: terms 1, 3, 5 are positive and terms 2, 4, 6 are negativ
 
 :::try What is the 7th term of $5, 10, 20, 40, \ldots$?
 answer: $320$
-verify: {"kind":"evaluate","expr":"5*2^6"}
+verify: {"kind":"evaluate","expr":"5*(10/5)^(7 - 1)"}
 $r = 2$, six steps: $5 \cdot 2^6 = 5 \times 64 = 320$. (Doubling on: 80, 160, 320. ✓)
 :::
 
@@ -163,7 +163,7 @@ The same idea works for a geometric sequence, with "multiply" in place of "add":
 
 :::try An arithmetic sequence has $a_3 = 20$ and $a_8 = 45$. What is $a_{20}$?
 answer: $105$
-verify: {"kind":"evaluate","expr":"10+19*5"}
+verify: {"kind":"evaluate","expr":"20 + (20 - 3)*(45 - 20)/(8 - 3)"}
 Five steps from $a_3$ to $a_8$: $5d = 25$, so $d = 5$. Then $a_1 = 20 - 2 \times 5 = 10$, and $a_{20} = 10 + 19 \times 5 = 105$.
 :::
 
@@ -202,7 +202,7 @@ The pairing trick only works for **arithmetic** lists. For a short geometric lis
 
 :::try Find $5 + 10 + 15 + \cdots + 60$.
 answer: $390$
-verify: {"kind":"evaluate","expr":"12*(5+60)/2"}
+verify: {"kind":"evaluate","expr":"((60 - 5)/5 + 1)*(5 + 60)/2"}
 $n = \frac{60 - 5}{5} + 1 = 11 + 1 = 12$ terms. Sum: $\frac{12 \times 65}{2} = 6 \times 65 = 390$.
 :::
 
@@ -220,7 +220,7 @@ $n = \frac{60 - 5}{5} + 1 = 11 + 1 = 12$ terms. Sum: $\frac{12 \times 65}{2} = 6
 - **C.** $200$
 - **D.** $202$
 answer: $207$
-verify: {"kind":"evaluate","expr":"12+39*5"}
+verify: {"kind":"evaluate","expr":"12 + (40 - 1)*(17 - 12)"}
 $a_1 = 12$, $d = 5$, and 39 steps: $12 + 39 \times 5 = 12 + 195 = 207$.
 
 If you chose B, you used 40 steps instead of 39. If you chose C, you multiplied $5 \times 40$ and forgot the first term. If you chose D, you used 38 steps.
@@ -232,10 +232,10 @@ If you chose B, you used 40 steps instead of 39. If you chose C, you multiplied 
 - **C.** $1458$
 - **D.** $4374$
 answer: $486$
-verify: {"kind":"evaluate","expr":"2*3^5"}
+verify: {"kind":"evaluate","expr":"2*(54/2)^(5/3)"}
 From term 1 to term 4 is 3 steps: $r^3 = 54 \div 2 = 27$, so $r = 3$. Then $a_6 = 2 \cdot 3^5 = 2 \times 243 = 486$. (Or continue: $54 \to 162 \to 486$.)
 
-If you chose A, you stopped at the 5th term. If you chose C, you used $3^6$ (that is the 7th term). If you chose D, you took $r = 27 \div 3 = 9$, but $r^3 = 27$ means $r$ is the number whose **cube** is 27.
+If you chose A, you stopped at the 5th term. If you chose C, you used $3^6$ (that is the 7th term). If you chose D, you took $r = 27 \div 3 = 9$ and went on from 54 ($54 \times 9 \times 9 = 4374$), but $r^3 = 27$ means $r$ is the number whose **cube** is 27.
 :::
 
 :::try In the sequence $7, 13, 19, 25, \ldots$, the number 181 is the $n$th term. What is $n$?
@@ -258,7 +258,7 @@ If you chose A, you stopped at $n - 1 = 29$, the number of steps. If you chose C
 - **C.** $1640$
 - **D.** $861$
 answer: $820$
-verify: {"kind":"evaluate","expr":"20*(3+79)/2"}
+verify: {"kind":"evaluate","expr":"((79 - 3)/4 + 1)*(3 + 79)/2"}
 Count: $n = \frac{79 - 3}{4} + 1 = 19 + 1 = 20$ terms. Sum: $\frac{20 \times (3 + 79)}{2} = 10 \times 82 = 820$.
 
 If you chose A, you counted 19 terms (steps, not terms). If you chose C, you forgot to divide by 2: each pair adds to 82, but there are only 10 pairs. If you chose D, you counted 21 terms.

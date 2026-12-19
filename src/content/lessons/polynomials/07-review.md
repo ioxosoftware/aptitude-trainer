@@ -103,7 +103,7 @@ Check the middle term of each choice. B: $15x - 4x = +11x$ (signs swapped). C: $
 - **C.** $2$
 - **D.** $-10$
 answer: $-2$
-verify: {"kind":"evaluate","expr":"-6 + 4"}
+verify: {"kind":"solveLinear","equation":"0 = 2*3^2 + b*3 - 12","variable":"b"}
 Expand: $2x^2 - 6x + ax - 3a = 2x^2 + (a - 6)x - 3a$.
 
 Constants: $-3a = -12$, so $a = 4$.
@@ -216,7 +216,7 @@ Check each choice by multiplying by $(x + 4)$: A gives $3x^2 + 14x + 8$, C gives
 - **C.** $11$
 - **D.** $10$
 answer: $11$
-verify: {"kind":"evaluate","expr":"3^2 + 2"}
+verify: {"kind":"evaluate","expr":"((3 + sqrt(13))/2)^2 + 1/((3 + sqrt(13))/2)^2"}
 Square both sides. With $a = x$ and $b = \frac{1}{x}$, $(a - b)^2 = a^2 - 2ab + b^2$, and $ab = x \cdot \frac{1}{x} = 1$:
 
 $$\left(x - \frac{1}{x}\right)^2 = x^2 - 2 + \frac{1}{x^2} = 9$$

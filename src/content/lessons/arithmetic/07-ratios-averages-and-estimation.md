@@ -49,7 +49,7 @@ window: -2..20, -2..20
 
 :::try A concrete mix uses 7 parts sand to 2 parts cement. What fraction of the mix is cement?
 answer: $\frac{2}{9}$
-verify: {"kind":"evaluate","expr":"2/9"}
+verify: {"kind":"evaluate","expr":"2/(7 + 2)"}
 Whole: $7 + 2 = 9$ parts. Cement is 2 of them: $\frac{2}{9}$. (Not $\frac{2}{7}$, which compares cement to sand.)
 :::
 
@@ -208,11 +208,11 @@ $400 \times \frac{1}{4} = 100$, and $100 \div 2 = 50$.
 Closest: **50**. (The exact value is about $52.9$.)
 :::
 
-> **Tip:** Two more fast checks. **Last digit:** $4.8 \times 61.2$ must end in 6, because $8 \times 2 = 16$. **Size:** multiplying by a number less than 1 makes the answer smaller, and dividing by one makes it bigger.
+> **Tip:** Two more fast checks. **Last digit:** $4.8 \times 61.2$ must end in 6, because $8 \times 2 = 16$. **Size:** for positive numbers, multiplying by a number less than 1 makes the answer smaller, and dividing by a number less than 1 makes it bigger.
 
 :::try Round $3{,}476.519$ to the nearest tenth.
 answer: $3476.5$
-verify: {"kind":"evaluate","expr":"3476.5"}
+verify: {"kind":"evaluate","expr":"round(3476.519 * 10) / 10"}
 The tenths digit is 5. The next digit to the right (hundredths) is 1, which is less than 5, so the 5 stays: $3{,}476.5$.
 :::
 

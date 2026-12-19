@@ -59,7 +59,7 @@ So $x = 4$. Check: $5 \times 16 = 80$. ✓
 
 :::try Solve $7 \cdot 3^{x-2} = 63$.
 answer: $x = 4$
-verify: {"kind":"solveLinear","equation":"x - 2 = 2","variable":"x"}
+verify: {"kind":"solveLinear","equation":"7*3^(x-2) = 63"}
 Divide by 7: $3^{x-2} = 9 = 3^2$. Exponents match: $x - 2 = 2$, so $x = 4$. Check: $7 \cdot 3^2 = 63$. ✓
 :::
 
@@ -117,7 +117,7 @@ $8 = 2^3$ and $32 = 2^5$, so $2^{3x} = 2^5$. Then $3x = 5$ and $x = \frac{5}{3}$
 
 :::try Solve $25^{x-1} = 125$.
 answer: $x = \frac{5}{2}$
-verify: {"kind":"solveLinear","equation":"2(x - 1) = 3","variable":"x"}
+verify: {"kind":"solveLinear","equation":"25^(x-1) = 125"}
 $25 = 5^2$ and $125 = 5^3$, so $5^{2(x-1)} = 5^3$. Then $2x - 2 = 3$, $2x = 5$, $x = \frac{5}{2}$.
 :::
 
@@ -155,7 +155,7 @@ Check: $\left(\frac{1}{2}\right)^{-4}$ flips to $2^4 = 16$. ✓ A base smaller t
 
 :::try Solve $\left(\frac{1}{3}\right)^x = 81$.
 answer: $x = -4$
-verify: {"kind":"solveLinear","equation":"-x = 4","variable":"x"}
+verify: {"kind":"solveLinear","equation":"(1/3)^x = 81"}
 $\frac{1}{3} = 3^{-1}$, so the left side is $3^{-x}$. $81 = 3^4$. Then $-x = 4$, so $x = -4$.
 :::
 
@@ -212,13 +212,13 @@ There were 320 grams. Check: $320 \times \left(\frac{1}{2}\right)^3 = 320 \div 8
 
 :::try A 2,400 mg sample has a half-life of 8 hours. After how many hours are 150 mg left?
 answer: $32$
-verify: {"kind":"solveLinear","equation":"t/8 = 4","variable":"t"}
+verify: {"kind":"solveLinear","equation":"2400*(1/2)^(t/8) = 150","variable":"t"}
 Ratio: $\frac{150}{2400} = \frac{1}{16} = \left(\frac{1}{2}\right)^4$, so 4 half-lives: $4 \times 8 = 32$ hours. ($2400 \to 1200 \to 600 \to 300 \to 150$.)
 :::
 
 :::try A town's population grew from 500 to 4,000 in 15 years, doubling at a steady rate. How many years does each doubling take?
 answer: $5$
-verify: {"kind":"evaluate","expr":"15/3"}
+verify: {"kind":"solveLinear","equation":"500*2^(15/k) = 4000","variable":"k"}
 Ratio: $4000 \div 500 = 8 = 2^3$, so 3 doublings in 15 years: $15 \div 3 = 5$ years each.
 :::
 
@@ -312,7 +312,7 @@ Start 900, factor 3, and $\frac{t}{4}$ tripling periods. Check: at $t = 4$ the m
 - **C.** $-3$
 - **D.** $\frac{3}{2}$
 answer: $3$
-verify: {"kind":"solveLinear","equation":"2x = 3(x - 1)","variable":"x"}
+verify: {"kind":"solveLinear","equation":"9^x / 27^(x - 1) = 1"}
 $9 = 3^2$ and $27 = 3^3$: $3^{2x} = 3^{3(x-1)}$. Exponents equal: $2x = 3x - 3$, so $x = 3$.
 
 Check: $9^3 = 729$ and $27^2 = 729$. ✓
@@ -326,7 +326,7 @@ If you chose A, you forgot to distribute the 3: $2x = 3x - 1$. If you chose C, y
 - **C.** $80$
 - **D.** $4$
 answer: $20$
-verify: {"kind":"solveLinear","equation":"t/5 = 4","variable":"t"}
+verify: {"kind":"solveLinear","equation":"960*(1/2)^(t/5) = 60","variable":"t"}
 Ratio: $\frac{60}{960} = \frac{1}{16} = \left(\frac{1}{2}\right)^4$, so 4 half-lives. $4 \times 5 = 20$ hours. ($960 \to 480 \to 240 \to 120 \to 60$.)
 
 If you chose A, you gave the ratio, not a time. If you chose C, you multiplied the ratio 16 by 5 instead of the number of half-lives. If you chose D, you gave the number of half-lives, not the hours.
@@ -350,7 +350,7 @@ If you chose A, you added 5,000 each year (simple growth). If you chose C, you s
 - **C.** $400\left(\frac{1}{2}\right)^{12d}$
 - **D.** $400\left(\frac{1}{2}\right)^{d/2}$
 answer: $400\left(\frac{1}{2}\right)^{2d}$
-verify: {"kind":"equivalent","expr":"400*(1/2)^(2d)"}
+verify: {"kind":"equivalent","expr":"400*(1/2)^((24d)/12)"}
 A day is 24 hours, which holds $24 \div 12 = 2$ half-lives. After $d$ days, $2d$ half-lives have passed.
 
 Check B at $d = 1$: $400 \times \frac{1}{4} = 100$ grams. Halving twice in one day: $400 \to 200 \to 100$. ✓

@@ -102,7 +102,7 @@ If you chose A, you repeated the last difference (36). If you chose C, you doubl
 - **C.** $100$
 - **D.** $101$
 answer: $105$
-verify: {"kind":"evaluate","expr":"9+24*4"}
+verify: {"kind":"evaluate","expr":"9 + (25 - 1)*(13 - 9)"}
 $a_1 = 9$, $d = 4$, and 24 steps: $9 + 24 \times 4 = 9 + 96 = 105$.
 
 If you chose B, you used 25 steps. If you chose C, you computed $4 \times 25$ and forgot the first term. If you chose D, you used 23 steps.
@@ -128,7 +128,7 @@ If you chose A, you forgot the $+1$. If you chose C, you repeated the last diffe
 - **C.** $1020$
 - **D.** $1938$
 answer: $969$
-verify: {"kind":"evaluate","expr":"19*(6+96)/2"}
+verify: {"kind":"evaluate","expr":"((96 - 6)/5 + 1)*(6 + 96)/2"}
 Count: $\frac{96 - 6}{5} + 1 = 18 + 1 = 19$ terms. Sum: $\frac{19 \times (6 + 96)}{2} = 19 \times 51 = 969$. ($19 \times 51 = 19 \times 50 + 19 = 950 + 19$.)
 
 If you chose A, you counted 18 terms (that is the number of steps). If you chose C, you counted 20 terms. If you chose D, you forgot to divide by 2.
@@ -179,7 +179,7 @@ If you chose A, you repeated the last difference (9). If you chose C, you gave t
 - **C.** $9$
 - **D.** $2187$
 answer: $8$
-verify: {"kind":"solveLinear","equation":"n - 1 = 7","variable":"n"}
+verify: {"kind":"solveLinear","equation":"4*3^(n - 1) = 8748","variable":"n"}
 $4 \cdot 3^{n-1} = 8748$, so $3^{n-1} = 8748 \div 4 = 2187$. Powers of 3: 3, 9, 27, 81, 243, 729, 2187, so $2187 = 3^7$. Then $n - 1 = 7$ and $n = 8$.
 
 Check by continuing: $108 \to 324 \to 972 \to 2916 \to 8748$ is terms 5, 6, 7, 8. ✓
@@ -193,7 +193,7 @@ If you chose A, you stopped at $n - 1 = 7$. If you chose C, you added an extra s
 - **C.** $24$
 - **D.** $18$
 answer: $19$
-verify: {"kind":"evaluate","expr":"9*2+1"}
+verify: {"kind":"evaluate","expr":"(39 - 1)/2"}
 Visible steps: $4 \to 9$ and $39 \to 79$. Both are "$\times 2, +1$": $4 \times 2 + 1 = 9$ and $39 \times 2 + 1 = 79$. Fill in: $9 \times 2 + 1 = 19$. Check the far side: $19 \times 2 + 1 = 39$ ✓.
 
 If you chose A, you assumed a steady $+5$, but then $14 \to 39$ is $+25$. If you chose C, you took the number halfway between 9 and 39. If you chose D, you doubled 9 and forgot the $+1$; then $18 \times 2 + 1 = 37$, not 39.
@@ -205,7 +205,7 @@ If you chose A, you assumed a steady $+5$, but then $14 \to 39$ is $+25$. If you
 - **C.** $143$
 - **D.** $145$
 answer: $148$
-verify: {"kind":"evaluate","expr":"3+29*5"}
+verify: {"kind":"evaluate","expr":"23 + (30 - 5)*(58 - 23)/(12 - 5)"}
 From term 5 to term 12 is 7 steps: $7d = 58 - 23 = 35$, so $d = 5$. Walk back 4 steps: $a_1 = 23 - 4 \times 5 = 3$. Then $a_{30} = 3 + 29 \times 5 = 3 + 145 = 148$.
 
 Check: $a_{12} = 3 + 11 \times 5 = 58$. ✓

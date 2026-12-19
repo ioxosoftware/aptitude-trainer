@@ -68,7 +68,7 @@ window: -10..10, -10..10
 
 :::try A line has slope $-3$ and passes through $(-1, 6)$. Write it in slope-intercept form.
 answer: $y = -3x + 3$
-verify: {"kind":"equivalent","expr":"-3x + 3"}
+verify: {"kind":"equivalent","expr":"-3(x - (-1)) + 6"}
 Point-slope: $y - 6 = -3(x - (-1)) = -3(x + 1)$. Distribute: $y - 6 = -3x - 3$. Add 6: $y = -3x + 3$. Check: $-3(-1) + 3 = 3 + 3 = 6$. ✓
 :::
 
@@ -104,7 +104,7 @@ A vertical line can't be written as $y = mx + b$, because its slope is undefined
 
 :::try Find the equation of the line through $(1, -4)$ and $(5, 4)$ in slope-intercept form.
 answer: $y = 2x - 6$
-verify: {"kind":"equivalent","expr":"2x - 6"}
+verify: {"kind":"equivalent","expr":"(4 - (-4))/(5 - 1)*(x - 1) + (-4)"}
 Slope: $\frac{4 - (-4)}{5 - 1} = \frac{8}{4} = 2$. Use $(1, -4)$: $y + 4 = 2(x - 1) = 2x - 2$. Subtract 4: $y = 2x - 6$. Check the other point: $2(5) - 6 = 4$. ✓
 :::
 
@@ -330,7 +330,7 @@ Run: $11 - (-1) = 12$. Rise: $3 - (-2) = 5$. $d = \sqrt{144 + 25} = \sqrt{169} =
 
 :::try What is the distance between $(2, 1)$ and $(5, 4)$? Simplify the square root.
 answer: $3\sqrt{2}$
-verify: {"kind":"evaluate","expr":"sqrt(18)"}
+verify: {"kind":"evaluate","expr":"sqrt((5 - 2)^2 + (4 - 1)^2)"}
 Run 3, rise 3. $d = \sqrt{9 + 9} = \sqrt{18} = \sqrt{9 \times 2} = 3\sqrt{2}$.
 :::
 
@@ -351,7 +351,7 @@ These combine two or three steps. Write each step down, and check your final lin
 - **C.** $y = -\frac{2}{3}x + 6$
 - **D.** $y = \frac{2}{3}x + 6$
 answer: $y = -\frac{2}{3}x + 2$
-verify: {"kind":"equivalent","expr":"-2x/3 + 2"}
+verify: {"kind":"equivalent","expr":"-(5 - 1)/(8 - 2)*(x - (-3)) + 4"}
 Slope of the given line: $\frac{8 - 2}{5 - 1} = \frac{6}{4} = \frac{3}{2}$. Perpendicular slope: $-\frac{2}{3}$. Point-slope through $(-3, 4)$: $y - 4 = -\frac{2}{3}(x + 3) = -\frac{2}{3}x - 2$, so $y = -\frac{2}{3}x + 2$. Check: $-\frac{2}{3}(-3) + 2 = 2 + 2 = 4$. ✓
 
 If you chose B, you wrote the *parallel* line. If you chose C, you used $(x - 3)$ instead of $(x + 3)$ for the point $x = -3$. If you chose D, you flipped the slope but didn't change its sign.

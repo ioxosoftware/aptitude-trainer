@@ -133,7 +133,7 @@ If you chose A, you didn't divide by 8. If you chose B, you subtracted the equat
 - **C.** $-6$
 - **D.** $3$
 answer: $-6$
-verify: {"kind":"evaluate","expr":"-(3*2)"}
+verify: {"kind":"solveLinear","equation":"4/2 = (-k)/3","variable":"k"}
 Double the second equation to match the $x$ terms: $4x + 6y = 10$. The first is $4x - ky = 6$. For parallel lines the $y$ terms must match: $-k = 6$, so $k = -6$. Then the system says $4x + 6y = 6$ and $4x + 6y = 10$, which can't both be true. ✓
 
 If you chose A, you dropped the minus sign in front of $ky$. If you chose B, you matched $-k$ to the 3 without doubling. If you chose D, you made both slips.
@@ -210,7 +210,7 @@ If you chose B, you counted a point on the dashed boundary. If you chose D, you 
 - **C.** $50$
 - **D.** $200$
 answer: $50$
-verify: {"kind":"system","eqs":["x + y = 300","x - y = 200"],"ask":"y"}
+verify: {"kind":"system","eqs":["x + y = 900/3","x - y = 900/4.5"],"ask":"y"}
 With the wind: $900 \div 3 = 300$ mph. Against: $900 \div 4.5 = 200$ mph. So $p + w = 300$ and $p - w = 200$. Add: $2p = 500$, $p = 250$. Then $w = 300 - 250 = 50$.
 
 If you chose A, you gave the plane's speed. If you chose B, you took the difference of the two rates and didn't halve it. If you chose D, you gave the speed against the wind.
@@ -222,7 +222,7 @@ If you chose A, you gave the plane's speed. If you chose B, you took the differe
 - **C.** $6$
 - **D.** $16$
 answer: $16$
-verify: {"kind":"evaluate","expr":"floor(250/15)"}
+verify: {"kind":"evaluate","expr":"floor((1000 - 25*30)/(40 - 25))"}
 Let $a$ and $b$ be the counts: $a + b \ge 30$ and $40a + 25b \le 1000$. To fit the most type A, buy no more type B than needed: exactly 30 fixtures, so $b = 30 - a$. Then $40a + 25(30 - a) \le 1000$, so $15a + 750 \le 1000$, $15a \le 250$, $a \le 16\frac{2}{3}$. Round **down**: 16. Check: 16 A and 14 B cost $640 + 350 = 990 \le 1000$ ✓; 17 A and 13 B cost $680 + 325 = 1005$ ✗.
 
 If you chose A, you rounded up and went over budget. If you chose B, you ignored the 30-fixture requirement ($1000 \div 40$). If you chose C, you required 30 type B fixtures *plus* the type A ones ($40a + 750 \le 1000$ gives $a \le 6.25$).

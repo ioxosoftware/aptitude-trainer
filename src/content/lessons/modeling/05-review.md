@@ -88,7 +88,7 @@ answer: \$355
 verify: {"kind":"evaluate","expr":"205 + 3*(405-205)/4"}
 Rate: 4 extra hours cost $405 - 205 = 200$ more, so \$50 per hour. Fee: $205 - 3 \times 50 = 55$. Six hours: $55 + 6 \times 50 = 355$.
 
-If you chose B, you doubled the 3-hour price, which charges the fee twice. If you chose C, you left out the fee. If you chose D, you used the fee \$55 as the hourly rate.
+If you chose B, you doubled the 3-hour price, which charges the fee twice. If you chose C, you left out the fee. If you chose D, you multiplied the fee, \$55, by 6 hours as if it were the hourly rate.
 :::
 
 :::try A rectangular slab's width is 3 meters less than its length, and its area is 70 square meters. What is its perimeter, in meters?
@@ -111,7 +111,7 @@ If you chose A, you gave the length. If you chose B, you added length and width 
 - **C.** $2$
 - **D.** $6$
 answer: $3$
-verify: {"kind":"solveLinear","equation":"2x - 1 = 5","variable":"x"}
+verify: {"kind":"solveLinear","equation":"3^(2x-1) = 243"}
 $243 = 3^5$, so $2x - 1 = 5$. Then $2x = 6$ and $x = 3$. Check: $3^5 = 243$. ✓
 
 If you chose B, you gave the exponent $2x - 1$, not $x$. If you chose C, you subtracted 1 instead of adding it ($2x = 4$). If you chose D, you stopped at $2x = 6$.
@@ -137,7 +137,7 @@ If you chose A, you kept the total at 30 ounces ($21 - 18$), forgetting that the
 - **C.** $64$
 - **D.** $3.6$
 answer: $3$
-verify: {"kind":"evaluate","expr":"18/6"}
+verify: {"kind":"solveLinear","equation":"200*2^(18/k) = 12800","variable":"k"}
 Ratio: $12{,}800 \div 200 = 64 = 2^6$, so 6 doublings in 18 hours: $18 \div 6 = 3$ hours each.
 
 If you chose B, you gave the number of doublings. If you chose C, you gave the ratio. If you chose D, you counted only 5 doublings ($200 \to 400 \to 800 \to 1600 \to 3200 \to 6400$ stops one short).
@@ -176,7 +176,7 @@ If you chose A, you gave only the interest. If you chose C, you used 1 year. If 
 - **C.** $2.5$
 - **D.** $204$
 answer: $104$
-verify: {"kind":"evaluate","expr":"-16*2.5^2 + 80*2.5 + 4"}
+verify: {"kind":"evaluate","expr":"-16*(80/32)^2 + 80*(80/32) + 4"}
 The ball is at its starting height, 4 feet, when $-16t^2 + 80t = 0$, that is $-16t(t - 5) = 0$: at $t = 0$ and $t = 5$. The top is halfway, at $t = 2.5$ (or $\frac{80}{32} = 2.5$).
 
 $h(2.5) = -16(6.25) + 80(2.5) + 4 = -100 + 200 + 4 = 104$.
@@ -202,7 +202,7 @@ If you chose A, you added \$600 each year (simple interest). If you chose C, you
 - **C.** $-2$
 - **D.** No solution
 answer: $2$
-verify: {"kind":"solveLinear","equation":"2(x + 1) = 3x","variable":"x"}
+verify: {"kind":"solveLinear","equation":"25^(x+1) / 125^x = 1"}
 $25 = 5^2$ and $125 = 5^3$: $5^{2(x+1)} = 5^{3x}$. So $2x + 2 = 3x$ and $x = 2$.
 
 Check: $25^3 = 15{,}625$ and $125^2 = 15{,}625$. ✓
