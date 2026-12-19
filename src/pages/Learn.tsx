@@ -7,6 +7,7 @@ import type { LessonSummary } from '../content/lessons';
 import { useStore } from '../store/useStore';
 import { ProgressBar, StatusDot } from '../components/Progress';
 import { Card, LinkButton, PageTitle } from '../components/ui';
+import { Badge } from '@/components/ui/badge';
 
 const readCount = (l: LessonSummary, read: Record<string, string>) => l.sections.filter((s) => read[sectionKey(l.id, s.id)]).length;
 
@@ -87,6 +88,7 @@ export default function Learn() {
                       <Link to={`/learn/${l.id}`} className="flex min-h-14 items-center gap-3 rounded-xl px-2 py-2 hover:bg-muted">
                         <StatusDot read={readCount(l, read)} total={l.sections.length} />
                         <span className="flex-1">{l.title}</span>
+                        {l.id.endsWith('-review') && <Badge variant="outline">Review</Badge>}
                         <span className="text-xs text-muted-foreground">{l.minutes} min</span>
                       </Link>
                     </li>
