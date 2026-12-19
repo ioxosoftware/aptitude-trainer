@@ -72,6 +72,8 @@ export interface Passage {
   title: string;
   text: string;
   wordCount: number;
+  /** 3 = harder passage (denser text, more inference); omitted = standard */
+  difficulty?: 1 | 2 | 3;
   questions: ReadingQuestion[];
 }
 

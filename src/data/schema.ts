@@ -55,6 +55,7 @@ export const passageSchema = z.object({
   title: z.string().min(3),
   text: z.string().min(200),
   wordCount: z.number().int().positive(),
+  difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),
   questions: z.array(readingQuestionSchema).min(4),
 }).strict();
 
