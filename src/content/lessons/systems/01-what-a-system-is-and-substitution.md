@@ -3,7 +3,7 @@ id: systems-1
 title: What a system is, and substitution
 unit: systems
 order: 1
-minutes: 12
+minutes: 21
 practice: systems
 ---
 Some problems have two unknowns and give you two facts about them. This lesson shows what it means to solve two equations together, and the first method for doing it.
@@ -67,6 +67,32 @@ The solution is $(4, 12)$. Check: $4 + 12 = 16$. ✓
 answer: $(4, 6)$
 verify: {"kind":"system","eqs":["y = x + 2","3x + y = 18"],"ask":"pair"}
 Replace $y$ with $x + 2$: $3x + x + 2 = 18$. So $4x + 2 = 18$, $4x = 16$, $x = 4$. Then $y = 4 + 2 = 6$.
+:::
+
+When the expression you substitute is being **subtracted**, the minus sign applies to every term of it. Parentheses make that automatic.
+
+:::example Solve $y = 5 - 3x$ and $4x - 2y = 10$
+Replace $y$ with $(5 - 3x)$ in the second equation, keeping the parentheses:
+
+$$4x - 2(5 - 3x) = 10$$
+
+Distribute the $-2$ to both terms. Note that $-2 \times -3x = +6x$:
+
+$$4x - 10 + 6x = 10$$
+
+Combine like terms:
+
+$$10x - 10 = 10$$
+
+$$10x = 20$$
+
+$$x = 2$$
+
+Put $x = 2$ into $y = 5 - 3x$:
+
+$$y = 5 - 6 = -1$$
+
+The solution is $(2, -1)$. Check: $4(2) - 2(-1) = 8 + 2 = 10$. ✓
 :::
 
 > **Trap:** Substitute into the **other** equation. Putting $y = x + 2$ back into itself just gives $x + 2 = x + 2$, which tells you nothing.
@@ -136,6 +162,64 @@ Set equal: $5x + 1 = 2x + 10$. So $3x = 9$ and $x = 3$. Then $y = 5(3) + 1 = 16$
 :::
 
 > **Trap:** Many questions ask for only one of the two values. Finding $x = 3$ and stopping would pick a wrong choice. Reread what the question asks for.
+
+## Common mistakes
+- **Leaving out the parentheses.** With $x = y + 5$ put into $2x + y = 4$: wrong $2y + 5 + y = 4$. Right: $2(y + 5) + y = 4$, which is $3y + 10 = 4$.
+- **Subtracting only the first term.** With $y = 2x + 7$ put into $3x - y = 8$: wrong $3x - 2x + 7 = 8$. Right: $3x - (2x + 7) = 8$, which is $3x - 2x - 7 = 8$, so $x = 15$.
+- **Substituting back into the same equation.** It gives something like $x + 2 = x + 2$, which is always true and tells you nothing.
+- **Stopping halfway.** Finding $x$ is only half the job. If the question asks for $y$ or for $x + y$, finish.
+- **Writing the pair backwards.** If $x = 3$ and $y = -2$, the pair is $(3, -2)$, not $(-2, 3)$. The $x$ value always comes first.
+
+## Test-level practice
+Each wrong choice comes from a real slip. When the choices are ordered pairs, remember you can also test each one in **both** equations.
+
+:::try If $y = 3x - 7$ and $2x - 3y = 7$, what is the value of $y$?
+- **A.** $1$
+- **B.** $2$
+- **C.** $-19$
+- **D.** $-1$
+answer: $-1$
+verify: {"kind":"system","eqs":["y = 3x - 7","2x - 3y = 7"],"ask":"y"}
+Substitute with parentheses: $2x - 3(3x - 7) = 7$. Distribute: $2x - 9x + 21 = 7$. Combine: $-7x + 21 = 7$, so $-7x = -14$ and $x = 2$. Then $y = 3(2) - 7 = -1$. Check: $2(2) - 3(-1) = 4 + 3 = 7$. ✓
+
+If you chose B, you gave $x$ instead of $y$. If you chose C, you wrote $-3(3x - 7)$ as $-9x - 21$, which leads to $x = -4$ and $y = -19$.
+:::
+
+:::try Which ordered pair $(x, y)$ solves the system $4x - 3y = 10$ and $x + 2y = -3$?
+- **A.** $(4, 2)$
+- **B.** $(-2, 1)$
+- **C.** $(1, -2)$
+- **D.** $(-5, 1)$
+answer: $(1, -2)$
+verify: {"kind":"system","eqs":["4x - 3y = 10","x + 2y = -3"],"ask":"pair"}
+From the second equation, $x = -3 - 2y$. Substitute: $4(-3 - 2y) - 3y = 10$, so $-12 - 8y - 3y = 10$, $-11y = 22$, $y = -2$. Then $x = -3 - 2(-2) = 1$. Check: $4 - 3(-2) = 10$ ✓ and $1 + 2(-2) = -3$ ✓.
+
+Testing choices works too: A works in the first equation ($16 - 6 = 10$) but not the second ($4 + 4 = 8$). D works in the second ($-5 + 2 = -3$) but not the first. B is the answer with $x$ and $y$ swapped.
+:::
+
+:::try If $y = \frac{x}{2} + 1$ and $y = \frac{3x}{4} - 2$, what is the value of $y$?
+- **A.** $12$
+- **B.** $7$
+- **C.** $4$
+- **D.** $-5$
+answer: $7$
+verify: {"kind":"system","eqs":["y = x/2 + 1","y = 3x/4 - 2"],"ask":"y"}
+Both equal $y$, so set them equal: $\frac{x}{2} + 1 = \frac{3x}{4} - 2$. Multiply every term by 4: $2x + 4 = 3x - 8$. Subtract $2x$ and add 8: $12 = x$. Then $y = \frac{12}{2} + 1 = 7$. Check in the other: $\frac{36}{4} - 2 = 9 - 2 = 7$. ✓
+
+If you chose A, you gave $x$. If you chose C, you multiplied the 1 by 4 but forgot the 2 ($2x + 4 = 3x - 2$ gives $x = 6$). If you chose D, you made a sign slip and got $x = -12$.
+:::
+
+:::try Phone plan A costs \$30 a month plus \$0.10 per text. Plan B costs \$18 a month plus \$0.25 per text. At the number of texts where the plans cost the same, what is that monthly cost?
+- **A.** \$42
+- **B.** \$80
+- **C.** \$38
+- **D.** \$50
+answer: $38$
+verify: {"kind":"system","eqs":["y = 30 + 0.1x","y = 18 + 0.25x"],"ask":"y"}
+Let $t$ = texts. Set the costs equal: $30 + 0.10t = 18 + 0.25t$. Multiply every term by 100: $3000 + 10t = 1800 + 25t$. Subtract $10t$ and 1800: $1200 = 15t$, so $t = 80$ texts. The cost is $30 + 0.10(80) = 30 + 8 = 38$ dollars. Check plan B: $18 + 0.25(80) = 18 + 20 = 38$. ✓
+
+If you chose B, you answered the number of texts, not the cost. If you chose D, you mixed plan A's monthly fee with plan B's text rate: $30 + 0.25(80)$. If you chose A, you used the difference in rates, $30 + 0.15(80)$. Use one plan's whole formula.
+:::
 
 ## Key takeaways
 - The solution of a system is the one pair $(x, y)$ that works in **both** equations.

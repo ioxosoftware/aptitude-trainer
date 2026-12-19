@@ -3,7 +3,7 @@ id: linear-4
 title: Slope and equations of lines
 unit: linear
 order: 4
-minutes: 15
+minutes: 24
 practice: linear
 ---
 A linear equation with two variables draws a straight line. The test asks you to find slopes, write the equation of a line, and spot parallel and perpendicular lines, all by hand.
@@ -81,6 +81,22 @@ The line is $y = 3x - 1$.
 
 If you are given two points, find the slope first, then use either point to find $b$.
 
+:::example Find the equation of the line through $(-3, 5)$ and $(3, 1)$
+Slope: change in $y$ is $1 - 5 = -4$; change in $x$ is $3 - (-3) = 6$.
+
+$$m = \frac{-4}{6} = -\frac{2}{3}$$
+
+Put the point $(3, 1)$ into $y = -\frac{2}{3}x + b$. Choosing the point whose $x$ is a multiple of 3 keeps the arithmetic whole:
+
+$$1 = -\frac{2}{3}(3) + b$$
+
+$$1 = -2 + b$$
+
+$$b = 3$$
+
+The line is $y = -\frac{2}{3}x + 3$. Check with the other point: $-\frac{2}{3}(-3) + 3 = 2 + 3 = 5$. ✓
+:::
+
 :::try Which equation describes the line through $(1, 5)$ and $(3, 9)$?
 answer: $y = 2x + 3$
 verify: {"kind":"equivalent","expr":"2x + 3"}
@@ -88,6 +104,8 @@ Slope: $\frac{9 - 5}{3 - 1} = \frac{4}{2} = 2$. Use $(1, 5)$: $5 = 2(1) + b$, so
 :::
 
 > **Tip:** On multiple choice, you can skip the algebra: plug both points into each answer choice. The right line works for both points.
+
+The **$x$-intercept** is where the line crosses the horizontal axis. Every point on that axis has $y = 0$, so set $y = 0$ and solve for $x$. For $y = 2x - 6$: $0 = 2x - 6$, so $x = 3$. The line crosses the $x$-axis at $(3, 0)$. Don't mix it up with the $y$-intercept, $-6$.
 
 ## Standard form to slope
 Lines are often written in **standard form**, $Ax + By = C$, such as $3x - 4y = 12$. To read the slope, solve for $y$ so the equation looks like $y = mx + b$.
@@ -104,7 +122,7 @@ $$y = \frac{3}{4}x - 3$$
 The slope is $\frac{3}{4}$. (The $y$-intercept is $-3$.)
 :::
 
-> **Tip:** Shortcut for $Ax + By = C$: the slope is $-\frac{A}{B}$. For $3x - 4y = 12$, that is $-\frac{3}{-4} = \frac{3}{4}$. Use it to save time, but know where it comes from.
+> **Tip:** Shortcut for $Ax + By = C$ (with $B$ not zero): the slope is $-\frac{A}{B}$. For $3x - 4y = 12$, that is $-\frac{3}{-4} = \frac{3}{4}$. Use it to save time, but know where it comes from.
 
 :::try What is the slope of the line $2x + 5y = 10$?
 answer: $-\frac{2}{5}$
@@ -122,6 +140,8 @@ Subtract $2x$: $5y = -2x + 10$. Divide by 5: $y = -\frac{2}{5}x + 2$. The slope 
 | $2$ | $2$ | $-\frac{1}{2}$ |
 | $\frac{2}{3}$ | $\frac{2}{3}$ | $-\frac{3}{2}$ |
 | $-4$ | $-4$ | $\frac{1}{4}$ |
+
+One exception: a horizontal line (slope 0) and a vertical line (undefined slope) are perpendicular, but their slopes can't be multiplied. So $y = 3$ is perpendicular to $x = -1$.
 
 :::example Find the line parallel to $3x + y = 4$ that passes through $(2, 1)$
 First get the slope. Solve for $y$: $y = -3x + 4$, so the slope is $-3$.
@@ -145,9 +165,67 @@ verify: {"kind":"evaluate","expr":"-1/2"}
 Solve for $y$: $-2y = -4x + 6$, so $y = 2x - 3$. The slope is 2. Flip it to $\frac{1}{2}$ and change the sign: $-\frac{1}{2}$.
 :::
 
+## Common mistakes
+- **Mixing the order of the points.** Through $(1, 2)$ and $(4, 11)$: wrong $\frac{11 - 2}{1 - 4} = -3$. Right: $\frac{11 - 2}{4 - 1} = 3$. Top and bottom must start from the same point.
+- **Putting run over rise.** Wrong: $\frac{x_2 - x_1}{y_2 - y_1}$. Right: change in $y$ on top. Memory hook: you rise up before you run along.
+- **Reading the slope from standard form without solving for $y$.** For $2x + 5y = 10$, the slope is not 2. Solve for $y$: $y = -\frac{2}{5}x + 2$, so the slope is $-\frac{2}{5}$.
+- **Doing half of the perpendicular rule.** Perpendicular to slope $\frac{3}{4}$: wrong $\frac{4}{3}$ (flipped only) or $-\frac{3}{4}$ (sign only). Right: $-\frac{4}{3}$.
+- **Confusing zero and undefined slope.** $y = 5$ is flat, slope 0. $x = 5$ is vertical, slope undefined (the run is 0, and you can't divide by 0).
+
+## Test-level practice
+These combine two or three steps, the way the hardest line questions do. Write each step down.
+
+:::try Which equation describes the line perpendicular to $2x + 3y = 6$ that passes through $(4, 1)$?
+- **A.** $y = -\frac{2}{3}x + \frac{11}{3}$
+- **B.** $y = \frac{3}{2}x - 5$
+- **C.** $y = -\frac{3}{2}x + 7$
+- **D.** $y = \frac{2}{3}x - \frac{5}{3}$
+answer: $y = \frac{3}{2}x - 5$
+verify: {"kind":"equivalent","expr":"1.5x - 5"}
+Solve the given line for $y$: $3y = -2x + 6$, so $y = -\frac{2}{3}x + 2$ and its slope is $-\frac{2}{3}$. Perpendicular slope: flip and change sign, $\frac{3}{2}$. Put in $(4, 1)$: $1 = \frac{3}{2}(4) + b = 6 + b$, so $b = -5$. The line is $y = \frac{3}{2}x - 5$.
+
+If you chose A, you found the *parallel* line. If you chose C, you flipped the fraction but kept the negative sign. If you chose D, you changed the sign but didn't flip.
+:::
+
+:::try A line passes through $(1, -1)$ and $(3, 5)$. Where does it cross the $x$-axis?
+- **A.** $x = -\frac{4}{3}$
+- **B.** $x = -4$
+- **C.** $x = 3$
+- **D.** $x = \frac{4}{3}$
+answer: $x = \frac{4}{3}$
+verify: {"kind":"solveLinear","equation":"(5 - (-1))/(3 - 1) * (x - 1) + (-1) = 0"}
+Slope: $\frac{5 - (-1)}{3 - 1} = \frac{6}{2} = 3$. Use $(1, -1)$: $-1 = 3(1) + b$, so $b = -4$ and the line is $y = 3x - 4$. On the $x$-axis $y = 0$: $0 = 3x - 4$, so $x = \frac{4}{3}$.
+
+If you chose B, you gave the $y$-intercept, $-4$. If you chose A, you made a sign slip solving $0 = 3x - 4$. If you chose C, you gave the slope.
+:::
+
+:::try A line through $(-2, 3)$ and $(6, k)$ has slope $\frac{3}{4}$. What is $k$?
+- **A.** $-3$
+- **B.** $6$
+- **C.** $9$
+- **D.** $3$
+answer: $9$
+verify: {"kind":"solveLinear","equation":"(k - 3)/(6 - (-2)) = 3/4","variable":"k"}
+Slope formula: $\frac{k - 3}{6 - (-2)} = \frac{k - 3}{8}$. Set it equal to $\frac{3}{4}$: $\frac{k - 3}{8} = \frac{3}{4}$. Multiply both sides by 8: $k - 3 = 6$, so $k = 9$. Check: $\frac{9 - 3}{8} = \frac{6}{8} = \frac{3}{4}$. ✓
+
+If you chose B, you stopped at $k - 3 = 6$, or you used $6 - 2 = 4$ for the run. If you chose A, you mixed the order of the points ($\frac{k - 3}{-2 - 6}$), getting $k - 3 = -6$. If you chose D, you wrote $k + 3$ on top.
+:::
+
+:::try Line $\ell$ has equation $5x - 2y = 10$. What is the $y$-intercept of the line parallel to $\ell$ that passes through $(2, -1)$?
+- **A.** $-6$
+- **B.** $-5$
+- **C.** $4$
+- **D.** $-\frac{9}{5}$
+answer: $-6$
+verify: {"kind":"evaluate","expr":"-1 - (5/2)*2"}
+Solve for $y$: $-2y = -5x + 10$, so $y = \frac{5}{2}x - 5$ and the slope is $\frac{5}{2}$. The parallel line has the same slope: $-1 = \frac{5}{2}(2) + b = 5 + b$, so $b = -6$.
+
+If you chose B, you gave the $y$-intercept of $\ell$ itself, not of the new line. If you chose C, you used slope $-\frac{5}{2}$ (the $-\frac{A}{B}$ shortcut with a sign slip). If you chose D, you flipped the slope to $\frac{2}{5}$ (run over rise).
+:::
+
 ## Key takeaways
 - Slope is rise over run: $m = \frac{y_2 - y_1}{x_2 - x_1}$. Keep the points in the same order on top and bottom.
 - In $y = mx + b$, $m$ is the slope and $b$ is where the line crosses the $y$-axis.
-- To find $b$, plug a point into $y = mx + b$ and solve.
+- To find $b$, plug a point into $y = mx + b$ and solve. To find the $x$-intercept, set $y = 0$.
 - To get the slope from $Ax + By = C$, solve for $y$ (or use $-\frac{A}{B}$).
 - Parallel lines: same slope. Perpendicular lines: flip the fraction and change the sign.

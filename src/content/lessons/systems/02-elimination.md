@@ -3,7 +3,7 @@ id: systems-2
 title: Elimination
 unit: systems
 order: 2
-minutes: 15
+minutes: 23
 practice: systems
 ---
 Elimination is the second way to solve a system, and it is usually faster when both equations look like $ax + by = c$. You combine the two equations so that one letter cancels out.
@@ -149,8 +149,76 @@ So $k = 6$.
 
 :::try For what value of $k$ does the system $2x - y = 3$ and $6x + ky = 5$ have no solution?
 answer: $-3$
-verify: {"kind":"evaluate","expr":"-3"}
+verify: {"kind":"evaluate","expr":"(-1) * 6/2"}
 Multiply the first equation by 3: $6x - 3y = 9$. If $k = -3$, the second equation is $6x - 3y = 5$, which contradicts $6x - 3y = 9$. So $k = -3$.
+:::
+
+For **infinitely many** solutions, the right sides must follow the same multiple too.
+
+:::example For what values of $a$ and $c$ does the system $2x + 5y = 3$ and $ax + 15y = c$ have infinitely many solutions?
+The $y$ coefficient went from 5 to 15, so the multiple is 3. Multiply the whole first equation by 3:
+
+$$6x + 15y = 9$$
+
+The second equation must be exactly this, so $a = 6$ and $c = 9$. (With $a = 6$ but any other $c$, there would be no solution.)
+:::
+
+## Common mistakes
+- **Not subtracting every term.** $(3x + 4y = 18)$ minus $(3x - y = 3)$: wrong $3y = 15$. Right: $4y - (-y) = 5y$, so $5y = 15$ and $y = 3$.
+- **Multiplying only the left side.** Doubling $x + 3y = 7$: wrong $2x + 6y = 7$. Right: $2x + 6y = 14$. The right side gets multiplied too.
+- **Adding when the coefficients match.** With $3x$ in both equations, adding gives $6x$, which doesn't cancel. Matching signs: subtract. Opposite signs: add.
+- **Answering with the wrong letter.** After eliminating $x$ you find $y$ first. If the question asked for $x$, you still have one step left.
+- **Mixing up the special cases.** Same left side, *different* right sides: no solution. Same left side, *same* right side: infinitely many.
+
+## Test-level practice
+These are at or slightly above the hardest system questions on the test. Decide first which letter is easier to eliminate.
+
+:::try If $4x - 3y = -1$ and $6x + 5y = 27$, what is the value of $x$?
+- **A.** $-2$
+- **B.** $3$
+- **C.** $2$
+- **D.** $5$
+answer: $2$
+verify: {"kind":"system","eqs":["4x - 3y = -1","6x + 5y = 27"],"ask":"x"}
+Eliminate $x$: 4 and 6 both go into 12. Multiply the first by 3 and the second by 2: $12x - 9y = -3$ and $12x + 10y = 54$. Subtract the first from the second: $10y - (-9y) = 54 - (-3)$, so $19y = 57$ and $y = 3$. Then $4x - 9 = -1$, so $4x = 8$ and $x = 2$. Check: $6(2) + 5(3) = 12 + 15 = 27$. ✓
+
+If you chose B, you gave $y$. The question asked for $x$.
+:::
+
+:::try If $\frac{x}{4} - \frac{y}{3} = 1$ and $2x + y = 30$, what is the value of $y$?
+- **A.** $8$
+- **B.** $6$
+- **C.** $12$
+- **D.** $11$
+answer: $6$
+verify: {"kind":"system","eqs":["x/4 - y/3 = 1","2x + y = 30"],"ask":"y"}
+Clear the fractions: multiply every term of the first equation by 12, including the 1: $3x - 4y = 12$. Multiply the second by 4: $8x + 4y = 120$. Add: $11x = 132$, so $x = 12$. Then $2(12) + y = 30$, so $y = 6$. Check: $\frac{12}{4} - \frac{6}{3} = 3 - 2 = 1$. ✓
+
+If you chose A or D, you forgot to multiply the right side by 12 ($3x - 4y = 1$ gives $x = 11$, $y = 8$). If you chose C, you gave $x$.
+:::
+
+:::try If $5x + 3y = 29$ and $3x + 5y = 19$, what is the value of $x - y$?
+- **A.** $2$
+- **B.** $6$
+- **C.** $10$
+- **D.** $5$
+answer: $5$
+verify: {"kind":"evaluate","expr":"(29 - 19)/(5 - 3)"}
+The coefficients are swapped, so subtract the second equation from the first: $(5x - 3x) + (3y - 5y) = 29 - 19$, which is $2x - 2y = 10$. Divide by 2: $x - y = 5$. (Solving fully gives $x = 5.5$ and $y = 0.5$, and $5.5 - 0.5 = 5$. ✓ The shortcut skipped the fractions.)
+
+If you chose B, you added the equations, which gives $x + y = 6$. If you chose C, you forgot to divide by 2.
+:::
+
+:::try The system $2x + by = 8$ and $6x + 9y = c$ has infinitely many solutions. What is $b + c$?
+- **A.** $27$
+- **B.** $11$
+- **C.** $24$
+- **D.** $33$
+answer: $27$
+verify: {"kind":"evaluate","expr":"9/3 + 8*3"}
+The $x$ coefficient went from 2 to 6, so the second equation must be the first times 3: $6x + 3by = 24$. Match it to $6x + 9y = c$: $3b = 9$, so $b = 3$, and $c = 24$. Then $b + c = 27$.
+
+If you chose B, you didn't multiply the 8 by 3 ($c = 8$). If you chose D, you set $b = 9$ without dividing by 3. If you chose C, you gave $c$ alone.
 :::
 
 ## Key takeaways

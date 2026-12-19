@@ -3,39 +3,12 @@ id: functions-4
 title: Absolute value functions
 unit: functions
 order: 4
-minutes: 17
+minutes: 13
 practice: functions
 ---
-Absolute value turns up in function questions like "If $f(x) = |2x - 9|$, what is $f(3)$?" It is simple once you know what the bars mean, and the test uses it to set sign traps.
+This lesson treats absolute value as a **function**: evaluating it, its V-shaped graph and its range. What $|x|$ means and how to solve equations and inequalities like $|x - 4| = 9$ are taught in **Linear equations & inequalities → Absolute value equations and inequalities**; read that lesson first.
 
-## What absolute value means
-The **absolute value** of a number is its distance from 0 on the number line. It is written with two straight bars: $|{-5}|$ is read "the absolute value of $-5$."
-
-A distance can never be negative, so absolute value never gives a negative answer:
-
-$$|5| = 5, \quad |-5| = 5, \quad |0| = 0$$
-
-The rule in plain words: if the number inside is positive or 0, leave it alone. If it is negative, drop the minus sign.
-
-> **Trap:** A minus sign **outside** the bars stays. $-|-3|$ means "take $|-3| = 3$, then make it negative," so $-|-3| = -3$.
-
-:::example Find $|-7| + |3|$ and $|3 - 8|$
-First: $|-7| = 7$ and $|3| = 3$, so the sum is $7 + 3 = 10$.
-
-Second: the bars work like parentheses, so do the inside first:
-
-$$3 - 8 = -5$$
-
-Then take the absolute value:
-
-$$|-5| = 5$$
-:::
-
-:::try What is $|-12| - |4|$?
-answer: $8$
-verify: {"kind":"evaluate","expr":"abs(-12)-abs(4)"}
-$|-12| = 12$ and $|4| = 4$, so $12 - 4 = 8$.
-:::
+> **Quick reminder:** $|a|$ is the distance of $a$ from 0, so it is never negative: $|-7| = 7$, $|3| = 3$, $|0| = 0$.
 
 ## Evaluating absolute value functions
 To evaluate a function with bars, plug in as usual, then:
@@ -73,57 +46,6 @@ Inside: $5 - 3(4) = 5 - 12 = -7$. Absolute value: $|-7| = 7$. Outside: $7 + 2 = 
 answer: $2$
 verify: {"kind":"evaluate","expr":"6-abs(x+1)","vars":{"x":-5}}
 Inside: $-5 + 1 = -4$. Absolute value: $|-4| = 4$. Outside: $6 - 4 = 2$. The minus in front of the bars is applied **after** the absolute value.
-:::
-
-## Solving absolute value equations
-$|x| = 6$ asks: which numbers are 6 away from 0? There are two: $x = 6$ and $x = -6$.
-
-The same idea works for any expression inside the bars. To solve $|\text{stuff}| = k$:
-1. **Isolate** the absolute value first, so it is alone on one side.
-2. If $k$ is positive, **split** into two equations: $\text{stuff} = k$ and $\text{stuff} = -k$.
-3. Solve each equation and check both answers.
-
-Two special cases: if $k = 0$, there is only one equation, $\text{stuff} = 0$. If $k$ is negative, there is **no solution**, because an absolute value is never negative.
-
-:::example Solve $|2x - 3| = 7$
-Split into two equations.
-
-Case 1:
-
-$$2x - 3 = 7, \quad 2x = 10, \quad x = 5$$
-
-Case 2:
-
-$$2x - 3 = -7, \quad 2x = -4, \quad x = -2$$
-
-Check: $|2(5) - 3| = |7| = 7$ and $|2(-2) - 3| = |-7| = 7$. Both work: $x = 5$ and $x = -2$.
-:::
-
-:::example Solve $3|x + 2| - 4 = 11$
-Isolate the absolute value first. Add 4:
-
-$$3|x + 2| = 15$$
-
-Divide by 3:
-
-$$|x + 2| = 5$$
-
-Now split:
-
-$$x + 2 = 5 \text{ gives } x = 3, \qquad x + 2 = -5 \text{ gives } x = -7$$
-
-Check: $3|5| - 4 = 11$ and $3|-5| - 4 = 11$. Both work.
-:::
-
-:::try What are the solutions of $|x - 4| = 9$?
-answer: $x = 13$ and $x = -5$
-verify: {"kind":"quadraticRoots","a":1,"b":-8,"c":-65}
-$x - 4 = 9$ gives $x = 13$. $x - 4 = -9$ gives $x = -5$. Check: $|13 - 4| = 9$ and $|-5 - 4| = |-9| = 9$.
-:::
-
-:::try How many solutions does $|3x + 1| + 5 = 2$ have?
-answer: None
-Isolate: subtract 5 to get $|3x + 1| = -3$. An absolute value can never be negative, so there is no solution.
 :::
 
 ## The V-shaped graph and range

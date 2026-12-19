@@ -3,7 +3,7 @@ id: linear-1
 title: Solving linear equations
 unit: linear
 order: 1
-minutes: 14
+minutes: 22
 practice: linear
 ---
 Solving equations is the single most-used skill on the math section. Almost every other topic, from word problems to systems to functions, ends with "now solve this equation."
@@ -157,7 +157,7 @@ verify: {"kind":"solveLinear","equation":"(x + 2)/5 = (x - 1)/3"}
 Multiply both sides by 15: $3(x + 2) = 5(x - 1)$. Distribute: $3x + 6 = 5x - 5$. Subtract $3x$ and add 5: $11 = 2x$. Divide by 2: $x = \frac{11}{2}$, which is $5.5$.
 :::
 
-> **Tip:** Decimals work the same way. In $0.4x - 1.2 = 0.1x + 0.3$, multiply every term by 10 to get $4x - 12 = x + 3$, so $3x = 15$ and $x = 5$.
+> **Tip:** Decimals work the same way. In $0.4x - 1.2 = 0.1x + 0.3$, multiply every term by 10 to get $4x - 12 = x + 3$, so $3x = 15$ and $x = 5$. Multiply by 10 when the most decimal places in any number is one, and by 100 when it is two (as in $0.05x$).
 
 ## Solving a formula for one letter
 Some questions give a formula and ask you to "solve for" one of its letters. The method is exactly the same: treat every other letter as if it were a number, and undo operations until the letter you want is alone.
@@ -179,6 +179,80 @@ Subtract $b$ from both sides: $y - b = mx$. Divide both sides by $m$: $x = \frac
 :::
 
 > **Trap:** Answer choices like $x = \frac{y}{m} - b$ look close but are wrong. The $b$ must be subtracted *before* you divide, so it ends up inside the fraction.
+
+When the formula has a fraction in it, clear the fraction first, just as you would in an ordinary equation.
+
+:::example Solve $V = \frac{1}{3}Bh$ for $h$
+The $\frac{1}{3}$ is a fraction, so multiply both sides by 3 to clear it:
+
+$$3V = Bh$$
+
+Now $h$ is multiplied by $B$. Divide both sides by $B$:
+
+$$h = \frac{3V}{B}$$
+
+Check with numbers: if $B = 6$ and $h = 5$, then $V = \frac{1}{3}(6)(5) = 10$. The formula gives $h = \frac{3 \cdot 10}{6} = 5$. ✓
+:::
+
+## Common mistakes
+These are the slips that turn a right method into a wrong answer. Each one has a matching trap answer on the test.
+
+- **Distributing to the first term only.** Wrong: $-3(x - 4) = -3x - 4$. Right: $-3(x - 4) = -3x + 12$, because $-3 \times -4 = +12$.
+- **Dropping the minus in front of a fraction.** Wrong: $-\frac{x + 2}{3}$ cleared to $-x + 2$. Right: $-(x + 2) = -x - 2$. The minus applies to the whole numerator.
+- **Clearing fractions on some terms only.** For $\frac{x}{2} + 3 = 5$, wrong: multiply by 2 to get $x + 3 = 10$. Right: $x + 6 = 10$, so $x = 4$. The 3 must be multiplied too.
+- **Dividing only one term.** For $2x + 6 = 10$, wrong: divide by 2 to get $x + 6 = 5$. Right: subtract 6 first ($2x = 4$, $x = 2$), or divide *every* term ($x + 3 = 5$, $x = 2$).
+- **Losing the sign on $-x$.** For $5 - x = 2$, wrong: $x = -3$. Right: subtract 5 to get $-x = -3$, then multiply by $-1$: $x = 3$. Check: $5 - 3 = 2$. ✓
+
+## Test-level practice
+These are as hard as the hardest equation questions on the test, or a bit harder. Work each one on paper before you look at the answer, then read why the wrong choices are wrong.
+
+:::try Solve $3(x - 4) - 2(x + 1) = 5 - (x - 3)$
+- **A.** $8$
+- **B.** $9$
+- **C.** $11$
+- **D.** $7$
+answer: $11$
+verify: {"kind":"solveLinear","equation":"3(x - 4) - 2(x + 1) = 5 - (x - 3)"}
+Left side: $3x - 12 - 2x - 2 = x - 14$. Right side: $5 - x + 3 = 8 - x$. So $x - 14 = 8 - x$. Add $x$ and 14 to both sides: $2x = 22$, so $x = 11$. Check: left $3(7) - 2(12) = 21 - 24 = -3$; right $5 - 8 = -3$. ✓
+
+If you chose B, you wrote $-2(x + 1)$ as $-2x + 2$. If you chose A, you wrote $-(x - 3)$ as $-x - 3$. If you chose D, you distributed the 3 to the $x$ only ($3x - 4$).
+:::
+
+:::try Solve $\frac{2x + 1}{3} - \frac{x - 2}{4} = 2$
+- **A.** $5$
+- **B.** $\frac{26}{5}$
+- **C.** $-\frac{8}{5}$
+- **D.** $\frac{14}{5}$
+answer: $\frac{14}{5}$
+verify: {"kind":"solveLinear","equation":"(2x + 1)/3 - (x - 2)/4 = 2"}
+The LCD of 3 and 4 is 12. Multiply every term by 12, keeping each numerator in parentheses: $4(2x + 1) - 3(x - 2) = 24$. Distribute: $8x + 4 - 3x + 6 = 24$. Combine: $5x + 10 = 24$. So $5x = 14$ and $x = \frac{14}{5}$.
+
+If you chose B, you wrote $-3(x - 2)$ as $-3x - 6$; the minus in front of the fraction applies to the whole numerator. If you chose C, you forgot to multiply the right side by 12 ($5x + 10 = 2$). If you chose A, you multiplied only the first term of each numerator and left off the parentheses: $8x + 1 - 3x - 2 = 24$ gives $5x = 25$.
+:::
+
+:::try The formula $F = \frac{9}{5}C + 32$ converts Celsius to Fahrenheit. Which equation is solved for $C$?
+- **A.** $C = \frac{5}{9}F - 32$
+- **B.** $C = \frac{5(F - 32)}{9}$
+- **C.** $C = \frac{9(F - 32)}{5}$
+- **D.** $C = \frac{5F - 32}{9}$
+answer: $C = \frac{5(F - 32)}{9}$
+verify: {"kind":"equivalent","expr":"5(F - 32)/9"}
+Undo the adding first: $F - 32 = \frac{9}{5}C$. Then undo "times $\frac{9}{5}$" by multiplying both sides by its reciprocal $\frac{5}{9}$: $C = \frac{5}{9}(F - 32) = \frac{5(F - 32)}{9}$. Check: water boils at $F = 212$, and $\frac{5(180)}{9} = 100$. ✓
+
+If you chose A, you divided before subtracting, so the 32 ended up outside. If you chose C, you multiplied by $\frac{9}{5}$ instead of its reciprocal. If you chose D, you multiplied only the $F$ by 5, not the 32.
+:::
+
+:::try The equation $2(3x - k) = 6x + 8$ has infinitely many solutions. What is the value of $k$?
+- **A.** $4$
+- **B.** $-4$
+- **C.** $-8$
+- **D.** $8$
+answer: $-4$
+verify: {"kind":"solveLinear","equation":"2(3*1 - k) = 6*1 + 8","variable":"k"}
+Distribute: $6x - 2k = 6x + 8$. The $6x$ terms already match, so the equation is true for every $x$ exactly when the numbers match too: $-2k = 8$, so $k = -4$. Check: $2(3x + 4) = 6x + 8$. ✓
+
+If you chose A, you lost the minus sign: it is $-2k = 8$, not $2k = 8$. If you chose C, you distributed the 2 to the $3x$ only, getting $-k = 8$. If you chose D, you made both slips.
+:::
 
 ## Key takeaways
 - Do the same thing to both sides. Undo operations in reverse: adding and subtracting first, then multiplying and dividing.

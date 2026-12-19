@@ -3,7 +3,7 @@ id: systems-3
 title: Two-unknown word problems
 unit: systems
 order: 3
-minutes: 15
+minutes: 24
 practice: systems
 ---
 Word problems with two unknowns follow a small number of patterns. Once you can write the two equations, the solving is the part you already know.
@@ -28,6 +28,34 @@ Add the equations: $2L = 36$, so $L = 18$. Then $S = 30 - 18 = 12$.
 
 The numbers are 18 and 12. Check: $18 - 12 = 6$. ✓
 :::
+
+Some facts **compare** the unknowns instead of adding them: "5 more than twice," "3 times as many." Translate them word by word into a "letter =" equation, which is ready for substitution. Geometry formulas, such as the **perimeter** of a rectangle (the distance around it, $P = 2L + 2W$), often supply the other equation.
+
+:::example A rectangular concrete pad has a perimeter of 64 feet. Its length is 4 feet less than three times its width. What is the length?
+Let $L$ = length and $W$ = width, in feet.
+
+Perimeter fact:
+
+$$2L + 2W = 64$$
+
+Comparison fact. "Three times the width" is $3W$; "4 less than" that is $3W - 4$:
+
+$$L = 3W - 4$$
+
+Substitute into the perimeter equation, with parentheses:
+
+$$2(3W - 4) + 2W = 64$$
+
+$$6W - 8 + 2W = 64$$
+
+$$8W = 72$$
+
+$$W = 9$$
+
+Then $L = 3(9) - 4 = 23$. The length is 23 feet. Check: $2(23) + 2(9) = 46 + 18 = 64$. ✓
+:::
+
+> **Trap:** The question asked for the length. The width, 9, will be one of the choices.
 
 :::try An apprentice and a journeyman together earn \$70 per hour. The journeyman earns \$16 more per hour than the apprentice. What is the apprentice's hourly rate, in dollars?
 answer: $\$27$
@@ -166,9 +194,68 @@ verify: {"kind":"system","eqs":["x + y = 16","x - y = 12"],"ask":"y"}
 Downstream: $48 \div 3 = 16$ mph. Upstream: $48 \div 4 = 12$ mph. So $b + c = 16$ and $b - c = 12$. Add: $2b = 28$, $b = 14$. Then $c = 16 - 14 = 2$ mph.
 :::
 
+## Common mistakes
+- **Mixing count and value.** For 20 dimes and quarters worth \$3.80: wrong $d + q = 3.80$. Right: $d + q = 20$ (the count) and $10d + 25q = 380$ (the value, in cents).
+- **Reversing a comparison.** "5 more dimes than nickels": wrong $n = d + 5$. Right: $d = n + 5$. Test it: if there are 10 nickels, there are 15 dimes.
+- **Adding percents in a mixture.** Mixing 10% and 40% solutions does not give a 50% solution. The mixture's strength is always *between* the two starting strengths.
+- **Mixing decimals and percents in one equation.** Wrong: $0.10x + 0.40y = 20$ when the mixture is 30 liters of 20%. Right: the pure amount is $0.20 \times 30 = 6$, so $0.10x + 0.40y = 6$.
+- **Using the total trip time for a current problem.** Downstream and upstream speeds come from each leg separately: distance of that leg ÷ time of that leg.
+
+## Test-level practice
+Name both unknowns, write both equations, then solve. The trap choices are the other unknown, a total, or a value from a mistranslated fact.
+
+:::try How many liters of pure water must be added to 15 liters of a 40% acid solution to make a 25% acid solution?
+- **A.** $15$
+- **B.** $6$
+- **C.** $24$
+- **D.** $9$
+answer: $9$
+verify: {"kind":"solveLinear","equation":"0.40*15 = 0.25(15 + w)","variable":"w"}
+Pure water is a 0% solution, so it adds no acid. The acid stays at $0.40 \times 15 = 6$ liters. Let $w$ = liters of water. The new mixture has $15 + w$ liters and must be 25% acid: $0.25(15 + w) = 6$. Multiply by 4: $15 + w = 24$, so $w = 9$. Check: 6 liters of acid in 24 liters is $\frac{6}{24} = 25\%$. ✓
+
+If you chose C, you gave the total volume of the mixture. If you chose B, you gave the liters of acid.
+:::
+
+:::try A jar of quarters and dimes is worth \$6.60. There are three times as many dimes as quarters. How many dimes are in the jar?
+- **A.** $12$
+- **B.** $36$
+- **C.** $48$
+- **D.** $24$
+answer: $36$
+verify: {"kind":"system","eqs":["y = 3x","25x + 10y = 660"],"ask":"y"}
+Let $q$ = quarters and $d$ = dimes. Then $d = 3q$ and, in cents, $25q + 10d = 660$. Substitute: $25q + 30q = 660$, so $55q = 660$ and $q = 12$. Then $d = 36$. Check: $12 \times 25 = 300$ and $36 \times 10 = 360$, total 660 cents. ✓
+
+If you chose A, you gave the quarters. If you chose C, you gave the total number of coins.
+:::
+
+:::try A plane flies 1,200 miles with the wind in 4 hours. The return trip against the wind takes 5 hours. What is the speed of the wind, in miles per hour?
+- **A.** $60$
+- **B.** $270$
+- **C.** $30$
+- **D.** $240$
+answer: $30$
+verify: {"kind":"system","eqs":["x + y = 300","x - y = 240"],"ask":"y"}
+With the wind: $1200 \div 4 = 300$ mph. Against: $1200 \div 5 = 240$ mph. So $p + w = 300$ and $p - w = 240$. Subtract the second from the first: $2w = 60$, so $w = 30$. (The plane's speed is 270 mph.)
+
+If you chose B, you gave the plane's speed. If you chose A, you took the difference of the two speeds without dividing by 2. The difference, 60, is *twice* the wind, because the wind adds 30 one way and takes away 30 the other.
+:::
+
+:::try Four boxes of breakers and three boxes of outlets cost \$310. Two boxes of breakers and five boxes of outlets cost \$260. What does one box of outlets cost?
+- **A.** \$55
+- **B.** \$30
+- **C.** \$40
+- **D.** \$85
+answer: $30$
+verify: {"kind":"system","eqs":["4x + 3y = 310","2x + 5y = 260"],"ask":"y"}
+Let $b$ = cost of a box of breakers and $t$ = cost of a box of outlets. $4b + 3t = 310$ and $2b + 5t = 260$. Multiply the second by 2: $4b + 10t = 520$. Subtract the first: $7t = 210$, so $t = 30$. Then $4b + 90 = 310$, so $4b = 220$ and $b = 55$. Check: $2(55) + 5(30) = 110 + 150 = 260$. ✓
+
+If you chose A, you gave the breakers. If you chose D, you gave one box of each.
+:::
+
 ## Key takeaways
 - Two unknowns need two equations. Name each unknown with a letter that reminds you what it is.
 - Most problems give a "how many" equation (a count) and a "how much" equation (a value).
-- Coins: work in cents. Mixtures: track the pure ingredient. Current or wind: $b + c$ and $b - c$.
+- Coins: work in cents. Mixtures: track the pure ingredient (pure water adds none). Current or wind: $b + c$ and $b - c$.
+- Comparison facts ("4 less than three times") become a ready-to-substitute equation like $L = 3W - 4$.
 - Check your pair against the original words, not just your equations.
 - Answer the unknown the question asks for. The other one is often a wrong choice.

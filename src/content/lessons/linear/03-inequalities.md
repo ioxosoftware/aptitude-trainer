@@ -3,7 +3,7 @@ id: linear-3
 title: Inequalities
 unit: linear
 order: 3
-minutes: 13
+minutes: 21
 practice: linear
 ---
 An inequality is like an equation, except the answer is a whole range of numbers instead of one. You solve it almost exactly the same way, with one extra rule.
@@ -116,6 +116,8 @@ answer: $1 \le x < 4$
 Add 2 to all three parts: $3 \le 3x < 12$. Divide all three by 3: $1 \le x < 4$.
 :::
 
+> **Tip:** Questions often ask "how many **integers** satisfy…?" Integers are whole numbers, including negatives and zero. For $-2 < x \le 4$, list them: $-1, 0, 1, 2, 3, 4$, which is 6 integers. The $-2$ is left out because the symbol is $<$, not $\le$. Check each end separately.
+
 ## Inequality word problems
 Some words signal an inequality instead of an equation:
 
@@ -144,15 +146,89 @@ The greatest number is 24 crates.
 
 > **Tip:** If the division doesn't come out even, round in the direction the question allows. For "greatest number of items," $c \le 22.5$ means 22, because 23 would go over the limit. For "least number," round up.
 
+:::example A technician earns a \$300 weekly base plus \$45 for each service call. What is the least number of calls she must make to earn at least \$1,000 in a week?
+Let $n$ = the number of calls. "At least" means $\ge$:
+
+$$300 + 45n \ge 1000$$
+
+Subtract 300:
+
+$$45n \ge 700$$
+
+Divide by 45:
+
+$$n \ge 15\tfrac{5}{9}$$
+
+She can't make part of a call, and 15 calls is not enough ($300 + 675 = 975$). So round **up**: the least number is 16. Check: $300 + 45 \times 16 = 300 + 720 = 1020$, which is at least 1,000. ✓
+:::
+
 :::try A crew has a \$500 budget. They already spent \$140. Spools of wire cost \$40 each. What is the greatest number of spools they can buy?
 answer: $9$
 verify: {"kind":"evaluate","expr":"(500 - 140)/40"}
 $140 + 40s \le 500$. Subtract 140: $40s \le 360$. Divide by 40: $s \le 9$. They can buy at most 9 spools.
 :::
 
+## Common mistakes
+- **Flipping when you shouldn't.** For $3x > -12$, wrong: $x < -4$. Right: you divide by *positive* 3, so no flip: $x > -4$. The negative on the other side doesn't matter.
+- **Forgetting to flip.** For $-2x < 6$, wrong: $x < -3$. Right: dividing by $-2$ flips the symbol: $x > -3$. Test $x = 0$: $0 < 6$ is true, and $0$ is in $x > -3$. ✓
+- **Doing a step to only two parts of a compound inequality.** For $-3 < 2x + 1 < 5$, wrong: $-3 < 2x < 4$. Right: subtract 1 from all three parts: $-4 < 2x < 4$, so $-2 < x < 2$.
+- **Rounding the wrong way.** With $n \ge 15.6$ for "least number," wrong: 15 (too few). Right: 16. With $c \le 22.5$ for "greatest number," wrong: 23 (over the limit). Right: 22.
+- **Misreading a reversed answer.** $4 < x$ means $x$ is *greater* than 4. Read it as $x > 4$, not $x < 4$.
+
+## Test-level practice
+Each of these has a trap answer that comes from one of the common mistakes. Solve first, then test a number from your answer in the original.
+
+:::try Solve $3 - 2(x + 4) \ge 5x + 9$
+- **A.** $x \le \frac{2}{7}$
+- **B.** $x \ge -2$
+- **C.** $x \le -2$
+- **D.** $x \ge \frac{2}{7}$
+answer: $x \le -2$
+verify: {"kind":"inequality","inequality":"3 - 2(x + 4) >= 5x + 9"}
+Distribute: $3 - 2x - 8 \ge 5x + 9$, so $-2x - 5 \ge 5x + 9$. Move the $x$ terms to the right to keep them positive: add $2x$ to both sides, $-5 \ge 7x + 9$. Subtract 9: $-14 \ge 7x$. Divide by positive 7: $-2 \ge x$, which is $x \le -2$. Check $x = -3$: left $3 - 2(1) = 1$, right $-15 + 9 = -6$, and $1 \ge -6$. ✓
+
+If you chose B, you moved the $x$ terms to the left ($-7x \ge 14$) and forgot to flip when dividing by $-7$. If you chose A, you wrote $-2(x + 4)$ as $-2x + 8$.
+:::
+
+:::try Solve $\frac{5 - 3x}{4} < -1$
+- **A.** $x < -3$
+- **B.** $x < 3$
+- **C.** $x > 2$
+- **D.** $x > 3$
+answer: $x > 3$
+verify: {"kind":"inequality","inequality":"(5 - 3x)/4 < -1"}
+Multiply both sides by positive 4 (no flip): $5 - 3x < -4$. Subtract 5: $-3x < -9$. Divide by $-3$ and **flip**: $x > 3$. Check $x = 4$: $\frac{5 - 12}{4} = -\frac{7}{4}$, and $-\frac{7}{4} < -1$. ✓
+
+If you chose B, you forgot to flip when dividing by $-3$. If you chose C, you didn't multiply the $-1$ by 4 ($5 - 3x < -1$ gives $x > 2$).
+:::
+
+:::try How many integers satisfy $-7 \le 1 - 4x < 9$?
+- **A.** $3$
+- **B.** $4$
+- **C.** $5$
+- **D.** $6$
+answer: $4$
+verify: {"kind":"evaluate","expr":"2 - (-2)"}
+Subtract 1 from all three parts: $-8 \le -4x < 8$. Divide all three by $-4$ and flip both symbols: $2 \ge x > -2$. Written smallest first: $-2 < x \le 2$. The integers are $-1, 0, 1, 2$: four of them.
+
+If you chose C, you included $-2$. After the flip, the "or equal" belongs to the 2 end, not the $-2$ end. Check $x = -2$: $1 - 4(-2) = 9$, and $9 < 9$ is false.
+:::
+
+:::try Ana has \$230 saved and adds \$45 each week. What is the least number of whole weeks until she has more than \$1,000?
+- **A.** $17$
+- **B.** $18$
+- **C.** $22$
+- **D.** $23$
+answer: $18$
+verify: {"kind":"evaluate","expr":"ceil((1000 - 230)/45)"}
+$230 + 45w > 1000$. Subtract 230: $45w > 770$. Divide by 45: $w > 17\frac{1}{9}$. Weeks are whole, so round **up**: 18. Check: after 17 weeks she has $230 + 765 = 995$ (not enough); after 18 weeks, $230 + 810 = 1040$. ✓
+
+If you chose A, you rounded down. If you chose D, you ignored the \$230 she already had ($1000 \div 45 \approx 22.2$, rounded up). If you chose C, you ignored the \$230 and rounded down.
+:::
+
 ## Key takeaways
 - Solve inequalities like equations: same moves on both sides.
 - **Flip the symbol when you multiply or divide by a negative.** Never otherwise.
 - $x > 4$ and $4 < x$ say the same thing. Read answer choices in both directions.
-- For a compound inequality, do every step to all three parts.
+- For a compound inequality, do every step to all three parts. When counting integers, check whether each end is included.
 - "At most" means $\le$; "at least" means $\ge$. Round whole-item answers in the direction the limit allows.
